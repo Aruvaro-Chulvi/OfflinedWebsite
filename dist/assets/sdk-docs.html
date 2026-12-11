@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Addon SDK — Offlined Developer Docs</title>
+<style>
+:root {
+  --bg: #f6f6f6;
+  --panel: #ffffff;
+  --ink: #1f1f1f;
+  --subtle: #6f6f6f;
+  --soft: #e9e9e9;
+  --muted: #d6d6d6;
+  --accent: #2d2d2d;
+  --ok: #2e7d32;
+  --radius: 14px;
+  --shadow: 0 6px 24px rgba(0,0,0,0.08);
+  --tag-mode-bg: #e0f7fa; --tag-mode-border: #b2ebf2; --tag-mode-color: #006064;
+  --tag-agent-bg: #e8f5e9; --tag-agent-border: #c8e6c9; --tag-agent-color: #1b5e20;
+  --tag-model-bg: #f3e5f5; --tag-model-border: #e1bee7; --tag-model-color: #4a148c;
+  --tag-bg: #f5f7fa; --tag-border: #d6dae1; --tag-text: #27313f;
+  --tag-prof-bg: #fff5f5; --tag-prof-border: #f3b0b0; --tag-prof-text: #7a1f1f;
+  --link: #5649ff; --link-hover: #4036d9;
+  --btn-primary-bg: #374151; --btn-primary-fg: #ffffff; --btn-primary-hover: #1f2937;
+  --code-bg: #f0f0f0; --code-border: #d6d6d6; --code-color: #1f1f1f;
+  --sidebar-w: 260px;
+}
+[data-theme="dark"] {
+  --bg: #0f0f10; --panel: #17181a; --ink: #e9e9ea; --subtle: #9a9a9a;
+  --soft: #222327; --muted: #2b2c31; --accent: #dedede; --ok: #98d59d;
+  --tag-mode-bg: #17414b; --tag-mode-border: #23636e; --tag-mode-color: #aeeff7;
+  --tag-agent-bg: #1a3e20; --tag-agent-border: #2d5a2d; --tag-agent-color: #b5f1b5;
+  --tag-model-bg: #3a2048; --tag-model-border: #5a3271; --tag-model-color: #e9c4ff;
+  --tag-bg: #1f2937; --tag-border: #374151; --tag-text: #e5e7eb;
+  --tag-prof-bg: #2a1111; --tag-prof-border: #6b1d1d; --tag-prof-text: #fca5a5;
+  --link: #98b2ff; --link-hover: #c2d1ff;
+  --btn-primary-bg: #e5e7eb; --btn-primary-fg: #111827; --btn-primary-hover: #f3f4f6;
+  --code-bg: #1e1f23; --code-border: #2b2c31; --code-color: #e9e9ea;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  height: 100%; background: var(--bg); color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+
+/* LAYOUT */
+.docs-layout { display: flex; height: 100vh; overflow: hidden; }
+
+/* SIDEBAR */
+.docs-sidebar {
+  width: var(--sidebar-w); flex: 0 0 var(--sidebar-w);
+  background: var(--panel); border-right: 1px solid var(--muted);
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.sidebar-header {
+  padding: 20px 20px 16px; border-bottom: 1px solid var(--muted); flex-shrink: 0;
+}
+.sidebar-header .logo { font-size: 20px; font-weight: 700; letter-spacing: -0.5px; }
+.sidebar-header .badge {
+  display: inline-block; margin-top: 6px; font-size: 0.72rem; font-weight: 600;
+  background: var(--tag-model-bg); border: 1px solid var(--tag-model-border);
+  color: var(--tag-model-color); border-radius: 9999px; padding: 2px 10px;
+}
+.sidebar-lang { padding: 10px 14px 0; flex-shrink: 0; }
+.sidebar-lang select {
+  width: 100%; padding: 6px 10px; border: 1px solid var(--muted);
+  border-radius: 9px; background: var(--soft); color: var(--ink);
+  font: inherit; font-size: 0.85rem; outline: none; cursor: pointer;
+}
+.sidebar-search {
+  padding: 12px 14px; border-bottom: 1px solid var(--muted); flex-shrink: 0;
+}
+.sidebar-search input {
+  width: 100%; padding: 7px 12px; border: 1px solid var(--muted);
+  border-radius: 9px; background: var(--soft); color: var(--ink);
+  font: inherit; font-size: 0.9rem; outline: none;
+}
+.sidebar-search input:focus { border-color: var(--accent); }
+.sidebar-nav { flex: 1; overflow-y: auto; padding: 12px 0; }
+.nav-group { margin-bottom: 4px; }
+.nav-group-label {
+  padding: 6px 18px 4px; font-size: 0.72rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--subtle);
+}
+.nav-link {
+  display: block; padding: 6px 18px; font-size: 0.88rem; color: var(--ink);
+  border-radius: 8px; margin: 0 6px; transition: background 0.15s;
+  cursor: pointer; text-decoration: none;
+}
+.nav-link:hover { background: var(--soft); color: var(--ink); text-decoration: none; }
+.nav-link.active { background: var(--soft); font-weight: 600; color: var(--ink); }
+.nav-link code { font-size: 0.82rem; opacity: 0.85; }
+
+/* MAIN CONTENT */
+.docs-main { flex: 1; overflow-y: auto; padding: 48px 56px; }
+.docs-main > * + * { margin-top: 2rem; }
+
+/* SECTIONS */
+.doc-section { max-width: 820px; }
+.doc-section + .doc-section { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--muted); }
+
+h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; line-height: 1.2; margin-bottom: 12px; }
+h2 { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 10px; margin-top: 36px; }
+h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; margin-top: 28px; }
+h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 6px; margin-top: 20px; color: var(--subtle); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.78rem; }
+p { color: var(--ink); line-height: 1.65; margin-bottom: 12px; }
+.lead { font-size: 1.05rem; color: var(--subtle); line-height: 1.65; margin-bottom: 20px; }
+
+/* CODE */
+code {
+  font-family: "Cascadia Code", "Fira Code", "JetBrains Mono", "Consolas", monospace;
+  font-size: 0.85em; background: var(--code-bg); border: 1px solid var(--code-border);
+  border-radius: 5px; padding: 1px 5px; color: var(--code-color);
+}
+pre {
+  background: var(--code-bg); border: 1px solid var(--code-border); border-radius: var(--radius);
+  padding: 20px 22px; overflow-x: auto; margin: 14px 0;
+}
+pre code {
+  background: none; border: none; padding: 0; font-size: 0.88rem;
+  line-height: 1.65; color: var(--code-color);
+}
+.comment { color: var(--subtle); }
+.kw { color: #7c3aed; } [data-theme="dark"] .kw { color: #a78bfa; }
+.fn { color: #0369a1; } [data-theme="dark"] .fn { color: #67e8f9; }
+.str { color: #059669; } [data-theme="dark"] .str { color: #86efac; }
+.num { color: #dc2626; } [data-theme="dark"] .num { color: #fca5a5; }
+
+/* TAGS / PILLS */
+.tag {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 10px; border-radius: 9999px; font-size: 0.78rem; font-weight: 600;
+  border: 1px solid; white-space: nowrap;
+}
+.tag-async { background: var(--tag-mode-bg); border-color: var(--tag-mode-border); color: var(--tag-mode-color); }
+.tag-prop { background: var(--tag-agent-bg); border-color: var(--tag-agent-border); color: var(--tag-agent-color); }
+.tag-event { background: var(--tag-model-bg); border-color: var(--tag-model-border); color: var(--tag-model-color); }
+.tag-perm { background: var(--tag-prof-bg); border-color: var(--tag-prof-border); color: var(--tag-prof-text); }
+.tag-new { background: #fef3c7; border-color: #fcd34d; color: #92400e; }
+[data-theme="dark"] .tag-new { background: #292008; border-color: #78580a; color: #fde68a; }
+
+/* METHOD BLOCK */
+.method-block {
+  background: var(--panel); border: 1px solid var(--muted);
+  border-radius: var(--radius); padding: 18px 20px; margin: 14px 0;
+  box-shadow: var(--shadow);
+}
+.method-header { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.method-name { font-weight: 700; font-size: 0.95rem; font-family: "Cascadia Code","Fira Code","Consolas",monospace; }
+.method-desc { color: var(--subtle); font-size: 0.9rem; margin-top: 4px; }
+
+/* PARAM TABLE */
+.param-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.88rem; }
+.param-table th {
+  text-align: left; padding: 7px 12px; background: var(--soft);
+  border-bottom: 1px solid var(--muted); font-weight: 700; font-size: 0.78rem;
+  text-transform: uppercase; letter-spacing: 0.05em; color: var(--subtle);
+}
+.param-table td { padding: 7px 12px; border-bottom: 1px solid var(--muted); vertical-align: top; }
+.param-table tr:last-child td { border-bottom: none; }
+.param-table td:first-child code { background: none; border: none; padding: 0; font-weight: 700; }
+.param-type { color: var(--subtle); font-style: italic; }
+.param-default { font-size: 0.82rem; color: var(--subtle); }
+
+/* EVENT TABLE */
+.event-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.88rem; }
+.event-table th {
+  text-align: left; padding: 8px 14px; background: var(--soft);
+  border-bottom: 1px solid var(--muted); font-size: 0.78rem;
+  text-transform: uppercase; letter-spacing: 0.05em; color: var(--subtle); font-weight: 700;
+}
+.event-table td { padding: 8px 14px; border-bottom: 1px solid var(--muted); vertical-align: top; }
+.event-table tr:last-child td { border-bottom: none; }
+
+/* CALLOUT */
+.callout {
+  padding: 14px 18px; border-radius: 10px; margin: 16px 0;
+  border-left: 4px solid; font-size: 0.92rem; line-height: 1.6;
+}
+.callout-info { background: var(--tag-mode-bg); border-color: var(--tag-mode-color); color: var(--tag-mode-color); }
+.callout-warn { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+[data-theme="dark"] .callout-warn { background: #292008; border-color: #d97706; color: #fde68a; }
+.callout-ok { background: var(--tag-agent-bg); border-color: var(--ok); color: var(--tag-agent-color); }
+.callout strong { font-weight: 700; }
+
+/* FILE TREE */
+.file-tree {
+  background: var(--code-bg); border: 1px solid var(--code-border); border-radius: var(--radius);
+  padding: 18px 22px; font-family: "Cascadia Code","Fira Code","Consolas",monospace;
+  font-size: 0.88rem; line-height: 1.8; margin: 14px 0;
+}
+.file-tree .dir { font-weight: 700; }
+.file-tree .cmt { color: var(--subtle); }
+
+/* THEME TOGGLE — hidden: theme is controlled by the parent app */
+.theme-btn { display: none !important; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--muted); border-radius: 3px; }
+
+/* SECTION ANCHOR OFFSET */
+.anchor { scroll-margin-top: 24px; }
+</style>
+</head>
+<body>
+<button class="theme-btn" onclick="toggleTheme()">🌓 Theme</button>
+
+<div class="docs-layout">
+
+<!-- SIDEBAR -->
+<aside class="docs-sidebar">
+  <div class="sidebar-header">
+    <div class="logo">📦 Addon SDK</div>
+    <div class="badge">Offlined v1.0+</div>
+  </div>
+  <div class="sidebar-lang">
+    <select id="langSwitch" onchange="switchLang(this.value)">
+      <option value="en" selected>🇬🇧 English</option>
+      <option value="es">🇪🇸 Español</option>
+      <option value="fr">🇫🇷 Français</option>
+      <option value="pt">🇵🇹 Português</option>
+      <option value="it">🇮🇹 Italiano</option>
+      <option value="de">🇩🇪 Deutsch</option>
+      <option value="zh">🇨🇳 中文</option>
+      <option value="hi">🇮🇳 हिन्दी</option>
+      <option value="ar">🇸🇦 العربية</option>
+      <option value="ru">🇷🇺 Русский</option>
+    </select>
+  </div>
+  <div class="sidebar-search">
+    <input type="text" id="sidebarSearch" placeholder="Search docs…" oninput="filterNav(this.value)" />
+  </div>
+  <nav class="sidebar-nav" id="sidebarNav">
+
+    <div class="nav-group">
+      <div class="nav-group-label">Getting Started</div>
+      <a class="nav-link" href="#intro">Introduction</a>
+      <a class="nav-link" href="#structure">Addon Structure</a>
+      <a class="nav-link" href="#manifest">addon.json Manifest</a>
+      <a class="nav-link" href="#loading">How Your Panel Is Loaded</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Frontend Development</div>
+      <a class="nav-link" href="#panel-isolation">Panel Isolation</a>
+      <a class="nav-link" href="#theming">Theming (Light / Dark)</a>
+      <a class="nav-link" href="#libraries">Using Libraries</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Talking to the App</div>
+      <a class="nav-link" href="#storage">Per-Addon Storage</a>
+      <a class="nav-link" href="#core-api">Calling the App's Own API</a>
+      <a class="nav-link" href="#messaging">Host ↔ Addon Messaging</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Examples</div>
+      <a class="nav-link" href="#ex-minimal">Minimal Panel</a>
+      <a class="nav-link" href="#ex-full">Full Example — Timer</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">Distribution</div>
+      <a class="nav-link" href="#lifecycle">Install / Update / Uninstall</a>
+      <a class="nav-link" href="#sharing">Sharing Your Addon</a>
+      <a class="nav-link" href="#security">Security</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-group-label">What's Next</div>
+      <a class="nav-link" href="#roadmap">Roadmap (Not Available Yet)</a>
+    </div>
+
+  </nav>
+</aside>
+
+<!-- MAIN -->
+<main class="docs-main">
+
+<!-- ═══════════════════ INTRO ═══════════════════ -->
+<section class="doc-section anchor" id="intro">
+  <h1>Offlined Addon SDK</h1>
+  <p class="lead">An addon extends Offlined with your own panel — a self-contained page of HTML, CSS and JavaScript that appears inside the app, in the Addons menu and on the Home screen.</p>
+
+  <div class="callout callout-info">
+    <strong>What's real vs. planned:</strong> This page documents exactly what works <em>today</em>. An earlier draft of this SDK described a much larger system — a Python <code>main.py</code> backend, lifecycle hooks, and a full <code>sdk.*</code> API (LLM access, calendar, contacts, notifications…). None of that is implemented. If you're looking for that vision, it's preserved at the bottom under <a href="#roadmap">Roadmap</a> — but nothing there works yet, so don't build against it.
+  </div>
+
+  <p>Today's addon system is intentionally simple: every addon is a <strong>static frontend</strong> — no addon can run its own server-side code. Your panel runs in a sandboxed iframe, can save a small piece of persistent state, and can call <code>fetch()</code> against the app's own backend just like the app's own code does. That's the whole surface area, and it's enough to build a genuinely useful addon — see the four addons that ship with the app itself (Notes, Whiteboard, Audio Notes, Spreadsheet) for real, working examples of this pattern.</p>
+</section>
+
+<!-- ═══════════════════ STRUCTURE ═══════════════════ -->
+<section class="doc-section anchor" id="structure">
+  <h1>Addon Structure</h1>
+  <p>Every addon lives in its own folder inside <code>Offlined Data/Addons/installed/</code>. The folder name is derived from the <code>id</code> field in <code>addon.json</code>.</p>
+  <div class="file-tree">
+<span class="dir">Addons/installed/</span>
+└── <span class="dir">my-addon/</span>
+    ├── <span class="file">addon.json</span>       <span class="cmt"># required — manifest</span>
+    └── <span class="dir">frontend/</span>
+        ├── <span class="file">panel.html</span>   <span class="cmt"># required — your addon's entire UI</span>
+        ├── <span class="file">icon.png</span>      <span class="cmt"># optional — used for the icon field, see below</span>
+        └── <span class="cmt">…any other JS/CSS/image/font files your panel needs</span>
+  </div>
+
+  <div class="callout callout-warn">
+    <strong>There is no <code>main.py</code>.</strong> The app never imports or executes any code from your addon folder — it only ever does two things: reads <code>addon.json</code> to list your addon, and serves the files under <code>frontend/</code> as static files when your panel is opened. There are no install/activate/deactivate/uninstall hooks that run your code.
+  </div>
+
+  <p>A <code>data/</code> folder is created automatically the first time your panel uses the <a href="#storage">storage API</a> — you don't need to (and shouldn't) create it yourself.</p>
+</section>
+
+<!-- ═══════════════════ MANIFEST ═══════════════════ -->
+<section class="doc-section anchor" id="manifest">
+  <h1>addon.json Manifest</h1>
+  <p>Every addon must include an <code>addon.json</code> file at its root. This is a real example, taken from one of the addons that ships with the app:</p>
+  <pre><code>{
+  <span class="str">"id"</span>: <span class="str">"pomodoro-timer"</span>,                    <span class="comment">// unique, becomes the folder name</span>
+  <span class="str">"name"</span>: <span class="str">"Work Timer"</span>,
+  <span class="str">"version"</span>: <span class="str">"1.0.0"</span>,
+  <span class="str">"author"</span>: <span class="str">"Your Name"</span>,
+  <span class="str">"description"</span>: <span class="str">"Focus timer based on the Pomodoro technique."</span>,
+  <span class="str">"icon"</span>: <span class="str">"⏱️"</span>,                        <span class="comment">// an emoji — shown in the Addons menu and Home card</span>
+  <span class="str">"enabled"</span>: <span class="kw">true</span>,
+  <span class="str">"permissions"</span>: [],                    <span class="comment">// see note below — not enforced yet</span>
+  <span class="str">"name_i18n"</span>: { <span class="str">"en"</span>: <span class="str">"Work Timer"</span>, <span class="str">"es"</span>: <span class="str">"Temporizador Trabajo"</span>, <span class="comment">/* … */</span> },
+  <span class="str">"description_i18n"</span>: { <span class="str">"en"</span>: <span class="str">"…"</span>, <span class="str">"es"</span>: <span class="str">"…"</span>, <span class="comment">/* … */</span> }
+}</code></pre>
+
+  <table class="param-table">
+    <thead><tr><th>Field</th><th>Type</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td><code>id</code></td><td class="param-type">string</td><td>Unique, lowercase, no spaces. Becomes the folder name and the addon's URL segment.</td></tr>
+      <tr><td><code>name</code></td><td class="param-type">string</td><td>Fallback display name, used when the user's language isn't in <code>name_i18n</code>.</td></tr>
+      <tr><td><code>version</code></td><td class="param-type">string</td><td>Free-form (semver recommended). Not currently used by any update-check logic — see <a href="#lifecycle">Install / Update / Uninstall</a>.</td></tr>
+      <tr><td><code>author</code></td><td class="param-type">string</td><td>Shown in the Addon Manager.</td></tr>
+      <tr><td><code>description</code></td><td class="param-type">string</td><td>Fallback description text.</td></tr>
+      <tr><td><code>icon</code></td><td class="param-type">string</td><td>A single emoji, shown wherever the addon is listed.</td></tr>
+      <tr><td><code>enabled</code></td><td class="param-type">bool</td><td>Toggled by the app when the user enables/disables the addon from the Addon Manager. Default on install: <code>true</code>.</td></tr>
+      <tr><td><code>permissions</code></td><td class="param-type">list[str]</td><td>Free-form list, kept for forward compatibility with a future permission system. <strong>Not read or enforced by the app today</strong> — declaring <code>[]</code> or omitting it changes nothing about what your addon can actually do.</td></tr>
+      <tr><td><code>name_i18n</code> / <code>description_i18n</code></td><td class="param-type">dict</td><td>Optional. Keys are language codes (<code>en</code>, <code>es</code>, <code>fr</code>, <code>pt</code>, <code>it</code>, <code>de</code>, <code>zh</code>, <code>hi</code>, <code>ar</code>, <code>ru</code> — the app's 10 supported languages). Falls back to <code>name</code>/<code>description</code> for any language you don't provide.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-warn">
+    <strong>Don't set <code>_dir</code>.</strong> The installer writes this field itself (it's always equal to the folder name it chose for your addon) — anything you put there in your own <code>addon.json</code> is overwritten on install.
+  </div>
+</section>
+
+<!-- ═══════════════════ LOADING ═══════════════════ -->
+<section class="doc-section anchor" id="loading">
+  <h1>How Your Panel Is Loaded</h1>
+  <p>When the user opens your addon, the app requests:</p>
+  <pre><code>GET /addon-panels/{your-addon-id}/frontend/panel.html?theme=dark&amp;lang=es</code></pre>
+  <p>and loads that URL inside a sandboxed <code>&lt;iframe&gt;</code>:</p>
+  <pre><code>&lt;iframe
+  src=<span class="str">"/addon-panels/pomodoro-timer/frontend/panel.html?theme=dark&amp;lang=es"</span>
+  sandbox=<span class="str">"allow-scripts allow-same-origin allow-forms allow-popups allow-modals"</span>&gt;
+&lt;/iframe&gt;</code></pre>
+  <ul style="padding-left:1.4rem; line-height:2">
+    <li>Any file under your addon's <code>frontend/</code> folder is reachable the same way — e.g. <code>frontend/style.css</code> is served at <code>/addon-panels/{id}/frontend/style.css</code>.</li>
+    <li><code>?theme=</code> is <code>light</code> or <code>dark</code> — the app's current theme at the moment the panel opens.</li>
+    <li><code>?lang=</code> is a 2-letter language code — the app's current language at the moment the panel opens.</li>
+    <li>Your panel is <strong>not</strong> re-loaded when the app's theme/language changes later while it's open — see <a href="#theming">Theming</a> for how to react to that live.</li>
+  </ul>
+  <p>Nothing runs before or after this — there's no install/activate hook, and closing the panel doesn't call anything either. Your <code>panel.html</code>'s own <code>&lt;script&gt;</code> is the entire lifecycle: it runs fresh every time the user opens your addon, from scratch.</p>
+</section>
+
+<!-- ═══════════════════ PANEL ISOLATION ═══════════════════ -->
+<section class="doc-section anchor" id="panel-isolation">
+  <h1>Panel Isolation</h1>
+  <p class="lead">Your panel is a real, separate HTML document loaded in an iframe — not injected into the app's own page. This has consequences worth knowing before you write your first line of CSS.</p>
+  <ul style="padding-left:1.4rem; line-height:2">
+    <li><strong>No shared global scope.</strong> Any function or variable the app's own <code>script.js</code> defines is invisible to your panel, and vice versa.</li>
+    <li><strong>No inherited CSS custom properties.</strong> The app's <code>--bg</code>, <code>--ink</code>, <code>--panel</code>, etc. are defined on the <em>parent</em> document — they do not cross the iframe boundary. Your panel needs its own copies (next section) if you want to use them.</li>
+    <li><strong>No libraries loaded "for free."</strong> If the app has MapLibre, KaTeX, Quill, etc. loaded on its own page, that doesn't make them available inside your iframe. You need to load anything you use yourself — see <a href="#libraries">Using Libraries</a>.</li>
+    <li><strong><code>fetch()</code> works normally</strong> — your panel and the app's backend share the same origin (<code>http://127.0.0.1:8000</code>), so calling the app's API endpoints or your own storage endpoint works exactly like it would from the app's own page.</li>
+  </ul>
+</section>
+
+<!-- ═══════════════════ THEMING ═══════════════════ -->
+<section class="doc-section anchor" id="theming">
+  <h1>Theming (Light / Dark)</h1>
+  <p>Because your panel doesn't inherit the app's CSS variables, define your own — matching names and values keeps your addon looking native:</p>
+  <pre><code><span class="kw">:root</span> {
+  <span class="fn">--bg</span>: <span class="num">#f6f6f6</span>;
+  <span class="fn">--panel</span>: <span class="num">#ffffff</span>;
+  <span class="fn">--ink</span>: <span class="num">#1f1f1f</span>;
+  <span class="fn">--muted</span>: <span class="num">#d6d6d6</span>;
+  <span class="fn">--soft</span>: <span class="num">#e9e9e9</span>;
+  <span class="fn">--subtle</span>: <span class="num">#6b7280</span>;
+  <span class="fn">--accent</span>: <span class="num">#2d2d2d</span>;
+}
+[<span class="fn">data-theme</span>=<span class="str">"dark"</span>] {
+  <span class="fn">--bg</span>: <span class="num">#0f0f10</span>;
+  <span class="fn">--panel</span>: <span class="num">#17181a</span>;
+  <span class="fn">--ink</span>: <span class="num">#e9e9ea</span>;
+  <span class="fn">--muted</span>: <span class="num">#2b2c31</span>;
+  <span class="fn">--soft</span>: <span class="num">#222327</span>;
+  <span class="fn">--subtle</span>: <span class="num">#9a9a9a</span>;
+  <span class="fn">--accent</span>: <span class="num">#dedede</span>;
+}</code></pre>
+
+  <p>Read the theme on load from the <code>?theme=</code> query param (with a <code>prefers-color-scheme</code> fallback for when your panel is opened directly), and react to <strong>later</strong> theme changes by listening for a <code>postMessage</code> from the host:</p>
+  <pre><code>(<span class="kw">function</span> () {
+  <span class="kw">const</span> p = <span class="kw">new</span> URLSearchParams(location.search);
+  <span class="kw">const</span> th = p.<span class="fn">get</span>(<span class="str">"theme"</span>);
+  <span class="kw">if</span> (th === <span class="str">"dark"</span> || (!th &amp;&amp; matchMedia(<span class="str">"(prefers-color-scheme: dark)"</span>).matches))
+    document.documentElement.<span class="fn">setAttribute</span>(<span class="str">"data-theme"</span>, <span class="str">"dark"</span>);
+})();
+
+<span class="comment">// Fires when the user toggles the app's theme while your panel is open</span>
+window.<span class="fn">addEventListener</span>(<span class="str">"message"</span>, (e) =&gt; {
+  <span class="kw">if</span> (e.data?.type === <span class="str">"theme"</span>)
+    document.documentElement.<span class="fn">setAttribute</span>(<span class="str">"data-theme"</span>, e.data.value);
+});</code></pre>
+
+  <p>Language works the same way for the initial load — read <code>?lang=</code> — but there's no live-update message for language changes; the user re-opening your panel is enough to pick up a new one.</p>
+
+  <div class="callout callout-info">
+    <strong>Advanced option:</strong> you can instead <code>&lt;link rel="stylesheet" href="/style.css"&gt;</code> to pull in the app's actual stylesheet — it defines the same variables under the same <code>:root</code> / <code>[data-theme="dark"]</code> selectors, so they'll resolve correctly inside your document too. This guarantees pixel-perfect parity with the app's palette, at the cost of importing the app's entire (~25,000-line) stylesheet, which can style your own elements unexpectedly if their class names happen to collide with the app's. The four addons that ship with Offlined all use the safer, scoped approach above instead.
+  </div>
+</section>
+
+<!-- ═══════════════════ LIBRARIES ═══════════════════ -->
+<section class="doc-section anchor" id="libraries">
+  <h1>Using Libraries</h1>
+  <p>Bundle any JS/CSS library your panel needs inside your own <code>frontend/</code> folder and load it with a normal <code>&lt;script&gt;</code>/<code>&lt;link&gt;</code> tag — it'll be served at <code>/addon-panels/{your-id}/frontend/your-file.js</code>.</p>
+  <p>Alternatively, since the app's own <code>frontend/</code> folder is served in full at the site root, you can load any library the app itself already ships — at an absolute path — instead of bundling your own copy:</p>
+  <pre><code>&lt;link rel=<span class="str">"stylesheet"</span> href=<span class="str">"/vendor/quill/quill.snow.css"</span>&gt;
+&lt;script src=<span class="str">"/vendor/quill/quill.min.js"</span>&gt;&lt;/script&gt;</code></pre>
+  <p>This works for anything under the app's <code>vendor/</code> folder (MapLibre, KaTeX, Dropzone, Quill, Univer, and more) — check what's available by browsing <code>frontend/vendor/</code> in the app's own installation. There's no manifest of "available libraries" and no compatibility guarantee across app versions — treat it as a convenience, not a stable API.</p>
+</section>
+
+<!-- ═══════════════════ STORAGE ═══════════════════ -->
+<section class="doc-section anchor" id="storage">
+  <h1>Per-Addon Storage</h1>
+  <p class="lead">The one piece of real, built-in persistence available to every addon: a single JSON blob, saved to your addon's own <code>data/storage.json</code>.</p>
+  <pre><code><span class="comment">// Read (returns {} if nothing has been saved yet)</span>
+<span class="kw">const</span> { data } = <span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">"/api/addons/pomodoro-timer/storage"</span>).<span class="fn">then</span>(r =&gt; r.<span class="fn">json</span>());
+
+<span class="comment">// Write (replaces the whole blob)</span>
+<span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">"/api/addons/pomodoro-timer/storage"</span>, {
+  method: <span class="str">"POST"</span>,
+  headers: { <span class="str">"Content-Type"</span>: <span class="str">"application/json"</span> },
+  body: JSON.<span class="fn">stringify</span>({ data: { sessionsCompleted: <span class="num">4</span>, lastPhase: <span class="str">"work"</span> } })
+});</code></pre>
+  <table class="param-table">
+    <thead><tr><th>Endpoint</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td><code>GET /api/addons/&lt;your-id&gt;/storage</code></td><td>Returns <code>{"data": {...}}</code> — an empty object if nothing was saved yet.</td></tr>
+      <tr><td><code>POST /api/addons/&lt;your-id&gt;/storage</code></td><td>Body <code>{"data": {...}}</code> — replaces the entire blob (it is not merged).</td></tr>
+    </tbody>
+  </table>
+  <div class="callout callout-warn">
+    <strong>This does not survive uninstall.</strong> <code>data/storage.json</code> lives inside your addon's own folder under <code>Addons/installed/&lt;id&gt;/</code>, and uninstalling deletes that entire folder — see <a href="#lifecycle">Install / Update / Uninstall</a>. If you need data that survives the user uninstalling and reinstalling your addon, there is currently no built-in way to do that for third-party addons (the four addons that ship with the app achieve this, but only because their data folder and backend routes are wired in directly at the app level, not through anything a <code>.zip</code>-installed addon can do).
+  </div>
+</section>
+
+<!-- ═══════════════════ CORE API ═══════════════════ -->
+<section class="doc-section anchor" id="core-api">
+  <h1>Calling the App's Own API</h1>
+  <p>Because your panel shares an origin with the app's backend, it can call any of the app's own <code>/api/...</code> endpoints with a plain <code>fetch()</code> — the same way the app's own frontend code does:</p>
+  <pre><code><span class="kw">const</span> status = <span class="kw">await</span> <span class="fn">fetch</span>(<span class="str">"/api/status"</span>).<span class="fn">then</span>(r =&gt; r.<span class="fn">json</span>());
+<span class="kw">const</span> lang = status.lang; <span class="comment">// e.g. "es"</span></code></pre>
+  <div class="callout callout-warn">
+    <strong>Read this before relying on it.</strong> These endpoints are the app's own internal API, not a published, versioned, addon-facing contract — there is no permission system limiting what your panel can call, and no guarantee any given endpoint keeps its shape (or keeps existing at all) across app updates. Prefer read-only calls for data you display, and don't build critical functionality on an internal endpoint without expecting it might change.
+  </div>
+</section>
+
+<!-- ═══════════════════ MESSAGING ═══════════════════ -->
+<section class="doc-section anchor" id="messaging">
+  <h1>Host ↔ Addon Messaging</h1>
+  <p>The app listens for a small set of <code>postMessage</code> actions from any addon panel, and sends one message type back. This is the real, generic protocol used today — not addon-specific plumbing.</p>
+
+  <h3>Messages you can send to the host</h3>
+  <table class="param-table">
+    <thead><tr><th>Message</th><th>Effect</th></tr></thead>
+    <tbody>
+      <tr><td><code>{ action: "setMode", mode }</code></td><td>Navigate the host app to another section (e.g. <code>"calendar"</code>, <code>"home"</code>).</td></tr>
+      <tr><td><code>{ action: "openLibrary", path }</code></td><td>Open the app's Offlined Files browser at the given path.</td></tr>
+      <tr><td><code>{ action: "openGeoPicker", kind, ref, title? }</code></td><td>Open the app's location-tagging picker for a piece of content you manage.</td></tr>
+      <tr><td><code>{ action: "requestFullscreen" }</code></td><td>Ask the host to make your panel's iframe fullscreen.</td></tr>
+      <tr><td><code>{ action: "exitFullscreen" }</code></td><td>Ask the host to exit fullscreen for your panel.</td></tr>
+    </tbody>
+  </table>
+  <pre><code>window.parent.<span class="fn">postMessage</span>({ action: <span class="str">"setMode"</span>, mode: <span class="str">"calendar"</span> }, <span class="str">"*"</span>);</code></pre>
+
+  <h3>Messages the host sends to you</h3>
+  <table class="param-table">
+    <thead><tr><th>Message</th><th>When</th></tr></thead>
+    <tbody>
+      <tr><td><code>{ type: "theme", value: "dark" | "light" }</code></td><td>The user toggles the app's theme while your panel is open — see <a href="#theming">Theming</a>.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-info">
+    This is a small, fixed set of actions — there is no way to register your own custom message types that the host will act on. It's meant for the handful of things a panel legitimately needs from its container (navigation, fullscreen, tagging a location), not a general event bus.
+  </div>
+</section>
+
+<!-- ═══════════════════ MINIMAL EXAMPLE ═══════════════════ -->
+<section class="doc-section anchor" id="ex-minimal">
+  <h1>Minimal Panel Example</h1>
+  <p>A complete, working <code>frontend/panel.html</code> — this is the entire addon besides <code>addon.json</code>:</p>
+  <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta charset=<span class="str">"UTF-8"</span>&gt;
+&lt;style&gt;
+  <span class="kw">:root</span> { <span class="fn">--bg</span>: <span class="num">#f6f6f6</span>; <span class="fn">--ink</span>: <span class="num">#1f1f1f</span>; <span class="fn">--muted</span>: <span class="num">#d6d6d6</span>; }
+  [<span class="fn">data-theme</span>=<span class="str">"dark"</span>] { <span class="fn">--bg</span>: <span class="num">#0f0f10</span>; <span class="fn">--ink</span>: <span class="num">#e9e9ea</span>; <span class="fn">--muted</span>: <span class="num">#2b2c31</span>; }
+  body { margin:<span class="num">0</span>; padding:<span class="num">24px</span>; background:<span class="kw">var</span>(--bg); color:<span class="kw">var</span>(--ink);
+         font-family:system-ui,sans-serif; }
+  button { padding:<span class="num">8px</span> <span class="num">16px</span>; border:<span class="num">1px</span> solid <span class="kw">var</span>(--muted);
+           border-radius:<span class="num">8px</span>; background:<span class="kw">var</span>(--bg); color:<span class="kw">var</span>(--ink); cursor:pointer; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;👋 Hello from my addon&lt;/h2&gt;
+  &lt;p&gt;Clicks so far: &lt;strong id=<span class="str">"count"</span>&gt;0&lt;/strong&gt;&lt;/p&gt;
+  &lt;button id=<span class="str">"btn"</span>&gt;Click me&lt;/button&gt;
+
+  &lt;script&gt;
+  (<span class="kw">function</span> () {
+    <span class="comment">// Theme on load + live updates</span>
+    <span class="kw">const</span> p = <span class="kw">new</span> URLSearchParams(location.search);
+    <span class="kw">if</span> (p.<span class="fn">get</span>(<span class="str">"theme"</span>) === <span class="str">"dark"</span>)
+      document.documentElement.<span class="fn">setAttribute</span>(<span class="str">"data-theme"</span>, <span class="str">"dark"</span>);
+    window.<span class="fn">addEventListener</span>(<span class="str">"message"</span>, e =&gt; {
+      <span class="kw">if</span> (e.data?.type === <span class="str">"theme"</span>)
+        document.documentElement.<span class="fn">setAttribute</span>(<span class="str">"data-theme"</span>, e.data.value);
+    });
+
+    <span class="comment">// Load saved count, persist on every click</span>
+    <span class="kw">const</span> countEl = document.<span class="fn">getElementById</span>(<span class="str">"count"</span>);
+    <span class="kw">let</span> count = <span class="num">0</span>;
+    <span class="fn">fetch</span>(<span class="str">"/api/addons/my-addon/storage"</span>).<span class="fn">then</span>(r =&gt; r.<span class="fn">json</span>()).<span class="fn">then</span>(({ data }) =&gt; {
+      count = data.count || <span class="num">0</span>;
+      countEl.textContent = count;
+    });
+
+    document.<span class="fn">getElementById</span>(<span class="str">"btn"</span>).<span class="fn">addEventListener</span>(<span class="str">"click"</span>, () =&gt; {
+      count++;
+      countEl.textContent = count;
+      <span class="fn">fetch</span>(<span class="str">"/api/addons/my-addon/storage"</span>, {
+        method: <span class="str">"POST"</span>, headers: { <span class="str">"Content-Type"</span>: <span class="str">"application/json"</span> },
+        body: JSON.<span class="fn">stringify</span>({ data: { count } })
+      });
+    });
+  })();
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</section>
+
+<!-- ═══════════════════ FULL EXAMPLE ═══════════════════ -->
+<section class="doc-section anchor" id="ex-full">
+  <h1>Full Example — Pomodoro Timer</h1>
+  <p>This addon really ships with Offlined. It shows the pattern for something self-contained with no need for persistence beyond the current session: pure frontend, no <code>fetch()</code> calls at all.</p>
+
+  <h2>Folder layout</h2>
+  <div class="file-tree">
+<span class="dir">Addons/installed/</span>
+└── <span class="dir">pomodoro-timer/</span>
+    ├── <span class="file">addon.json</span>
+    └── <span class="dir">frontend/</span>
+        ├── <span class="file">panel.html</span>              <span class="cmt"># timer UI + JS</span>
+        ├── <span class="file">icon.png</span>
+        ├── <span class="file">timer_work.png</span>
+        ├── <span class="file">timer_short_break.png</span>
+        └── <span class="file">timer_long_break.png</span>
+  </div>
+
+  <h2>addon.json</h2>
+  <pre><code>{
+  <span class="str">"id"</span>: <span class="str">"pomodoro-timer"</span>,
+  <span class="str">"name"</span>: <span class="str">"Work Timer"</span>,
+  <span class="str">"version"</span>: <span class="str">"1.0.0"</span>,
+  <span class="str">"author"</span>: <span class="str">"Your Name"</span>,
+  <span class="str">"description"</span>: <span class="str">"Focus timer based on the Pomodoro technique."</span>,
+  <span class="str">"icon"</span>: <span class="str">"⏱️"</span>,
+  <span class="str">"enabled"</span>: <span class="kw">true</span>,
+  <span class="str">"permissions"</span>: []
+}</code></pre>
+
+  <h2>Key patterns shown</h2>
+  <ul style="line-height:2">
+    <li>Its own scoped <code>:root</code> / <code>[data-theme="dark"]</code> block — no external stylesheet needed.</li>
+    <li><code>URLSearchParams</code> to read <code>?theme=</code> on load, plus a <code>postMessage</code> listener for live theme changes.</li>
+    <li>State (current phase, time left) kept purely in memory — it resets when you close and reopen the panel, which is an acceptable, honest tradeoff for a timer.</li>
+    <li>No backend calls at all — proof that an addon doesn't need the storage API or any endpoint to be genuinely useful.</li>
+  </ul>
+  <p>For a working example that <em>does</em> persist data and talk to the app (saved documents, a sidebar list, save/delete), read the source of the <strong>Notes</strong> or <strong>Whiteboard</strong> addon that ships with the app — <code>Addons/installed/notes/frontend/panel.html</code> and <code>Addons/installed/whiteboard/frontend/panel.html</code>.</p>
+</section>
+
+<!-- ═══════════════════ LIFECYCLE ═══════════════════ -->
+<section class="doc-section anchor" id="lifecycle">
+  <h1>Install / Update / Uninstall</h1>
+  <p>This is the real pipeline, exactly as implemented:</p>
+  <table class="param-table">
+    <thead><tr><th>Step</th><th>What actually happens</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Install</strong></td><td>User uploads a <code>.zip</code> from the Addon Manager. The app opens it, reads <code>addon.json</code> to get the <code>id</code>, and extracts every file into <code>Addons/installed/&lt;id&gt;/</code> — any file whose path would land outside that folder (path traversal) is silently skipped.</td></tr>
+      <tr><td><strong>If an addon with that id already exists</strong></td><td>Its entire folder is deleted first, then the new one is extracted in its place. This is also how "updating" works today: install the new <code>.zip</code> over the old one.</td></tr>
+      <tr><td><strong>Enable / disable</strong></td><td>Flips the <code>enabled</code> field in <code>addon.json</code>. Nothing else happens — a disabled addon's files stay on disk.</td></tr>
+      <tr><td><strong>Uninstall</strong></td><td>Deletes <code>Addons/installed/&lt;id&gt;/</code> entirely, including <code>data/storage.json</code> if present.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout callout-warn">
+    <strong>No backup, no rollback, no confirmation dialog beyond what the app's UI shows.</strong> Installing over an existing addon id is destructive and immediate — there is no "restore previous version" if something goes wrong, and no automated update-checking (the app never compares <code>version</code> numbers or contacts anywhere to look for updates). If your addon needs to preserve data across a version bump, that's on you to design around the storage API's constraints, or simply warn your users.
+  </div>
+</section>
+
+<!-- ═══════════════════ SHARING ═══════════════════ -->
+<section class="doc-section anchor" id="sharing">
+  <h1>Sharing Your Addon</h1>
+  <p>There is no marketplace, submission process, or review pipeline today. Sharing an addon means packaging your addon folder as a <code>.zip</code> and giving it to someone:</p>
+  <pre><code>zip -r my-addon-1.0.0.zip my-addon/</code></pre>
+  <p>They install it the same way you tested it: Addon Manager → Install addon → upload the file.</p>
+</section>
+
+<!-- ═══════════════════ SECURITY ═══════════════════ -->
+<section class="doc-section anchor" id="security">
+  <h1>Security</h1>
+  <p class="lead">What's actually enforced today, and what isn't — so you know what you're relying on.</p>
+
+  <h2>What's enforced</h2>
+  <ul style="padding-left:1.4rem; line-height:2">
+    <li><strong>Zip path traversal is blocked</strong> at install time: every entry's resolved path is checked to stay inside the addon's target folder before it's written; anything that would escape it is skipped.</li>
+    <li><strong>The same check applies when serving your panel's files</strong> — a request for <code>/addon-panels/{id}/frontend/../../secret</code> is rejected, not resolved.</li>
+    <li><strong>The addon id is sanitized</strong> (non-alphanumeric characters stripped) before it's ever used to build a folder path.</li>
+    <li><strong>Uploads are capped at 200 MB.</strong></li>
+    <li><strong>Your panel runs in a sandboxed iframe</strong> (<code>allow-scripts allow-same-origin allow-forms allow-popups allow-modals</code>) — this is a browser-level container, not an app-level permission system (see below).</li>
+  </ul>
+
+  <h2>What isn't enforced</h2>
+  <div class="callout callout-warn">
+    <strong>There is no permission system.</strong> The <code>permissions</code> field in <code>addon.json</code> is not read by the app. Any addon's panel can call any of the app's own API endpoints via <code>fetch()</code> — the same access the app's own frontend has. The iframe sandbox stops your panel from reaching into the parent page's DOM directly, but it does not limit which backend endpoints it's allowed to call.
+  </div>
+  <p>In practice, this means installing a third-party <code>.zip</code> addon today is functionally equivalent to trusting arbitrary code that runs alongside the app with the same network access. There is no review process and no verification badge — <strong>only install addons from people or sources you actually trust.</strong></p>
+</section>
+
+<!-- ═══════════════════ ROADMAP ═══════════════════ -->
+<section class="doc-section anchor" id="roadmap">
+  <h1>Roadmap (Not Available Yet)</h1>
+  <p class="lead">An earlier design for this SDK planned a much larger system: addons with their own Python backend (<code>main.py</code>), lifecycle hooks, a permission system actually enforced at install time, and a rich <code>sdk.*</code> API. None of it is implemented — it's listed here only so the intent isn't lost, and so you know not to write code against it.</p>
+  <table class="event-table">
+    <thead><tr><th>Planned area</th><th>What it was meant to cover</th></tr></thead>
+    <tbody>
+      <tr><td><code>main.py</code> + lifecycle hooks</td><td>Server-side addon code with <code>install/activate/deactivate/uninstall/update</code> hooks.</td></tr>
+      <tr><td><code>sdk.llm</code></td><td>Addon-initiated calls to the local LLM (generation, streaming, sessions, embeddings).</td></tr>
+      <tr><td><code>sdk.files</code></td><td>A sandboxed read/write area per addon, richer than today's single JSON blob.</td></tr>
+      <tr><td><code>sdk.agents</code></td><td>Registering new AI agent personas from an addon.</td></tr>
+      <tr><td><code>sdk.wiki</code> / <code>sdk.maps</code></td><td>Read access to the offline Wikipedia and map data.</td></tr>
+      <tr><td><code>sdk.chat</code> / <code>sdk.calendar</code> / <code>sdk.contacts</code> / <code>sdk.mail</code></td><td>Structured, permissioned access to the user's own app data instead of calling internal endpoints directly.</td></tr>
+      <tr><td><code>sdk.events</code></td><td>Subscribing to app-wide events (message sent, calendar changed, etc.) instead of the small fixed <code>postMessage</code> set available today.</td></tr>
+      <tr><td><code>sdk.ui</code></td><td>Registering header buttons, settings pages, and panel placement declaratively.</td></tr>
+      <tr><td>Enforced permissions</td><td>The <code>permissions</code> field actually gating what an addon can call, with a real install-time consent dialog.</td></tr>
+      <tr><td>Marketplace</td><td>A reviewed, official catalog of addons with update checks — today, sharing is <a href="#sharing">.zip files between people</a>.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+</main>
+</div>
+
+<script>
+function toggleTheme() {
+  const html = document.documentElement;
+  html.setAttribute('data-theme', html.getAttribute('data-theme') === 'dark' ? '' : 'dark');
+}
+
+// Language switcher — each language is a separate static file
+// (addons-docs.html = English, addons-docs.<lang>.html = translation).
+// Code samples are identical in every file; only prose is translated.
+function switchLang(lang) {
+  try { localStorage.setItem('offlined_docs_lang', lang); } catch(e) {}
+  location.href = lang === 'en' ? 'addons-docs.html' : 'addons-docs.' + lang + '.html';
+}
+(function () {
+  var sel = document.getElementById('langSwitch');
+  if (!sel) return;
+  try {
+    var saved = localStorage.getItem('offlined_docs_lang');
+    if (saved && saved !== sel.value && [...sel.options].some(o => o.value === saved)) {
+      switchLang(saved);
+    }
+  } catch(e) {}
+})();
+
+// Sync with parent app theme if embedded
+if (window.parent && window.parent !== window) {
+  try {
+    const parentTheme = window.parent.document.documentElement.getAttribute('data-theme');
+    if (parentTheme) document.documentElement.setAttribute('data-theme', parentTheme);
+  } catch(e) {}
+}
+
+// Sidebar active link on scroll
+const sections = document.querySelectorAll('.anchor');
+const navLinks = document.querySelectorAll('.nav-link');
+const main = document.querySelector('.docs-main');
+
+main.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if (main.scrollTop >= s.offsetTop - 60) current = s.id;
+  });
+  navLinks.forEach(l => {
+    l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+  });
+});
+
+// Sidebar search filter
+function filterNav(query) {
+  const q = query.toLowerCase();
+  navLinks.forEach(l => {
+    const text = l.textContent.toLowerCase();
+    l.style.display = (!q || text.includes(q)) ? '' : 'none';
+  });
+  document.querySelectorAll('.nav-group-label').forEach(label => {
+    const group = label.parentElement;
+    const visible = [...group.querySelectorAll('.nav-link')].some(l => l.style.display !== 'none');
+    label.style.display = visible ? '' : 'none';
+  });
+}
+
+// Smooth scroll for nav links
+navLinks.forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const id = link.getAttribute('href').slice(1);
+    const target = document.getElementById(id);
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>

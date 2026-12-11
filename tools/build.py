@@ -15,6 +15,7 @@ engines and AI crawlers that don't run JavaScript see each language too.
 Usage:  python tools/build.py            (full build)
         python tools/build.py --no-prerender
 """
+import base64
 import html
 import json
 import re
@@ -173,14 +174,39 @@ def common_patches(body):
     body = must_sub(r"href='#' onclick='showDlNotice\(\);return false;'",
                     f"href='{DOWNLOAD_URL}' onclick='showDlNotice();return false;'",
                     body, "los botones de descarga")
+    # The SDK docs (65 KB in base64) are only needed when someone opens them: load them from /assets/
+    body = must_sub(r"var _SDK_HTML=b64ToStr\('[^']*'\);", "var _SDK_HTML=null;", body, "el SDK incrustado", count=1)
+    body = must_sub(r"function loadSdkFrame\(f\)\{",
+                    "function loadSdkFrame(f){\n  if(_SDK_HTML===null){ fetch('/assets/sdk-docs.html').then(function(r){return r.text();})"
+                    ".then(function(h){ _SDK_HTML=h; loadSdkFrame(f); }); return; }",
+                    body, "loadSdkFrame", count=1)
+    # Images below the first screen load only when the visitor gets close to them
+    def lazy(m):
+        tag = m.group(0)
+        # keep eager: first screen, small flags of the language menu and the rotating "who" cards
+        # (hidden until shown, they would flash empty for a moment)
+        if "loading=" in tag or re.search(r"offlined_hero|offlined_favicon|id='splash-logo'|flag-img|/img/(es|gb|fr|pt|de|it|zh|hi|ar|ru)\.png|alt='(Privacy|Safe home|Travelers|Rural schools|Rural zones|Digital content|Emergency)'", tag):
+            return tag
+        return tag[:4] + " loading='lazy' decoding='async'" + tag[4:]
+    body = re.sub(r"<img\b[^>]*>", lazy, body)
     # Blogger-only markup
     body = re.sub(r"<b:section\b[^>]*/>\s*", "", body)
     body = body.replace("<b:skin><![CDATA[]]></b:skin>", "")
     return body
 
 
+def only_own_language(rest, lang):
+    """OFFL_COPY carries the new texts of the 10 languages (~500 KB). Each page keeps its own
+    language plus en/es, which the template uses as fallbacks."""
+    start = rest.index("window.OFFL_COPY = ") + len("window.OFFL_COPY = ")
+    end = rest.index("\n};", start) + 2
+    copy = json.loads(rest[start:end])
+    keep = {k: copy[k] for k in dict.fromkeys([lang, "en", "es"]) if k in copy}
+    return rest[:start] + json.dumps(keep, ensure_ascii=False, indent=1) + rest[end:]
+
+
 def build_page(lang, head_top, head_block, rest):
-    page = head_top + head_block + "\n" + hreflang_links() + rest
+    page = head_top + head_block + "\n" + hreflang_links() + only_own_language(rest, lang)
     page = page.replace(f"{SITE}/?lang={lang}", page_url(lang))
     page = must_sub(r"<html lang='es'[^>]*>",
                     f"<html lang='{lang}' dir='{'rtl' if lang == 'ar' else 'ltr'}'>",
@@ -257,14 +283,50 @@ def sitemap():
 
 ROBOTS = f"""User-agent: *
 Allow: /
+Disallow: /assets/
 
 Sitemap: {SITE}/sitemap.xml
 """
 
 
 # ---------------------------------------------------------------- prerender
+# Image alt texts that were written in English (or Spanish) for every language.
+# Card images take the title of their card; the rest are translated here.
+ALT_FROM_KEY = {"Privacy": "who_1_title", "Safe home": "who_2_title", "Travelers": "who_3_title",
+                "Rural schools": "who_4_title", "Rural zones": "who_5_title",
+                "Digital content": "who_6_title", "Emergency": "who_7_title"}
+ALT_TEXT = {
+    "Offlined: Wiki Flight sobre Madrid": {
+        "es": "Offlined: Wiki Flight sobre Madrid", "en": "Offlined: Wiki Flight over Madrid",
+        "fr": "Offlined : Wiki Flight au-dessus de Madrid", "pt": "Offlined: Wiki Flight sobre Madrid",
+        "de": "Offlined: Wiki Flight über Madrid", "it": "Offlined: Wiki Flight sopra Madrid",
+        "zh": "Offlined：Wiki Flight 飞越马德里", "hi": "Offlined: मैड्रिड के ऊपर Wiki Flight",
+        "ar": "Offlined: Wiki Flight فوق مدريد", "ru": "Offlined: Wiki Flight над Мадридом"},
+    "Offlined Apps": {
+        "es": "Apps portables dentro de Offlined", "en": "Portable apps inside Offlined",
+        "fr": "Applications portables dans Offlined", "pt": "Apps portáteis dentro do Offlined",
+        "de": "Portable Apps in Offlined", "it": "App portatili dentro Offlined",
+        "zh": "Offlined 中的便携应用", "hi": "Offlined के अंदर पोर्टेबल ऐप्स",
+        "ar": "تطبيقات محمولة داخل Offlined", "ru": "Портативные приложения в Offlined"},
+    "Add-ons": {
+        "es": "Add-ons de Offlined", "en": "Offlined add-ons", "fr": "Modules complémentaires d'Offlined",
+        "pt": "Add-ons do Offlined", "de": "Add-ons für Offlined", "it": "Add-on di Offlined",
+        "zh": "Offlined 插件", "hi": "Offlined ऐड-ऑन", "ar": "إضافات Offlined", "ru": "Дополнения Offlined"},
+    "Offlined Disk": {
+        "es": "Offlined en un SSD externo USB", "en": "Offlined on an external USB SSD",
+        "fr": "Offlined sur un SSD externe USB", "pt": "Offlined num SSD externo USB",
+        "de": "Offlined auf einer externen USB-SSD", "it": "Offlined su un SSD esterno USB",
+        "zh": "装在外置 USB 固态硬盘上的 Offlined", "hi": "बाहरी USB SSD पर Offlined",
+        "ar": "Offlined على قرص SSD خارجي عبر USB", "ru": "Offlined на внешнем USB SSD"},
+    "Álvaro y Eric": {
+        "es": "Álvaro y Eric", "en": "Álvaro and Eric", "fr": "Álvaro et Eric", "pt": "Álvaro e Eric",
+        "de": "Álvaro und Eric", "it": "Álvaro ed Eric", "zh": "Álvaro 和 Eric", "hi": "Álvaro और Eric",
+        "ar": "Álvaro وEric", "ru": "Álvaro и Eric"},
+    "flag": {l: n for l, n in LANG_NAMES.items()},
+}
+
 PRERENDER_JS = r"""
-async () => {
+async (ALT) => {
   const L = window.OFL_PAGE_LANG;
   const T = (window.I18N && window.I18N[L]) || {};
   const raw = await (await fetch(location.pathname, {cache: 'no-store'})).text();
@@ -274,8 +336,17 @@ async () => {
     const k = el.getAttribute('data-i18n');
     if (T[k] !== undefined && el.innerHTML !== T[k]) { el.innerHTML = T[k]; n++; }
   });
+  let a = 0;
+  doc.querySelectorAll('img[alt]').forEach(img => {
+    const k = img.getAttribute('alt');
+    let v = ALT.text[k] && ALT.text[k][L];
+    if (!v && ALT.key[k] && T[ALT.key[k]]) {
+      const tmp = doc.createElement('div'); tmp.innerHTML = T[ALT.key[k]]; v = tmp.textContent.trim();
+    }
+    if (v && v !== k) { img.setAttribute('alt', v); a++; }
+  });
   const dt = raw.match(/^\s*<!DOCTYPE[^>]*>/i);
-  return {n, html: (dt ? dt[0] : '<!DOCTYPE html>') + '\n' + doc.documentElement.outerHTML + '\n'};
+  return {n, a, html: (dt ? dt[0] : '<!DOCTYPE html>') + '\n' + doc.documentElement.outerHTML + '\n'};
 }
 """
 
@@ -297,9 +368,9 @@ def prerender():
                 page.on("pageerror", lambda e, errors=errors: errors.append(str(e)))
                 page.goto(f"{base}/{l}/", wait_until="load")
                 page.wait_for_timeout(1500)
-                res = page.evaluate(PRERENDER_JS)
+                res = page.evaluate(PRERENDER_JS, {"key": ALT_FROM_KEY, "text": ALT_TEXT})
                 (DIST / l / "index.html").write_text(res["html"], encoding="utf-8", newline="")
-                print(f"  {l}: {res['n']} textos traducidos en el HTML" + (f"  (errores JS: {errors[:2]})" if errors else ""))
+                print(f"  {l}: {res['n']} textos y {res['a']} textos alternativos traducidos en el HTML" + (f"  (errores JS: {errors[:2]})" if errors else ""))
                 page.close()
             browser.close()
     finally:
@@ -322,6 +393,10 @@ def main():
     head_top = head_top.replace("initial-scale=1, minimum-scale=1, maximum-scale=1, viewport-fit=cover",
                                 "initial-scale=1, viewport-fit=cover")
     head_top = unescape_xml_blocks(head_top)
+    sdk_b64 = re.search(r"var _SDK_HTML=b64ToStr\('([^']*)'\);", rest)
+    if not sdk_b64:
+        fail("no encuentro el SDK incrustado (_SDK_HTML)")
+    sdk_html = base64.b64decode(sdk_b64.group(1)).decode("utf-8")
     rest = expand_self_closing(common_patches(unescape_xml_blocks(rest)))
     blocks = {l: unescape_xml_blocks(b) for l, b in blocks.items()}
 
@@ -354,6 +429,8 @@ def main():
     (DIST / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
     (DIST / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (DIST / "CNAME").write_text("www.offlined.org\n", encoding="utf-8")
+    (DIST / "assets").mkdir(exist_ok=True)
+    (DIST / "assets" / "sdk-docs.html").write_text(sdk_html, encoding="utf-8", newline="")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
     if STATIC.exists():
         for f in STATIC.rglob("*"):
