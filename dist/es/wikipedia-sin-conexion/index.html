@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Wikipedia sin conexión en Windows, con imágenes y en tu idioma · Offlined</title>
+<meta name='description' content='Cómo tener la Wikipedia entera en tu PC o en un USB y leerla sin internet: cuánto ocupa en cada idioma, paso a paso y qué más puedes hacer con ella.'/>
+<link rel='canonical' href='https://www.offlined.org/es/wikipedia-sin-conexion/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/wikipedia-sin-conexion/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-wikipedia/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-wikipedia/'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/es/wikipedia-sin-conexion/'/>
+<meta property='og:title' content='Wikipedia sin conexión en Windows, con imágenes y en tu idioma · Offlined'/>
+<meta property='og:description' content='Cómo tener la Wikipedia entera en tu PC o en un USB y leerla sin internet: cuánto ocupa en cada idioma, paso a paso y qué más puedes hacer con ella.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Wikipedia sin conexión en tu PC con Windows", "description": "Cómo tener la Wikipedia entera en tu PC o en un USB y leerla sin internet: cuánto ocupa en cada idioma, paso a paso y qué más puedes hacer con ella.", "inLanguage": "es", "url": "https://www.offlined.org/es/wikipedia-sin-conexion/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/es/"}, {"@type": "ListItem", "position": 2, "name": "Wikipedia sin conexión en tu PC con Windows", "item": "https://www.offlined.org/es/wikipedia-sin-conexion/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es legal descargar la Wikipedia?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Sí. El contenido de la Wikipedia tiene licencia libre (CC BY-SA) y Kiwix publica las copias para leer sin conexión precisamente para eso.</p>"}}, {"@type": "Question", "name": "¿Se queda anticuada?", "acceptedAnswer": {"@type": "Answer", "text": "<p>La copia es una foto del momento en que se generó. Kiwix publica versiones nuevas cada cierto tiempo; cuando quieras ponerla al día, descarga la más reciente.</p>"}}, {"@type": "Question", "name": "¿Puedo llevarla en un USB?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Sí. Offlined es portable: copia la carpeta entera (la app y sus datos) a un disco externo y úsala en cualquier PC con Windows. Para que vaya rápido, mejor un SSD USB 3.2.</p>"}}, {"@type": "Question", "name": "¿Funciona en Mac o Linux?", "acceptedAnswer": {"@type": "Answer", "text": "<p>De momento Offlined es solo para Windows 10 y 11 de 64 bits.</p>"}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined es gratis para uso personal. Colegios, organizaciones y empresas necesitan nuestro permiso por escrito: escríbenos a offlined_os@proton.me.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','es')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/es/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descargar Offlined</a>
+  <details class='langs'><summary>ES ▾</summary><ul><li><a href='/es/wikipedia-sin-conexion/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/offline-wikipedia/' hreflang='en' lang='en'>English</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/es/'>Offlined</a> / Guías</nav>
+<h1>Wikipedia sin conexión en tu PC con Windows</h1>
+
+<p class='lead'>Puedes tener la Wikipedia entera en tu ordenador, con imágenes y en tu idioma, y consultarla sin internet. En casa, de viaje, en un pueblo sin cobertura o el día que se cae la red. Te explicamos cuánto ocupa y cómo hacerlo con Offlined.</p>
+
+<img class='hero' src='/img/offlined_hero_v4.png' alt='Offlined con la Wikipedia, los mapas y la IA en un portátil' width='800' height='533'/>
+
+<h2>Qué necesitas</h2>
+<ul>
+  <li>Un PC con <strong>Windows 10 u 11 de 64 bits</strong>.</li>
+  <li><strong>Espacio en disco</strong> para la Wikipedia que elijas (mira la tabla de abajo). Puede estar en el disco del PC o en un disco externo o USB.</li>
+  <li><strong>Internet solo una vez</strong>, para descargar la app y la Wikipedia. Después ya no hace falta.</li>
+</ul>
+
+<h2>¿Cuánto ocupa la Wikipedia?</h2>
+<p>Depende del idioma y de la versión. La <strong>completa</strong> trae todos los artículos con sus imágenes; la versión <strong>sin imágenes</strong> trae el texto completo, y la <strong>mini</strong> solo la introducción de cada artículo.</p>
+<table><thead><tr><th>Idioma</th><th>Completa, con imágenes</th><th>Sin imágenes</th><th>Mini (resúmenes)</th></tr></thead><tbody><tr><td>English</td><td class='n'>116 GB</td><td class='n'>43 GB</td><td class='n'>14 GB</td></tr><tr class='me'><td>Español</td><td class='n'>38 GB</td><td class='n'>9 GB</td><td class='n'>3 GB</td></tr><tr><td>Français</td><td class='n'>54 GB</td><td class='n'>11 GB</td><td class='n'>4 GB</td></tr><tr><td>Português</td><td class='n'>17 GB</td><td class='n'>5 GB</td><td class='n'>2 GB</td></tr><tr><td>Italiano</td><td class='n'>28 GB</td><td class='n'>8,3 GB</td><td class='n'>2 GB</td></tr><tr><td>Deutsch</td><td class='n'>49 GB</td><td class='n'>14 GB</td><td class='n'>4 GB</td></tr><tr><td>中文</td><td class='n'>26 GB</td><td class='n'>12 GB</td><td class='n'>2 GB</td></tr><tr><td>हिन्दी</td><td class='n'>2 GB</td><td class='n'>0,79 GB</td><td class='n'>0,5 GB</td></tr><tr><td>العربية</td><td class='n'>18 GB</td><td class='n'>7,5 GB</td><td class='n'>1,5 GB</td></tr><tr><td>Русский</td><td class='n'>38 GB</td><td class='n'>14 GB</td><td class='n'>4 GB</td></tr></tbody></table>
+<p class='note'>Tamaños aproximados de los archivos actuales; cambian un poco con cada versión nueva.</p>
+
+<h2>Paso a paso</h2>
+<ol class='steps'>
+  <li><strong>Descarga Offlined</strong> desde esta web o desde GitHub y descomprime la carpeta donde quieras: en el PC, en un USB o en un disco externo. No se instala.</li>
+  <li><strong>Ábrelo con <code>offlined.exe</code></strong>. Windows puede mostrar un aviso porque aún no tenemos certificado de firma: pulsa «Más información» y «Ejecutar de todas formas».</li>
+  <li><strong>Elige tu Wikipedia</strong> en las descargas de la app: el idioma y la versión (completa, sin imágenes o mini). Puedes pausar y reanudar la descarga.</li>
+  <li><strong>Desconéctate.</strong> A partir de aquí lees, buscas y navegas por la Wikipedia sin conexión, igual que en la web.</li>
+</ol>
+
+<h2>Más que leer artículos</h2>
+<h3>Una IA que responde con la Wikipedia</h3>
+<p>Offlined trae una IA conversacional que funciona en tu propio PC, Michael Knowledge, y responde apoyándose en los artículos de la Wikipedia, con enlaces para que compruebes de dónde sale cada dato. Ninguna pregunta sale de tu ordenador.</p>
+<h3>WikiÁrboles: la Wikipedia rama a rama</h3>
+<p>26 árboles de conocimiento con más de 35.000 temas (animales, plantas, países, arte, astronomía, el cuerpo humano…). Cada rama lleva a su artículo y puedes ir marcando tu progreso.</p>
+<h3>Otros proyectos de Wikimedia</h3>
+<p>Además de la Wikipedia puedes descargar el Wikcionario, Wikiviajes, Wikiquote y una Wikipedia de medicina, también para leer sin conexión.</p>
+<h3>Todo lo demás, en la misma app</h3>
+<p>Mapas del mundo sin conexión, cursos para aprender en familia, control parental, tu biblioteca de fotos, música y libros, y una oficina completa. <a href='/es/'>Lo ves todo en la página principal</a>.</p>
+
+<h2>Offlined y Kiwix</h2>
+<p>La Wikipedia sin conexión es posible gracias a <a href='https://kiwix.org/'>Kiwix</a>, que la empaqueta en archivos ZIM. Offlined usa esos mismos archivos. Si solo quieres leer la Wikipedia, el lector de Kiwix es una opción estupenda. Offlined es para quien quiere, además, la IA, los mapas y el resto de herramientas juntas y sin conexión.</p>
+
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Es legal descargar la Wikipedia?</summary><p>Sí. El contenido de la Wikipedia tiene licencia libre (CC BY-SA) y Kiwix publica las copias para leer sin conexión precisamente para eso.</p></details>
+<details><summary>¿Se queda anticuada?</summary><p>La copia es una foto del momento en que se generó. Kiwix publica versiones nuevas cada cierto tiempo; cuando quieras ponerla al día, descarga la más reciente.</p></details>
+<details><summary>¿Puedo llevarla en un USB?</summary><p>Sí. Offlined es portable: copia la carpeta entera (la app y sus datos) a un disco externo y úsala en cualquier PC con Windows. Para que vaya rápido, mejor un SSD USB 3.2.</p></details>
+<details><summary>¿Funciona en Mac o Linux?</summary><p>De momento Offlined es solo para Windows 10 y 11 de 64 bits.</p></details>
+<details><summary>¿Cuánto cuesta?</summary><p>Offlined es gratis para uso personal. Colegios, organizaciones y empresas necesitan nuestro permiso por escrito: escríbenos a offlined_os@proton.me.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descargar Offlined</a><div class='note'>Windows 10/11 · 64 bits · portable</div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Otras guías</h2><ul><li><a href='/es/ia-local-sin-internet/'>IA local sin internet</a></li><li><a href='/es/mapas-sin-conexion/'>Mapas sin conexión</a></li><li><a href='/es/ordenador-seguro-para-ninos/'>Ordenador seguro para niños</a></li><li><a href='/es/kit-digital-emergencias/'>Kit digital para emergencias</a></li><li><a href='/es/vuela-sobre-el-mundo-en-3d/'>Vuela sobre el mundo en 3D</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/es/'>Volver a Offlined</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined no está afiliado a la Fundación Wikimedia ni a Kiwix.</p>
+</footer>
+</body>
+</html>

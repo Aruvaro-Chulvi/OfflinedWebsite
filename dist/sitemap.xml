@@ -150,4 +150,88 @@
     <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/'/>
     <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/'/>
   </url>
+  <url>
+    <loc>https://www.offlined.org/es/wikipedia-sin-conexion/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/wikipedia-sin-conexion/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-wikipedia/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-wikipedia/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/offline-wikipedia/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/wikipedia-sin-conexion/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-wikipedia/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-wikipedia/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/es/ia-local-sin-internet/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ia-local-sin-internet/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-ai/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-ai/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/offline-ai/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ia-local-sin-internet/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-ai/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-ai/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/es/mapas-sin-conexion/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/mapas-sin-conexion/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-maps/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-maps/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/offline-maps/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/mapas-sin-conexion/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-maps/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-maps/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/es/ordenador-seguro-para-ninos/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ordenador-seguro-para-ninos/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/safe-computer-for-kids/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/safe-computer-for-kids/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/safe-computer-for-kids/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ordenador-seguro-para-ninos/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/safe-computer-for-kids/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/safe-computer-for-kids/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/es/kit-digital-emergencias/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/kit-digital-emergencias/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/emergency-digital-kit/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/emergency-digital-kit/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/emergency-digital-kit/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/kit-digital-emergencias/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/emergency-digital-kit/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/emergency-digital-kit/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/es/vuela-sobre-el-mundo-en-3d/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/vuela-sobre-el-mundo-en-3d/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/fly-over-the-world-in-3d/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/fly-over-the-world-in-3d/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/fly-over-the-world-in-3d/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/vuela-sobre-el-mundo-en-3d/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/fly-over-the-world-in-3d/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/fly-over-the-world-in-3d/'/>
+  </url>
 </urlset>

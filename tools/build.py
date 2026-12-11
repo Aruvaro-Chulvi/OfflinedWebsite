@@ -28,6 +28,9 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import topics as topics_mod  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "index.blogger.html"
 IMG_CACHE = ROOT / "src" / "img"
@@ -205,8 +208,10 @@ def only_own_language(rest, lang):
     return rest[:start] + json.dumps(keep, ensure_ascii=False, indent=1) + rest[end:]
 
 
-def build_page(lang, head_top, head_block, rest):
+def build_page(lang, head_top, head_block, rest, guides=""):
     page = head_top + head_block + "\n" + hreflang_links() + only_own_language(rest, lang)
+    if guides:
+        page = must_sub(r"(<footer class='footer'>)", guides + "\n\\1", page, "el pie de la web", count=1)
     page = page.replace(f"{SITE}/?lang={lang}", page_url(lang))
     page = must_sub(r"<html lang='es'[^>]*>",
                     f"<html lang='{lang}' dir='{'rtl' if lang == 'ar' else 'ltr'}'>",
@@ -269,13 +274,16 @@ NOT_FOUND = """<!DOCTYPE html>
 """
 
 
-def sitemap():
+def sitemap(topic_groups=()):
     today = date.today().isoformat()
     urls = []
-    for l in LANGS:
-        alts = "".join(f"\n    <xhtml:link rel='alternate' hreflang='{a}' href='{page_url(a)}'/>" for a in LANGS)
-        alts += f"\n    <xhtml:link rel='alternate' hreflang='x-default' href='{SITE}/'/>"
-        urls.append(f"  <url>\n    <loc>{page_url(l)}</loc>\n    <lastmod>{today}</lastmod>{alts}\n  </url>")
+    groups = [({l: page_url(l) for l in LANGS}, f"{SITE}/")]
+    groups += [(g, g.get("en") or next(iter(g.values()))) for g in topic_groups]
+    for group, default in groups:
+        for l, loc in group.items():
+            alts = "".join(f"\n    <xhtml:link rel='alternate' hreflang='{a}' href='{u}'/>" for a, u in group.items())
+            alts += f"\n    <xhtml:link rel='alternate' hreflang='x-default' href='{default}'/>"
+            urls.append(f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{today}</lastmod>{alts}\n  </url>")
     return ("<?xml version='1.0' encoding='UTF-8'?>\n"
             "<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9' xmlns:xhtml='http://www.w3.org/1999/xhtml'>\n"
             + "\n".join(urls) + "\n</urlset>\n")
@@ -408,6 +416,13 @@ def main():
     blocks = dict(zip(LANGS, blk))
     print(f"  {len(mapping)} imágenes")
 
+    zm = re.search(r"var Z = (\{\"wiki\".*?\});", rest)
+    if not zm:
+        fail("no encuentro los tamaños de la calculadora (var Z)")
+    tctx = {"site": SITE, "langs": LANGS, "names": LANG_NAMES, "download": DOWNLOAD_URL,
+            "today": date.today().isoformat(), "wiki_sizes": json.loads(zm.group(1))["wiki"],
+            "topics": topics_mod.load_topics(LANGS)}
+
     print("3/5 Generando páginas por idioma...")
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -416,7 +431,7 @@ def main():
         shutil.copy2(IMG_CACHE / name, DIST / "img" / name)
     for l in LANGS:
         (DIST / l).mkdir()
-        page = build_page(l, head_top, blocks[l], rest)
+        page = build_page(l, head_top, blocks[l], rest, topics_mod.footer_links(l, tctx["topics"]))
         if "<b:" in page or "data:blog" in page:
             fail(f"quedan etiquetas de Blogger en /{l}/")
         (DIST / l / "index.html").write_text(page, encoding="utf-8", newline="")
@@ -426,7 +441,9 @@ def main():
     print("4/5 Raíz, 404, sitemap, robots, CNAME...")
     (DIST / "index.html").write_text(root_page(og_image), encoding="utf-8")
     (DIST / "404.html").write_text(NOT_FOUND, encoding="utf-8")
-    (DIST / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
+    groups = topics_mod.build_topics(DIST, tctx)
+    print(f"  {sum(len(g) for g in groups)} páginas de guías ({len(groups)} temas)")
+    (DIST / "sitemap.xml").write_text(sitemap(groups), encoding="utf-8")
     (DIST / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (DIST / "CNAME").write_text("www.offlined.org\n", encoding="utf-8")
     (DIST / "assets").mkdir(exist_ok=True)

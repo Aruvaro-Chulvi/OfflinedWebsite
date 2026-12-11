@@ -1,0 +1,275 @@
+"""
+Páginas por tema (guías): src/pages/<tema>/<idioma>.html  ->  dist/<idioma>/<slug>/index.html
+
+Cada archivo empieza con una cabecera entre líneas '---':
+
+    ---
+    slug: wikipedia-sin-conexion
+    title: Título para Google (≈ 60 caracteres)
+    description: Descripción para Google (≈ 150 caracteres)
+    nav: Texto corto del enlace en el pie de la web
+    ---
+    <h1>...</h1>
+    ... HTML del artículo ...
+
+Marcadores que el generador sustituye:
+    {{wiki_sizes}}   tabla de tamaños de Wikipedia por idioma (datos de la calculadora de la web)
+    {{download}}     botón de descarga
+    {{faq}} ... {{/faq}}  preguntas frecuentes: cada <details><summary>P</summary>R</details>
+                     también se publica como FAQPage para Google
+"""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PAGES = ROOT / "src" / "pages"
+
+UI = {
+    "es": {"home": "Inicio", "guides": "Guías", "download": "Descargar Offlined", "dl_note": "Windows 10/11 · 64 bits · portable",
+           "lang": "Idioma", "other": "Otras guías", "full": "Completa, con imágenes", "nopic": "Sin imágenes",
+           "mini": "Mini (resúmenes)", "language": "Idioma", "gb": "GB", "updated": "Actualizado", "back": "Volver a Offlined",
+           "footer": "Offlined no está afiliado a la Fundación Wikimedia ni a Kiwix."},
+    "en": {"home": "Home", "guides": "Guides", "download": "Download Offlined", "dl_note": "Windows 10/11 · 64-bit · portable",
+           "lang": "Language", "other": "More guides", "full": "Full, with images", "nopic": "No images",
+           "mini": "Mini (intros only)", "language": "Language", "gb": "GB", "updated": "Updated", "back": "Back to Offlined",
+           "footer": "Offlined is not affiliated with the Wikimedia Foundation or Kiwix."},
+    "fr": {"home": "Accueil", "guides": "Guides", "download": "Télécharger Offlined", "dl_note": "Windows 10/11 · 64 bits · portable",
+           "lang": "Langue", "other": "Autres guides", "full": "Complète, avec images", "nopic": "Sans images",
+           "mini": "Mini (résumés)", "language": "Langue", "gb": "Go", "updated": "Mis à jour", "back": "Retour à Offlined",
+           "footer": "Offlined n'est affilié ni à la Wikimedia Foundation ni à Kiwix."},
+    "pt": {"home": "Início", "guides": "Guias", "download": "Descarregar o Offlined", "dl_note": "Windows 10/11 · 64 bits · portátil",
+           "lang": "Idioma", "other": "Outros guias", "full": "Completa, com imagens", "nopic": "Sem imagens",
+           "mini": "Mini (resumos)", "language": "Idioma", "gb": "GB", "updated": "Atualizado", "back": "Voltar ao Offlined",
+           "footer": "O Offlined não é afiliado à Wikimedia Foundation nem ao Kiwix."},
+    "de": {"home": "Start", "guides": "Anleitungen", "download": "Offlined herunterladen", "dl_note": "Windows 10/11 · 64 Bit · portabel",
+           "lang": "Sprache", "other": "Weitere Anleitungen", "full": "Vollständig, mit Bildern", "nopic": "Ohne Bilder",
+           "mini": "Mini (nur Einleitungen)", "language": "Sprache", "gb": "GB", "updated": "Aktualisiert", "back": "Zurück zu Offlined",
+           "footer": "Offlined steht in keiner Verbindung zur Wikimedia Foundation oder zu Kiwix."},
+    "it": {"home": "Home", "guides": "Guide", "download": "Scarica Offlined", "dl_note": "Windows 10/11 · 64 bit · portatile",
+           "lang": "Lingua", "other": "Altre guide", "full": "Completa, con immagini", "nopic": "Senza immagini",
+           "mini": "Mini (solo introduzioni)", "language": "Lingua", "gb": "GB", "updated": "Aggiornato", "back": "Torna a Offlined",
+           "footer": "Offlined non è affiliato alla Wikimedia Foundation né a Kiwix."},
+    "zh": {"home": "首页", "guides": "指南", "download": "下载 Offlined", "dl_note": "Windows 10/11 · 64 位 · 便携版",
+           "lang": "语言", "other": "更多指南", "full": "完整版（含图片）", "nopic": "无图片", "mini": "精简版（仅摘要）",
+           "language": "语言", "gb": "GB", "updated": "更新于", "back": "返回 Offlined",
+           "footer": "Offlined 与维基媒体基金会及 Kiwix 无任何关联。"},
+    "hi": {"home": "होम", "guides": "गाइड", "download": "Offlined डाउनलोड करें", "dl_note": "Windows 10/11 · 64-बिट · पोर्टेबल",
+           "lang": "भाषा", "other": "और गाइड", "full": "पूर्ण, चित्रों सहित", "nopic": "बिना चित्रों के", "mini": "मिनी (केवल सारांश)",
+           "language": "भाषा", "gb": "GB", "updated": "अपडेट", "back": "Offlined पर वापस",
+           "footer": "Offlined का विकिमीडिया फ़ाउंडेशन या Kiwix से कोई संबंध नहीं है।"},
+    "ar": {"home": "الرئيسية", "guides": "أدلة", "download": "تنزيل Offlined", "dl_note": "Windows 10/11 · 64 بت · محمول",
+           "lang": "اللغة", "other": "أدلة أخرى", "full": "كاملة مع الصور", "nopic": "بدون صور", "mini": "مصغّرة (الملخصات فقط)",
+           "language": "اللغة", "gb": "غ.ب", "updated": "آخر تحديث", "back": "العودة إلى Offlined",
+           "footer": "لا يرتبط Offlined بمؤسسة ويكيميديا ولا بـ Kiwix."},
+    "ru": {"home": "Главная", "guides": "Руководства", "download": "Скачать Offlined", "dl_note": "Windows 10/11 · 64 бит · портативная",
+           "lang": "Язык", "other": "Другие руководства", "full": "Полная, с изображениями", "nopic": "Без изображений",
+           "mini": "Мини (только вступления)", "language": "Язык", "gb": "ГБ", "updated": "Обновлено", "back": "Вернуться в Offlined",
+           "footer": "Offlined не связан с Фондом Викимедиа или Kiwix."},
+}
+
+CSS = """
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+"""
+
+
+def parse(path):
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"﻿?---\s*\n(.*?)\n---\s*\n(.*)", text, re.S)
+    if not m:
+        raise SystemExit(f"ERROR: {path} no empieza con la cabecera ---")
+    meta = {}
+    for line in m.group(1).splitlines():
+        if ":" in line:
+            k, v = line.split(":", 1)
+            meta[k.strip()] = v.strip()
+    for k in ("slug", "title", "description", "nav"):
+        if not meta.get(k):
+            raise SystemExit(f"ERROR: a {path} le falta '{k}' en la cabecera")
+    return meta, m.group(2)
+
+
+def load_topics(langs):
+    """{topic: {lang: (meta, body)}} for every src/pages/<topic>/<lang>.html."""
+    topics = {}
+    if not PAGES.exists():
+        return topics
+    order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight"]
+    dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
+                  key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
+    for d in dirs:
+        for l in langs:
+            f = d / f"{l}.html"
+            if f.exists():
+                topics.setdefault(d.name, {})[l] = parse(f)
+    return topics
+
+
+def wiki_table(lang, sizes, names):
+    u = UI[lang]
+    def fmt(v):
+        if v is None:
+            return "—"
+        return (f"{v:g}" if v >= 1 else f"{v:.2g}").replace(".", "," if lang in ("es", "fr", "pt", "de", "it", "ru") else ".") + " " + u["gb"]
+    rows = []
+    for l, s in sizes.items():
+        cls = " class='me'" if l == lang else ""
+        rows.append(f"<tr{cls}><td>{names[l]}</td><td class='n'>{fmt(s.get('maxi'))}</td>"
+                    f"<td class='n'>{fmt(s.get('nopic'))}</td><td class='n'>{fmt(s.get('mini'))}</td></tr>")
+    return (f"<table><thead><tr><th>{u['language']}</th><th>{u['full']}</th><th>{u['nopic']}</th><th>{u['mini']}</th></tr></thead>"
+            f"<tbody>{''.join(rows)}</tbody></table>")
+
+
+def render(topic, lang, meta, body, ctx):
+    u = UI[lang]
+    site, langs, names = ctx["site"], ctx["langs"], ctx["names"]
+    versions = ctx["topics"][topic]
+    url = f"{site}/{lang}/{meta['slug']}/"
+
+    body = body.replace("{{wiki_sizes}}", wiki_table(lang, ctx["wiki_sizes"], names))
+    body = body.replace("{{download}}", f"<div class='cta'><a class='btn' href='{ctx['download']}'>{u['download']}</a>"
+                                        f"<div class='note'>{u['dl_note']}</div></div>")
+    faq = []
+    def faq_block(m):
+        for q, a in re.findall(r"<details>\s*<summary>(.*?)</summary>(.*?)</details>", m.group(1), re.S):
+            faq.append({"@type": "Question", "name": html.unescape(re.sub(r"<[^>]+>", "", q)).strip(),
+                        "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"\s+", " ", a).strip()}})
+        return m.group(1)
+    body = re.sub(r"\{\{faq\}\}(.*?)\{\{/faq\}\}", faq_block, body, flags=re.S)
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
+    h1_text = html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else meta["title"]
+
+    alts = "\n".join(f"<link rel='alternate' hreflang='{l}' href='{site}/{l}/{versions[l][0]['slug']}/'/>"
+                     for l in langs if l in versions)
+    alts += f"\n<link rel='alternate' hreflang='x-default' href='{site}/{'en' if 'en' in versions else lang}/{versions.get('en', versions[lang])[0]['slug']}/'/>"
+    lang_links = "".join(f"<li><a href='/{l}/{versions[l][0]['slug']}/' hreflang='{l}' lang='{l}'>{names[l]}</a></li>"
+                         for l in langs if l in versions)
+    others = [(t, v[lang][0]) for t, v in ctx["topics"].items() if t != topic and lang in v]
+    more = ""
+    if others:
+        more = (f"<nav class='more box'><h2 style='margin-top:0'>{u['other']}</h2><ul>"
+                + "".join(f"<li><a href='/{lang}/{m['slug']}/'>{html.escape(m['nav'])}</a></li>" for t, m in others)
+                + "</ul></nav>")
+
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1_text, "description": meta["description"], "inLanguage": lang,
+         "url": url, "image": f"{site}/img/offlined_og_v4.jpg", "dateModified": ctx["today"],
+         "author": {"@type": "Organization", "name": "Offlined", "url": f"{site}/"},
+         "publisher": {"@id": f"{site}/#org"}, "about": {"@id": f"{site}/#app"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Offlined", "item": f"{site}/{lang}/"},
+            {"@type": "ListItem", "position": 2, "name": h1_text, "item": url}]},
+    ]}
+    if faq:
+        ld["@graph"].append({"@type": "FAQPage", "mainEntity": faq})
+
+    rtl = " dir='rtl'" if lang == "ar" else ""
+    return f"""<!DOCTYPE html>
+<html lang='{lang}'{rtl}>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>{html.escape(meta['title'])}</title>
+<meta name='description' content='{html.escape(meta['description'], quote=True)}'/>
+<link rel='canonical' href='{url}'/>
+{alts}
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='{url}'/>
+<meta property='og:title' content='{html.escape(meta['title'], quote=True)}'/>
+<meta property='og:description' content='{html.escape(meta['description'], quote=True)}'/>
+<meta property='og:image' content='{site}/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>{CSS}</style>
+<script type='application/ld+json'>{json.dumps(ld, ensure_ascii=False)}</script>
+<script>try{{localStorage.setItem('offlined_lang','{lang}')}}catch(e){{}}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/{lang}/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='{ctx['download']}'>{u['download']}</a>
+  <details class='langs'><summary>{lang.upper()} ▾</summary><ul>{lang_links}</ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/{lang}/'>Offlined</a> / {html.escape(u['guides'])}</nav>
+{body}
+{more}
+</main>
+<footer>
+  <p><a href='/{lang}/'>{u['back']}</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>{u['footer']}</p>
+</footer>
+</body>
+</html>
+"""
+
+
+def footer_links(lang, topics):
+    """Small 'Guides' block injected into the main page of each language."""
+    items = [(v[lang][0]) for t, v in topics.items() if lang in v]
+    if not items:
+        return ""
+    links = " · ".join(f"<a href='/{lang}/{m['slug']}/'>{html.escape(m['nav'])}</a>" for m in items)
+    return (f"<nav class='ofl-guides' style='max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f'>"
+            f"<strong style='color:#b4c0d4'>{UI[lang]['guides']}:</strong> {links}</nav>")
+
+
+def build_topics(dist, ctx):
+    """Writes every topic page. Returns the list of (lang -> url) groups for the sitemap."""
+    groups = []
+    for topic, versions in ctx["topics"].items():
+        group = {}
+        for lang, (meta, body) in versions.items():
+            out = dist / lang / meta["slug"] / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(render(topic, lang, meta, body, ctx), encoding="utf-8")
+            group[lang] = f"{ctx['site']}/{lang}/{meta['slug']}/"
+        groups.append(group)
+    return groups

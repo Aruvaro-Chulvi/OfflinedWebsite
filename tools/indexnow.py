@@ -7,17 +7,20 @@ Avisa a los buscadores (Bing, Yandex, Seznam, Naver... via IndexNow) de que la w
 La clave es pública por diseño: vive en https://www.offlined.org/911f1d66ff1a52e14eee5a8b9374edb0.txt
 """
 import json
+import re
+from pathlib import Path
 import sys
 import urllib.request
 
 sys.path.insert(0, __import__("os").path.dirname(__file__))
-from build import LANGS, SITE  # noqa: E402
+from build import SITE  # noqa: E402
 
 KEY = "911f1d66ff1a52e14eee5a8b9374edb0"
 
 
 def main():
-    urls = [f"{SITE}/"] + [f"{SITE}/{l}/" for l in LANGS] + [f"{SITE}/llms.txt"]
+    sm = (Path(__file__).resolve().parent.parent / "dist" / "sitemap.xml").read_text(encoding="utf-8")
+    urls = [f"{SITE}/"] + re.findall(r"<loc>([^<]+)</loc>", sm) + [f"{SITE}/llms.txt"]
     body = json.dumps({"host": "www.offlined.org", "key": KEY,
                        "keyLocation": f"{SITE}/{KEY}.txt", "urlList": urls}).encode()
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
