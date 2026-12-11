@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang='zh'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>离线维基百科：在 Windows 电脑上阅读带图片的中文维基 · Offlined</title>
+<meta name='description' content='如何把整个维基百科存到电脑或 U 盘里，不联网也能阅读：各语言版本有多大、详细步骤，以及除了阅读还能用它做什么。'/>
+<link rel='canonical' href='https://www.offlined.org/zh/offline-wikipedia/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/wikipedia-sin-conexion/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-wikipedia/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/wikipedia-hors-ligne/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/wikipedia-offline/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/wikipedia-offline/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/wikipedia-offline/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/offline-wikipedia/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/offline-wikipedia/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/offline-wikipedia/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/offline-wikipedia/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-wikipedia/'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/zh/offline-wikipedia/'/>
+<meta property='og:title' content='离线维基百科：在 Windows 电脑上阅读带图片的中文维基 · Offlined'/>
+<meta property='og:description' content='如何把整个维基百科存到电脑或 U 盘里，不联网也能阅读：各语言版本有多大、详细步骤，以及除了阅读还能用它做什么。'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "在你的 Windows 电脑上离线使用维基百科", "description": "如何把整个维基百科存到电脑或 U 盘里，不联网也能阅读：各语言版本有多大、详细步骤，以及除了阅读还能用它做什么。", "inLanguage": "zh", "url": "https://www.offlined.org/zh/offline-wikipedia/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "在你的 Windows 电脑上离线使用维基百科", "item": "https://www.offlined.org/zh/offline-wikipedia/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "下载维基百科合法吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>合法。维基百科的内容采用自由许可（CC BY-SA），Kiwix 发布离线副本正是为了让人们这样使用。</p>"}}, {"@type": "Question", "name": "内容会过时吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>离线副本是制作那一刻的快照。Kiwix 会不定期发布新版本；想更新时，下载最新版本即可。</p>"}}, {"@type": "Question", "name": "可以放在 U 盘里随身携带吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>可以。Offlined 是便携版：把整个文件夹（应用及其数据）复制到外置硬盘，就能在任何 Windows 电脑上使用。用 USB 3.2 固态硬盘可以保持流畅。</p>"}}, {"@type": "Question", "name": "能在 Mac 或 Linux 上使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>目前 Offlined 仅支持 64 位 Windows 10 和 11。</p>"}}, {"@type": "Question", "name": "需要付费吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined 个人使用免费。学校、组织和公司需要我们的书面许可：请发邮件至 offlined_os@proton.me。</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','zh')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/zh/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a>
+  <details class='langs'><summary>ZH ▾</summary><ul><li><a href='/es/wikipedia-sin-conexion/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/offline-wikipedia/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/wikipedia-hors-ligne/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/wikipedia-offline/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/wikipedia-offline/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/wikipedia-offline/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/offline-wikipedia/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/offline-wikipedia/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/offline-wikipedia/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/offline-wikipedia/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/zh/'>Offlined</a> / 指南</nav>
+<h1>在你的 Windows 电脑上离线使用维基百科</h1>
+
+<p class='lead'>你可以把整个维基百科存到电脑里，带图片、用你的语言，不联网也能阅读：在家里、旅途中、没有信号的地方，或者网络中断的那一天。下面告诉你它需要多少空间，以及如何用 Offlined 做到。</p>
+
+<img class='hero' src='/img/offlined_hero_v4.png' alt='笔记本电脑上的 Offlined，包含维基百科、地图和 AI' width='800' height='533'/>
+
+<h2>你需要准备什么</h2>
+<ul>
+  <li>一台装有 <strong>64 位 Windows 10 或 11</strong> 的电脑。</li>
+  <li>足够存放所选维基百科的<strong>磁盘空间</strong>（见下表）。可以放在电脑本身，也可以放在外置硬盘或 U 盘上。</li>
+  <li><strong>只需联网一次</strong>，用来下载应用和维基百科。之后就不再需要网络。</li>
+</ul>
+
+<h2>维基百科有多大？</h2>
+<p>这取决于语言和版本。<strong>完整版</strong>包含所有条目及其图片；<strong>无图版</strong>包含全部文字；<strong>迷你版</strong>只有每篇条目的导言部分。</p>
+<table><thead><tr><th>语言</th><th>完整版（含图片）</th><th>无图片</th><th>精简版（仅摘要）</th></tr></thead><tbody><tr><td>English</td><td class='n'>116 GB</td><td class='n'>43 GB</td><td class='n'>14 GB</td></tr><tr><td>Español</td><td class='n'>38 GB</td><td class='n'>9 GB</td><td class='n'>3 GB</td></tr><tr><td>Français</td><td class='n'>54 GB</td><td class='n'>11 GB</td><td class='n'>4 GB</td></tr><tr><td>Português</td><td class='n'>17 GB</td><td class='n'>5 GB</td><td class='n'>2 GB</td></tr><tr><td>Italiano</td><td class='n'>28 GB</td><td class='n'>8.3 GB</td><td class='n'>2 GB</td></tr><tr><td>Deutsch</td><td class='n'>49 GB</td><td class='n'>14 GB</td><td class='n'>4 GB</td></tr><tr class='me'><td>中文</td><td class='n'>26 GB</td><td class='n'>12 GB</td><td class='n'>2 GB</td></tr><tr><td>हिन्दी</td><td class='n'>2 GB</td><td class='n'>0.79 GB</td><td class='n'>0.5 GB</td></tr><tr><td>العربية</td><td class='n'>18 GB</td><td class='n'>7.5 GB</td><td class='n'>1.5 GB</td></tr><tr><td>Русский</td><td class='n'>38 GB</td><td class='n'>14 GB</td><td class='n'>4 GB</td></tr></tbody></table>
+<p class='note'>以上为当前文件的大致大小，每次发布新版本时会略有变化。</p>
+
+<h2>操作步骤</h2>
+<ol class='steps'>
+  <li><strong>下载 Offlined</strong>：从本网站或 GitHub 下载，并把文件夹解压到任意位置：电脑、U 盘或外置硬盘均可。无需安装。</li>
+  <li><strong>用 <code>offlined.exe</code> 打开</strong>。由于我们还没有代码签名证书，Windows 可能会弹出警告：点击“更多信息”，再点击“仍要运行”。</li>
+  <li><strong>选择你的维基百科</strong>：在应用的下载页面中选择语言和版本（完整版、无图版或迷你版）。下载可以暂停和继续。</li>
+  <li><strong>断开网络。</strong>从现在起，你可以离线阅读、搜索和浏览维基百科，和在网页上一样。</li>
+</ol>
+
+<h2>不只是阅读条目</h2>
+<h3>用维基百科回答问题的 AI</h3>
+<p>Offlined 自带一个在你自己电脑上运行的对话式 AI——Michael Knowledge。它根据维基百科条目回答问题，并附上链接，方便你核实每条信息的出处。你提出的任何问题都不会离开你的电脑。</p>
+<h3>维基树：一枝一叶地探索维基百科</h3>
+<p>26 棵知识树，涵盖 35,000 多个主题（动物、植物、国家、艺术、天文、人体……）。每个分支都通向对应的条目，你还能随时查看自己的学习进度。</p>
+<h3>其他维基媒体项目</h3>
+<p>除了维基百科，你还可以下载维基词典、维基导游、维基语录和医学维基百科，同样可以离线阅读。</p>
+<h3>其他一切，都在同一个应用里</h3>
+<p>离线世界地图、适合全家一起学习的课程、家长控制、你的照片、音乐和书籍库，以及一整套办公软件。<a href='/zh/'>在首页查看全部功能</a>。</p>
+
+<h2>Offlined 与 Kiwix</h2>
+<p>离线维基百科得以实现，要归功于 <a href='https://kiwix.org/'>Kiwix</a>，它把维基百科打包成 ZIM 文件。Offlined 使用的正是这些文件。如果你只想阅读维基百科，Kiwix 阅读器是很好的选择。Offlined 适合那些还想离线使用 AI、地图和其他工具、并把它们集中在一起的人。</p>
+
+
+<h2>常见问题</h2>
+<details><summary>下载维基百科合法吗？</summary><p>合法。维基百科的内容采用自由许可（CC BY-SA），Kiwix 发布离线副本正是为了让人们这样使用。</p></details>
+<details><summary>内容会过时吗？</summary><p>离线副本是制作那一刻的快照。Kiwix 会不定期发布新版本；想更新时，下载最新版本即可。</p></details>
+<details><summary>可以放在 U 盘里随身携带吗？</summary><p>可以。Offlined 是便携版：把整个文件夹（应用及其数据）复制到外置硬盘，就能在任何 Windows 电脑上使用。用 USB 3.2 固态硬盘可以保持流畅。</p></details>
+<details><summary>能在 Mac 或 Linux 上使用吗？</summary><p>目前 Offlined 仅支持 64 位 Windows 10 和 11。</p></details>
+<details><summary>需要付费吗？</summary><p>Offlined 个人使用免费。学校、组织和公司需要我们的书面许可：请发邮件至 offlined_os@proton.me。</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a><div class='note'>Windows 10/11 · 64 位 · 便携版</div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>更多指南</h2><ul><li><a href='/zh/offline-ai/'>离线本地 AI</a></li><li><a href='/zh/offline-maps/'>离线地图</a></li><li><a href='/zh/safe-computer-for-kids/'>儿童安全电脑</a></li><li><a href='/zh/emergency-digital-kit/'>应急数字工具包</a></li><li><a href='/zh/fly-over-the-world-in-3d/'>3D 飞越世界</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/zh/'>返回 Offlined</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined 与维基媒体基金会及 Kiwix 无任何关联。</p>
+</footer>
+</body>
+</html>

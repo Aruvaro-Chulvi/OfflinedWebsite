@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Wiki Flight : survole le monde réel en 3D, sans internet · Offlined</title>
+<meta name='description' content='Survole ta ville ou n&#x27;importe quel endroit du monde en 3D, avec relief, bâtiments et aéroports réels, hors ligne, et découvre l&#x27;article Wikipédia de chaque lieu.'/>
+<link rel='canonical' href='https://www.offlined.org/fr/survoler-le-monde-en-3d/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/vuela-sobre-el-mundo-en-3d/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/fly-over-the-world-in-3d/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/survoler-le-monde-en-3d/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/voar-sobre-o-mundo-em-3d/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/die-welt-in-3d-ueberfliegen/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/sorvola-il-mondo-in-3d/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/fly-over-the-world-in-3d/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/fly-over-the-world-in-3d/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/fly-over-the-world-in-3d/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/fly-over-the-world-in-3d/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/fly-over-the-world-in-3d/'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/fr/survoler-le-monde-en-3d/'/>
+<meta property='og:title' content='Wiki Flight : survole le monde réel en 3D, sans internet · Offlined'/>
+<meta property='og:description' content='Survole ta ville ou n&#x27;importe quel endroit du monde en 3D, avec relief, bâtiments et aéroports réels, hors ligne, et découvre l&#x27;article Wikipédia de chaque lieu.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Wiki Flight : survole le monde réel en 3D, sans internet", "description": "Survole ta ville ou n'importe quel endroit du monde en 3D, avec relief, bâtiments et aéroports réels, hors ligne, et découvre l'article Wikipédia de chaque lieu.", "inLanguage": "fr", "url": "https://www.offlined.org/fr/survoler-le-monde-en-3d/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/fr/"}, {"@type": "ListItem", "position": 2, "name": "Wiki Flight : survole le monde réel en 3D, sans internet", "item": "https://www.offlined.org/fr/survoler-le-monde-en-3d/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Est-ce un simulateur de vol réaliste ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>C'est un vol pour explorer et apprendre, pas un simulateur professionnel ni un outil de navigation réelle. Ce qui compte, c'est le monde que tu survoles et ce que tu apprends sur lui.</p>"}}, {"@type": "Question", "name": "Faut-il internet ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Non. Il survole les cartes que tu as déjà téléchargées. Tu n'as besoin d'une connexion que pour les télécharger la première fois.</p>"}}, {"@type": "Question", "name": "Puis-je voler n'importe où ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Au-dessus de toute zone dont tu as la carte tout en détail : ta ville, un pays ou le monde entier.</p>"}}, {"@type": "Question", "name": "Puis-je proposer un monument en 3D ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Oui. Les monuments sont créés par la communauté : si tu modélises en 3D, consulte la liste des monuments demandés sur la page GitHub d'OfflinedLandmarks3D.</p>"}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined est gratuit pour un usage personnel. Les écoles, organisations et entreprises ont besoin de notre autorisation écrite : offlined_os@proton.me.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','fr')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/fr/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a>
+  <details class='langs'><summary>FR ▾</summary><ul><li><a href='/es/vuela-sobre-el-mundo-en-3d/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/fly-over-the-world-in-3d/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/survoler-le-monde-en-3d/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/voar-sobre-o-mundo-em-3d/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/die-welt-in-3d-ueberfliegen/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/sorvola-il-mondo-in-3d/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/fly-over-the-world-in-3d/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/fly-over-the-world-in-3d/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/fly-over-the-world-in-3d/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/fly-over-the-world-in-3d/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/fr/'>Offlined</a> / Guides</nav>
+<h1>Wiki Flight : survole le monde réel en 3D, sans internet</h1>
+
+<p class='lead'>Décolle de ta ville et survole de vraies montagnes, côtes et bâtiments, hors ligne. Wiki Flight est le mode de vol d'Offlined : il fonctionne avec les cartes que tu as déjà téléchargées, et chaque lieu que tu survoles mène à son article Wikipédia.</p>
+
+<img class='hero' src='/img/offlined_hero_v4.png' alt='Wiki Flight survolant Madrid dans Offlined' width='800' height='533'/>
+
+<h2>Ce que tu peux faire</h2>
+<h3>Survoler le monde réel</h3>
+<p>Relief, bâtiments, forêts et aéroports réels, sur tes cartes Offlined.</p>
+<h3>Choisir ton avion, l'heure et la météo</h3>
+<p>Avion léger, hydravion, avion de voltige, avion de ligne ou chasseur, avec l'heure, la météo et la saison de ton choix.</p>
+<h3>Explorer et apprendre</h3>
+<p>En mode Explorer, des anneaux apparaissent au-dessus des articles Wikipédia proches : traverse-les, lis-les et gagne leurs cartes pour ton WikiAlbum.</p>
+<h3>Monuments en 3D</h3>
+<p>Des monuments modélisés par la communauté, placés là où ils se trouvent vraiment. Ils se téléchargent à part, seulement ceux que tu choisis.</p>
+
+<h2>Comment commencer à voler</h2>
+<ol class='steps'>
+  <li><strong>Télécharge Offlined</strong> et décompresse le dossier où tu veux. Rien à installer.</li>
+  <li><strong>Télécharge la carte</strong> de la zone que tu veux survoler, tout en détail, ainsi que le relief de Mers et Océans. <a href='/fr/cartes-hors-ligne/'>Comment avoir des cartes hors ligne</a>.</li>
+  <li><strong>Décolle.</strong> Dans Cartes, appuie sur le bouton ✈️ ou fais un clic droit sur la carte et choisis « Voler d'ici ».</li>
+</ol>
+
+<h2>Et sous la mer aussi : Wiki Submarine</h2>
+<p>Navires et avions engloutis en 3D, à l'échelle réelle, sur le relief des fonds marins. Tu descends jusqu'à l'épave avec la profondeur à l'écran, tu l'explores phares allumés, et « Voir comment il était » te montre le navire avant son naufrage. Tu le trouveras dans Monde → Mers et Océans → Épaves 3D.</p>
+
+
+<h2>Questions fréquentes</h2>
+<details><summary>Est-ce un simulateur de vol réaliste ?</summary><p>C'est un vol pour explorer et apprendre, pas un simulateur professionnel ni un outil de navigation réelle. Ce qui compte, c'est le monde que tu survoles et ce que tu apprends sur lui.</p></details>
+<details><summary>Faut-il internet ?</summary><p>Non. Il survole les cartes que tu as déjà téléchargées. Tu n'as besoin d'une connexion que pour les télécharger la première fois.</p></details>
+<details><summary>Puis-je voler n'importe où ?</summary><p>Au-dessus de toute zone dont tu as la carte tout en détail : ta ville, un pays ou le monde entier.</p></details>
+<details><summary>Puis-je proposer un monument en 3D ?</summary><p>Oui. Les monuments sont créés par la communauté : si tu modélises en 3D, consulte la liste des monuments demandés sur la page GitHub d'OfflinedLandmarks3D.</p></details>
+<details><summary>Combien ça coûte ?</summary><p>Offlined est gratuit pour un usage personnel. Les écoles, organisations et entreprises ont besoin de notre autorisation écrite : offlined_os@proton.me.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a><div class='note'>Windows 10/11 · 64 bits · portable</div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Autres guides</h2><ul><li><a href='/fr/wikipedia-hors-ligne/'>Wikipédia hors ligne</a></li><li><a href='/fr/ia-locale-sans-internet/'>IA locale sans internet</a></li><li><a href='/fr/cartes-hors-ligne/'>Cartes hors ligne</a></li><li><a href='/fr/ordinateur-securise-pour-enfants/'>Ordinateur sûr pour enfants</a></li><li><a href='/fr/kit-numerique-urgence/'>Kit numérique d&#x27;urgence</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/fr/'>Retour à Offlined</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined n'est affilié ni à la Wikimedia Foundation ni à Kiwix.</p>
+</footer>
+</body>
+</html>

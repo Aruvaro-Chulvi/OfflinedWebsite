@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang='zh'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>离线本地 AI：在 Windows 电脑上私密地与 AI 聊天 · Offlined</title>
+<meta name='description' content='如何在不联网、不注册账户的情况下在电脑上使用对话式 AI：需要什么样的电脑、选择哪些模型，以及为什么你的问题永远不会离开你的电脑。'/>
+<link rel='canonical' href='https://www.offlined.org/zh/offline-ai/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ia-local-sin-internet/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-ai/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/ia-locale-sans-internet/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/ia-local-sem-internet/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/lokale-ki-ohne-internet/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/ia-locale-senza-internet/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/offline-ai/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/offline-ai/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/offline-ai/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/offline-ai/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-ai/'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/zh/offline-ai/'/>
+<meta property='og:title' content='离线本地 AI：在 Windows 电脑上私密地与 AI 聊天 · Offlined'/>
+<meta property='og:description' content='如何在不联网、不注册账户的情况下在电脑上使用对话式 AI：需要什么样的电脑、选择哪些模型，以及为什么你的问题永远不会离开你的电脑。'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "无需联网的本地 AI：在 Windows 上拥有你自己的 AI 聊天", "description": "如何在不联网、不注册账户的情况下在电脑上使用对话式 AI：需要什么样的电脑、选择哪些模型，以及为什么你的问题永远不会离开你的电脑。", "inLanguage": "zh", "url": "https://www.offlined.org/zh/offline-ai/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "无需联网的本地 AI：在 Windows 上拥有你自己的 AI 聊天", "item": "https://www.offlined.org/zh/offline-ai/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "它和 ChatGPT 一样好用吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>能装进普通电脑的模型比云端模型小，所以在非常复杂的任务上会稍逊一筹。但在讲解、总结、写作或依据维基百科回答问题方面，它们表现得很好，而且作为回报，你的对话只属于你自己。</p>"}}, {"@type": "Question", "name": "它会出错吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>会，和任何 AI 一样。正因如此，Offlined 会显示它所依据的条目，方便你核实。</p>"}}, {"@type": "Question", "name": "孩子可以使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>可以。开启家长控制后，聊天始终以适合未成年人的内容回答；如果填写了孩子的出生年份，还会按年龄调整回答。你也可以关闭 AI 功能。</p>"}}, {"@type": "Question", "name": "它会向互联网发送任何内容吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>不会。没有账户，也没有遥测。Offlined 只在下载你选择的内容时联网，隐私报告会记录每一次联网。</p>"}}, {"@type": "Question", "name": "需要付费吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined 个人使用免费。学校、组织和公司需要我们的书面许可：offlined_os@proton.me。</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','zh')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/zh/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a>
+  <details class='langs'><summary>ZH ▾</summary><ul><li><a href='/es/ia-local-sin-internet/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/offline-ai/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/ia-locale-sans-internet/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/ia-local-sem-internet/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/lokale-ki-ohne-internet/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/ia-locale-senza-internet/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/offline-ai/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/offline-ai/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/offline-ai/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/offline-ai/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/zh/'>Offlined</a> / 指南</nav>
+<h1>无需联网的本地 AI：在 Windows 上拥有你自己的 AI 聊天</h1>
+
+<p class='lead'>云端 AI 会把你的每个问题发送到别人的服务器。本地 AI 则在你的电脑内部运行：无需联网，无需账户，任何内容都不会离开你的硬盘。下面告诉你需要准备什么，以及如何用 Offlined 运行起来。</p>
+
+<h2>云端还是本地：你的问题去了哪里</h2>
+<table>
+<thead><tr><th>使用云端 AI</th><th>使用 Offlined 中的本地 AI</th></tr></thead>
+<tbody>
+<tr><td>你的问题被发送到别人的服务器</td><td>你的问题不会离开你的电脑</td></tr>
+<tr><td>可能会按照对方的政策被存储和使用</td><td>硬盘之外不会留下任何记录</td></tr>
+<tr><td>需要联网，而且常常需要账户</td><td>无需联网，无需账户</td></tr>
+</tbody>
+</table>
+
+<h2>需要什么样的电脑</h2>
+<ul>
+  <li><strong>64 位 Windows 10 或 11。</strong></li>
+  <li><strong>内存：</strong>小模型至少需要 8 GB，大模型需要 16 GB 或更多。内存不足时，Offlined 的其他功能照常使用，但 AI 无法运行。</li>
+  <li><strong>显卡：</strong>不是必需的。有 NVIDIA 或支持 Vulkan 的显卡时，回答会更快。</li>
+  <li><strong>空间：</strong>每个模型占用 2.5–15 GB。</li>
+</ul>
+
+<h2>操作步骤</h2>
+<ol class='steps'>
+  <li><strong>下载 Offlined</strong>，把文件夹解压到任意位置。无需安装。</li>
+  <li><strong>选择一个模型</strong>：在应用的模型管理器中选择。共有 6 个模型可选，来自 Qwen、Gemma、Phi-4 和 GPT-OSS 系列；小模型几乎在任何电脑上都能流畅运行。</li>
+  <li><strong>断开网络，开始提问。</strong>从此以后，聊天无需联网即可使用。</li>
+</ol>
+
+<h2>它有什么不同</h2>
+<img class='side' src='/img/Encartha_600px.png' alt='Offlined 的 AI 助手 Michael Knowledge' width='427' height='640' loading='lazy'/>
+<h3>它用维基百科回答，并告诉你出处</h3>
+<p>Offlined 的 AI 助手 Michael Knowledge 会依据你下载的维基内容作答，并引用相关条目，让你能核实每条信息，而不是盲目相信。</p>
+<h3>思考模式</h3>
+<p>关闭、自动（只在难题时）或始终开启。推理过程折叠显示在回答上方。</p>
+<h3>它能看图</h3>
+<p>使用能看图的模型（如 Qwen 3.5 或 Gemma 4），把照片加到聊天里，直接问它。</p>
+<h3>它在你指定的地方查找</h3>
+<p>选择它在哪里查找、按什么顺序：维基、你的文档或你自己的 ZIM 文件。它还能计算、查看你的日历和联系人，并在地图上查找地点和距离。</p>
+<h3>工作文件夹</h3>
+<p>选择一个文件夹，AI 就能读取和搜索其中的文件来帮助你。如果它想修改什么，会先向你提出，由你决定，而且可以撤销。它从不执行命令，也不会离开这个文件夹。</p>
+<h3>一键释放内存</h3>
+<p>状态栏的“模型”按钮会显示已加载哪些模型、每个占用多少内存，并可随时停止它们。一段时间不用，它们也会自动释放。</p>
+
+<h2>已经在用 Ollama 或其他本地服务器？</h2>
+<p>Offlined 可以直接使用你已有的 AI，而不必再加载自己的模型：同一个模型不用下载两次，内存也不会被重复占用。它支持任何兼容 OpenAI 的服务器，但仅限你自己的电脑或家庭网络中的服务器。在模型管理器的“使用我自己的 AI 服务器”卡片中开启即可。</p>
+<p class='note'>Offlined 的专属功能（例如 Michael Knowledge）在使用从 Offlined 下载、专门为其准备的模型时效果最好。</p>
+
+
+<h2>常见问题</h2>
+<details><summary>它和 ChatGPT 一样好用吗？</summary><p>能装进普通电脑的模型比云端模型小，所以在非常复杂的任务上会稍逊一筹。但在讲解、总结、写作或依据维基百科回答问题方面，它们表现得很好，而且作为回报，你的对话只属于你自己。</p></details>
+<details><summary>它会出错吗？</summary><p>会，和任何 AI 一样。正因如此，Offlined 会显示它所依据的条目，方便你核实。</p></details>
+<details><summary>孩子可以使用吗？</summary><p>可以。开启家长控制后，聊天始终以适合未成年人的内容回答；如果填写了孩子的出生年份，还会按年龄调整回答。你也可以关闭 AI 功能。</p></details>
+<details><summary>它会向互联网发送任何内容吗？</summary><p>不会。没有账户，也没有遥测。Offlined 只在下载你选择的内容时联网，隐私报告会记录每一次联网。</p></details>
+<details><summary>需要付费吗？</summary><p>Offlined 个人使用免费。学校、组织和公司需要我们的书面许可：offlined_os@proton.me。</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a><div class='note'>Windows 10/11 · 64 位 · 便携版</div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>更多指南</h2><ul><li><a href='/zh/offline-wikipedia/'>离线维基百科</a></li><li><a href='/zh/offline-maps/'>离线地图</a></li><li><a href='/zh/safe-computer-for-kids/'>儿童安全电脑</a></li><li><a href='/zh/emergency-digital-kit/'>应急数字工具包</a></li><li><a href='/zh/fly-over-the-world-in-3d/'>3D 飞越世界</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/zh/'>返回 Offlined</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined 与维基媒体基金会及 Kiwix 无任何关联。</p>
+</footer>
+</body>
+</html>

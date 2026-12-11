@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang='pt'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>IA local sem internet no Windows: chat de IA privado · Offlined</title>
+<meta name='description' content='Como usar uma IA conversacional no teu PC sem ligação e sem conta: que computador precisas, que modelos escolher e porque é que as tuas perguntas nunca saem da tua máquina.'/>
+<link rel='canonical' href='https://www.offlined.org/pt/ia-local-sem-internet/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ia-local-sin-internet/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-ai/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/ia-locale-sans-internet/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/ia-local-sem-internet/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/lokale-ki-ohne-internet/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/ia-locale-senza-internet/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/offline-ai/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/offline-ai/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/offline-ai/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/offline-ai/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-ai/'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/pt/ia-local-sem-internet/'/>
+<meta property='og:title' content='IA local sem internet no Windows: chat de IA privado · Offlined'/>
+<meta property='og:description' content='Como usar uma IA conversacional no teu PC sem ligação e sem conta: que computador precisas, que modelos escolher e porque é que as tuas perguntas nunca saem da tua máquina.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "IA local sem internet: o teu próprio chat de IA no Windows", "description": "Como usar uma IA conversacional no teu PC sem ligação e sem conta: que computador precisas, que modelos escolher e porque é que as tuas perguntas nunca saem da tua máquina.", "inLanguage": "pt", "url": "https://www.offlined.org/pt/ia-local-sem-internet/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/pt/"}, {"@type": "ListItem", "position": 2, "name": "IA local sem internet: o teu próprio chat de IA no Windows", "item": "https://www.offlined.org/pt/ia-local-sem-internet/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "É tão boa como o ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Os modelos que cabem num PC normal são mais pequenos do que os da nuvem, por isso ficam atrás em tarefas muito complexas. Para explicar, resumir, escrever ou responder com a Wikipédia saem-se muito bem e, em troca, as tuas conversas são só tuas.</p>"}}, {"@type": "Question", "name": "Pode enganar-se?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Sim, como qualquer IA. Por isso o Offlined mostra-te os artigos em que se apoia, para poderes verificar.</p>"}}, {"@type": "Question", "name": "As crianças podem usá-la?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Sim. Com o controlo parental ativo, o chat responde sempre com conteúdo adequado a menores e, se indicares o ano de nascimento, adapta as respostas à idade. Também podes desativar as funções de IA.</p>"}}, {"@type": "Question", "name": "Envia alguma coisa para a internet?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Não. Sem contas e sem telemetria. O Offlined só se liga para as transferências que escolhes, e o relatório de privacidade regista cada ligação.</p>"}}, {"@type": "Question", "name": "Quanto custa?", "acceptedAnswer": {"@type": "Answer", "text": "<p>O Offlined é gratuito para uso pessoal. Escolas, organizações e empresas precisam da nossa autorização por escrito: offlined_os@proton.me.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','pt')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/pt/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descarregar o Offlined</a>
+  <details class='langs'><summary>PT ▾</summary><ul><li><a href='/es/ia-local-sin-internet/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/offline-ai/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/ia-locale-sans-internet/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/ia-local-sem-internet/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/lokale-ki-ohne-internet/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/ia-locale-senza-internet/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/offline-ai/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/offline-ai/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/offline-ai/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/offline-ai/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/pt/'>Offlined</a> / Guias</nav>
+<h1>IA local sem internet: o teu próprio chat de IA no Windows</h1>
+
+<p class='lead'>As IA na nuvem enviam cada pergunta para o servidor de outra pessoa. Uma IA local funciona dentro do teu computador: sem ligação, sem conta e sem que nada saia do teu disco. Vê o que precisas e como pô-la a funcionar com o Offlined.</p>
+
+<h2>Na nuvem ou local: para onde vão as tuas perguntas</h2>
+<table>
+<thead><tr><th>Com uma IA na nuvem</th><th>Com uma IA local no Offlined</th></tr></thead>
+<tbody>
+<tr><td>A tua pergunta viaja até um servidor alheio</td><td>A tua pergunta não sai do teu PC</td></tr>
+<tr><td>Pode ser guardada e usada segundo as políticas deles</td><td>Nada é registado fora do teu disco</td></tr>
+<tr><td>Precisas de ligação e, muitas vezes, de uma conta</td><td>Funciona sem internet e sem conta</td></tr>
+</tbody>
+</table>
+
+<h2>Que computador precisas</h2>
+<ul>
+  <li><strong>Windows 10 ou 11 de 64 bits.</strong></li>
+  <li><strong>RAM:</strong> pelo menos 8 GB para os modelos pequenos e 16 GB ou mais para os grandes. Com menos RAM, o resto do Offlined funciona, mas a IA não.</li>
+  <li><strong>Placa gráfica:</strong> não é necessária. Com uma placa NVIDIA ou compatível com Vulkan, as respostas chegam mais depressa.</li>
+  <li><strong>Espaço:</strong> cada modelo ocupa entre 2,5 e 15 GB.</li>
+</ul>
+
+<h2>Passo a passo</h2>
+<ol class='steps'>
+  <li><strong>Descarrega o Offlined</strong> e descomprime a pasta onde quiseres. Não há nada para instalar.</li>
+  <li><strong>Escolhe um modelo</strong> no gestor de modelos da app. Há 6 à escolha, das famílias Qwen, Gemma, Phi-4 e GPT-OSS; os pequenos funcionam bem em quase qualquer PC.</li>
+  <li><strong>Desliga-te e pergunta.</strong> A partir daí, o chat funciona sem internet.</li>
+</ol>
+
+<h2>O que a torna diferente</h2>
+<img class='side' src='/img/Encartha_600px.png' alt='Michael Knowledge, a IA do Offlined' width='427' height='640' loading='lazy'/>
+<h3>Responde com a Wikipédia e diz-te de onde</h3>
+<p>O Michael Knowledge, a IA do Offlined, apoia-se nas wikis que descarregaste e cita os artigos, para que possas verificar cada dado em vez de confiar às cegas.</p>
+<h3>Modo Pensar</h3>
+<p>Desligado, automático (só para perguntas difíceis) ou sempre. O raciocínio aparece dobrado por cima da resposta.</p>
+<h3>Consegue ver imagens</h3>
+<p>Com um modelo que vê, como o Qwen 3.5 ou o Gemma 4, junta uma foto ao chat e pergunta-lhe sobre ela.</p>
+<h3>Procura onde tu lhe dizes</h3>
+<p>Escolhe onde procura e por que ordem: as wikis, os teus documentos ou os teus próprios ficheiros ZIM. E também calcula, consulta o teu calendário e contactos e encontra lugares e distâncias nos mapas.</p>
+<h3>Uma pasta de trabalho</h3>
+<p>Escolhe uma pasta e a IA poderá ler e pesquisar os seus ficheiros para te ajudar. Se quiser alterar algo, propõe-to e tu decides; e podes anular. Nunca executa comandos nem sai dessa pasta.</p>
+<h3>Liberta a memória com um clique</h3>
+<p>O botão «Modelos» da barra de estado mostra que modelos estão carregados e quanta RAM usa cada um, e para-os quando quiseres. Também se libertam sozinhos depois de algum tempo sem uso.</p>
+
+<h2>Já usas o Ollama ou outro servidor local?</h2>
+<p>O Offlined pode usar a IA que já tens em vez de carregar a sua, para não descarregares duas vezes o mesmo modelo nem ocupares a RAM a dobrar. Funciona com qualquer servidor compatível com a API da OpenAI, só no teu próprio computador ou na tua rede doméstica. Ativa-o no cartão «Usar o meu próprio servidor de IA» do gestor de modelos.</p>
+<p class='note'>As funções próprias do Offlined, como o Michael Knowledge, funcionam melhor com um modelo descarregado a partir do Offlined, preparado para elas.</p>
+
+
+<h2>Perguntas frequentes</h2>
+<details><summary>É tão boa como o ChatGPT?</summary><p>Os modelos que cabem num PC normal são mais pequenos do que os da nuvem, por isso ficam atrás em tarefas muito complexas. Para explicar, resumir, escrever ou responder com a Wikipédia saem-se muito bem e, em troca, as tuas conversas são só tuas.</p></details>
+<details><summary>Pode enganar-se?</summary><p>Sim, como qualquer IA. Por isso o Offlined mostra-te os artigos em que se apoia, para poderes verificar.</p></details>
+<details><summary>As crianças podem usá-la?</summary><p>Sim. Com o controlo parental ativo, o chat responde sempre com conteúdo adequado a menores e, se indicares o ano de nascimento, adapta as respostas à idade. Também podes desativar as funções de IA.</p></details>
+<details><summary>Envia alguma coisa para a internet?</summary><p>Não. Sem contas e sem telemetria. O Offlined só se liga para as transferências que escolhes, e o relatório de privacidade regista cada ligação.</p></details>
+<details><summary>Quanto custa?</summary><p>O Offlined é gratuito para uso pessoal. Escolas, organizações e empresas precisam da nossa autorização por escrito: offlined_os@proton.me.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descarregar o Offlined</a><div class='note'>Windows 10/11 · 64 bits · portátil</div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Outros guias</h2><ul><li><a href='/pt/wikipedia-offline/'>Wikipédia offline</a></li><li><a href='/pt/mapas-offline/'>Mapas offline</a></li><li><a href='/pt/computador-seguro-para-criancas/'>Computador seguro para crianças</a></li><li><a href='/pt/kit-digital-emergencia/'>Kit digital de emergência</a></li><li><a href='/pt/voar-sobre-o-mundo-em-3d/'>Voar sobre o mundo em 3D</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/pt/'>Voltar ao Offlined</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>O Offlined não é afiliado à Wikimedia Foundation nem ao Kiwix.</p>
+</footer>
+</body>
+</html>

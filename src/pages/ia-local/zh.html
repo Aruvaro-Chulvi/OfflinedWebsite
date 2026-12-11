@@ -1,0 +1,64 @@
+---
+slug: offline-ai
+title: 离线本地 AI：在 Windows 电脑上私密地与 AI 聊天 · Offlined
+description: 如何在不联网、不注册账户的情况下在电脑上使用对话式 AI：需要什么样的电脑、选择哪些模型，以及为什么你的问题永远不会离开你的电脑。
+nav: 离线本地 AI
+---
+<h1>无需联网的本地 AI：在 Windows 上拥有你自己的 AI 聊天</h1>
+
+<p class='lead'>云端 AI 会把你的每个问题发送到别人的服务器。本地 AI 则在你的电脑内部运行：无需联网，无需账户，任何内容都不会离开你的硬盘。下面告诉你需要准备什么，以及如何用 Offlined 运行起来。</p>
+
+<h2>云端还是本地：你的问题去了哪里</h2>
+<table>
+<thead><tr><th>使用云端 AI</th><th>使用 Offlined 中的本地 AI</th></tr></thead>
+<tbody>
+<tr><td>你的问题被发送到别人的服务器</td><td>你的问题不会离开你的电脑</td></tr>
+<tr><td>可能会按照对方的政策被存储和使用</td><td>硬盘之外不会留下任何记录</td></tr>
+<tr><td>需要联网，而且常常需要账户</td><td>无需联网，无需账户</td></tr>
+</tbody>
+</table>
+
+<h2>需要什么样的电脑</h2>
+<ul>
+  <li><strong>64 位 Windows 10 或 11。</strong></li>
+  <li><strong>内存：</strong>小模型至少需要 8 GB，大模型需要 16 GB 或更多。内存不足时，Offlined 的其他功能照常使用，但 AI 无法运行。</li>
+  <li><strong>显卡：</strong>不是必需的。有 NVIDIA 或支持 Vulkan 的显卡时，回答会更快。</li>
+  <li><strong>空间：</strong>每个模型占用 2.5–15 GB。</li>
+</ul>
+
+<h2>操作步骤</h2>
+<ol class='steps'>
+  <li><strong>下载 Offlined</strong>，把文件夹解压到任意位置。无需安装。</li>
+  <li><strong>选择一个模型</strong>：在应用的模型管理器中选择。共有 6 个模型可选，来自 Qwen、Gemma、Phi-4 和 GPT-OSS 系列；小模型几乎在任何电脑上都能流畅运行。</li>
+  <li><strong>断开网络，开始提问。</strong>从此以后，聊天无需联网即可使用。</li>
+</ol>
+
+<h2>它有什么不同</h2>
+<img class='side' src='/img/Encartha_600px.png' alt='Offlined 的 AI 助手 Michael Knowledge' width='427' height='640' loading='lazy'/>
+<h3>它用维基百科回答，并告诉你出处</h3>
+<p>Offlined 的 AI 助手 Michael Knowledge 会依据你下载的维基内容作答，并引用相关条目，让你能核实每条信息，而不是盲目相信。</p>
+<h3>思考模式</h3>
+<p>关闭、自动（只在难题时）或始终开启。推理过程折叠显示在回答上方。</p>
+<h3>它能看图</h3>
+<p>使用能看图的模型（如 Qwen 3.5 或 Gemma 4），把照片加到聊天里，直接问它。</p>
+<h3>它在你指定的地方查找</h3>
+<p>选择它在哪里查找、按什么顺序：维基、你的文档或你自己的 ZIM 文件。它还能计算、查看你的日历和联系人，并在地图上查找地点和距离。</p>
+<h3>工作文件夹</h3>
+<p>选择一个文件夹，AI 就能读取和搜索其中的文件来帮助你。如果它想修改什么，会先向你提出，由你决定，而且可以撤销。它从不执行命令，也不会离开这个文件夹。</p>
+<h3>一键释放内存</h3>
+<p>状态栏的“模型”按钮会显示已加载哪些模型、每个占用多少内存，并可随时停止它们。一段时间不用，它们也会自动释放。</p>
+
+<h2>已经在用 Ollama 或其他本地服务器？</h2>
+<p>Offlined 可以直接使用你已有的 AI，而不必再加载自己的模型：同一个模型不用下载两次，内存也不会被重复占用。它支持任何兼容 OpenAI 的服务器，但仅限你自己的电脑或家庭网络中的服务器。在模型管理器的“使用我自己的 AI 服务器”卡片中开启即可。</p>
+<p class='note'>Offlined 的专属功能（例如 Michael Knowledge）在使用从 Offlined 下载、专门为其准备的模型时效果最好。</p>
+
+{{faq}}
+<h2>常见问题</h2>
+<details><summary>它和 ChatGPT 一样好用吗？</summary><p>能装进普通电脑的模型比云端模型小，所以在非常复杂的任务上会稍逊一筹。但在讲解、总结、写作或依据维基百科回答问题方面，它们表现得很好，而且作为回报，你的对话只属于你自己。</p></details>
+<details><summary>它会出错吗？</summary><p>会，和任何 AI 一样。正因如此，Offlined 会显示它所依据的条目，方便你核实。</p></details>
+<details><summary>孩子可以使用吗？</summary><p>可以。开启家长控制后，聊天始终以适合未成年人的内容回答；如果填写了孩子的出生年份，还会按年龄调整回答。你也可以关闭 AI 功能。</p></details>
+<details><summary>它会向互联网发送任何内容吗？</summary><p>不会。没有账户，也没有遥测。Offlined 只在下载你选择的内容时联网，隐私报告会记录每一次联网。</p></details>
+<details><summary>需要付费吗？</summary><p>Offlined 个人使用免费。学校、组织和公司需要我们的书面许可：offlined_os@proton.me。</p></details>
+{{/faq}}
+
+{{download}}

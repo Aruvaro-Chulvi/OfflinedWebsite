@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Cartes du monde hors ligne sur ton PC Windows · Offlined</title>
+<meta name='description' content='Télécharge la carte du monde entier, d&#x27;un pays ou d&#x27;une zone que tu dessines, et utilise-la sans internet sous Windows. Sa taille, la marche à suivre et les calques inclus.'/>
+<link rel='canonical' href='https://www.offlined.org/fr/cartes-hors-ligne/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/mapas-sin-conexion/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-maps/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/cartes-hors-ligne/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/mapas-offline/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/offline-karten/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/mappe-offline/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/offline-maps/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/offline-maps/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/offline-maps/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/offline-maps/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-maps/'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/fr/cartes-hors-ligne/'/>
+<meta property='og:title' content='Cartes du monde hors ligne sur ton PC Windows · Offlined'/>
+<meta property='og:description' content='Télécharge la carte du monde entier, d&#x27;un pays ou d&#x27;une zone que tu dessines, et utilise-la sans internet sous Windows. Sa taille, la marche à suivre et les calques inclus.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Cartes du monde hors ligne sur ton PC", "description": "Télécharge la carte du monde entier, d'un pays ou d'une zone que tu dessines, et utilise-la sans internet sous Windows. Sa taille, la marche à suivre et les calques inclus.", "inLanguage": "fr", "url": "https://www.offlined.org/fr/cartes-hors-ligne/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/fr/"}, {"@type": "ListItem", "position": 2, "name": "Cartes du monde hors ligne sur ton PC", "item": "https://www.offlined.org/fr/cartes-hors-ligne/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Puis-je l'utiliser comme GPS en voiture ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Non. Les cartes d'Offlined servent à consulter, étudier et explorer, pas à te guider pas à pas quand tu conduis ou navigues.</p>"}}, {"@type": "Question", "name": "Puis-je télécharger seulement ma ville ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Oui. Dessine un rectangle sur la zone qui t'intéresse et Offlined t'indique sa taille avant de la télécharger.</p>"}}, {"@type": "Question", "name": "Puis-je emporter les cartes sur une clé USB ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Oui. Offlined est portable : copie le dossier en entier, avec l'application et ses données, sur un disque externe et utilise-le sur n'importe quel PC Windows.</p>"}}, {"@type": "Question", "name": "Ça marche sur Mac ou Linux ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Pour l'instant, Offlined fonctionne uniquement sous Windows 10 et 11 en 64 bits.</p>"}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined est gratuit pour un usage personnel. Les écoles, organisations et entreprises ont besoin de notre autorisation écrite : offlined_os@proton.me.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','fr')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/fr/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a>
+  <details class='langs'><summary>FR ▾</summary><ul><li><a href='/es/mapas-sin-conexion/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/offline-maps/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/cartes-hors-ligne/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/mapas-offline/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/offline-karten/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/mappe-offline/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/offline-maps/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/offline-maps/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/offline-maps/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/offline-maps/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/fr/'>Offlined</a> / Guides</nav>
+<h1>Cartes du monde hors ligne sur ton PC</h1>
+
+<p class='lead'>Garde la carte de ton pays, de ta région ou du monde entier sur ton ordinateur et utilise-la sans internet : pour préparer un voyage, étudier la géographie ou l'avoir sous la main le jour où il n'y a pas de connexion. Voici la place qu'elle occupe et comment faire avec Offlined.</p>
+
+<h2>Quelle taille ?</h2>
+<table>
+<thead><tr><th>Ce que tu télécharges</th><th>Taille approximative</th></tr></thead>
+<tbody>
+<tr><td>Le monde entier, tout en détail</td><td class='n'>110 Go</td></tr>
+<tr><td>Un pays</td><td class='n'>0,3 à 7 Go</td></tr>
+<tr><td>Une région ou une zone que tu dessines</td><td class='n'>Affichée avant le téléchargement</td></tr>
+</tbody>
+</table>
+<p class='note'>Les cartes viennent des données ouvertes d'OpenStreetMap. Offlined t'indique la taille exacte avant le début de chaque téléchargement.</p>
+
+<h2>Pas à pas</h2>
+<ol class='steps'>
+  <li><strong>Télécharge Offlined</strong> et décompresse le dossier sur ton PC, une clé USB ou un disque externe. Rien à installer.</li>
+  <li><strong>Choisis ta carte</strong> dans la section Cartes : le monde entier, un pays, une région ou un rectangle que tu dessines sur la carte.</li>
+  <li><strong>Déconnecte-toi.</strong> La carte fonctionne sans internet : zoome, dézoome et cherche des lieux comme sur n'importe quelle carte en ligne.</li>
+</ol>
+
+<h2>Bien plus qu'une carte</h2>
+<h3>Des calques pour apprendre</h3>
+<p>Pays, climat, patrimoine de l'UNESCO, histoire, langues, volcans et séismes, par-dessus ta carte et hors ligne.</p>
+<h3>Chaque lieu mène à Wikipédia</h3>
+<p>Si tu as téléchargé Wikipédia, les lieux de la carte renvoient à leur article pour que tu continues ta lecture. <a href='/fr/wikipedia-hors-ligne/'>Comment avoir Wikipédia hors ligne</a>.</p>
+<h3>Tes photos sur la carte</h3>
+<p>Attribue une ville à tes photos et revis-les sur la carte du monde. Si tu importes Google Photos avec Takeout, elles arrivent avec leur date et leur lieu.</p>
+<h3>Les fonds marins et le ciel</h3>
+<p>Le relief des fonds marins avec plus de 5 000 noms de lieux, un planétarium pour t'orienter la nuit et un univers en 3D avec le système solaire et environ 100 000 galaxies.</p>
+<h3>Survole tes cartes</h3>
+<p>Avec Wiki Flight, tu survoles le monde réel en 3D, avec le relief, les bâtiments et les aéroports, par-dessus les cartes que tu as déjà. <a href='/fr/survoler-le-monde-en-3d/'>Comment fonctionne Wiki Flight</a>.</p>
+
+
+<h2>Questions fréquentes</h2>
+<details><summary>Puis-je l'utiliser comme GPS en voiture ?</summary><p>Non. Les cartes d'Offlined servent à consulter, étudier et explorer, pas à te guider pas à pas quand tu conduis ou navigues.</p></details>
+<details><summary>Puis-je télécharger seulement ma ville ?</summary><p>Oui. Dessine un rectangle sur la zone qui t'intéresse et Offlined t'indique sa taille avant de la télécharger.</p></details>
+<details><summary>Puis-je emporter les cartes sur une clé USB ?</summary><p>Oui. Offlined est portable : copie le dossier en entier, avec l'application et ses données, sur un disque externe et utilise-le sur n'importe quel PC Windows.</p></details>
+<details><summary>Ça marche sur Mac ou Linux ?</summary><p>Pour l'instant, Offlined fonctionne uniquement sous Windows 10 et 11 en 64 bits.</p></details>
+<details><summary>Combien ça coûte ?</summary><p>Offlined est gratuit pour un usage personnel. Les écoles, organisations et entreprises ont besoin de notre autorisation écrite : offlined_os@proton.me.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a><div class='note'>Windows 10/11 · 64 bits · portable</div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Autres guides</h2><ul><li><a href='/fr/wikipedia-hors-ligne/'>Wikipédia hors ligne</a></li><li><a href='/fr/ia-locale-sans-internet/'>IA locale sans internet</a></li><li><a href='/fr/ordinateur-securise-pour-enfants/'>Ordinateur sûr pour enfants</a></li><li><a href='/fr/kit-numerique-urgence/'>Kit numérique d&#x27;urgence</a></li><li><a href='/fr/survoler-le-monde-en-3d/'>Survoler le monde en 3D</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/fr/'>Retour à Offlined</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined n'est affilié ni à la Wikimedia Foundation ni à Kiwix.</p>
+</footer>
+</body>
+</html>
