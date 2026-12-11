@@ -41,3 +41,23 @@ Después, abre http://localhost:8790/.
 ## Si el generador da error
 
 Busca trozos concretos de la plantilla (por ejemplo, `function syncLangInUrl(){`) para cambiarlos. Si un día cambias esa parte de la plantilla, el build se para y te dice qué no encuentra, en lugar de publicar una web rota.
+
+## Publicar y avisar a los buscadores
+
+```powershell
+cd C:\OfflinedWeb
+python tools\build.py
+git add -A
+git commit -m "Describe el cambio"
+git push
+```
+
+GitHub publica la web solo en menos de un minuto (pestaña Actions del repositorio). Después avisa a Bing y compañía (IndexNow):
+
+```powershell
+python C:\OfflinedWeb\tools\indexnow.py
+```
+
+## Peso de cada página
+
+Cada idioma lleva solo sus textos nuevos (más inglés y español de respaldo), y la documentación del SDK se descarga de `/assets/sdk-docs.html` solo al abrirla. Las imágenes que no están en la primera pantalla se cargan al acercarse a ellas. Resultado: unos 735 KB por página (230 KB comprimida), frente a 1,2 MB (389 KB) en Blogger.
