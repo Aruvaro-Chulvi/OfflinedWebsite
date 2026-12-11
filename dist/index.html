@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Offlined · Wikipedia, maps and AI without internet</title>
+<meta name='description' content='Offlined is a free, portable Windows app with Wikipedia, maps, local AI, an office suite and a 3D world that work without internet. No accounts, no tracking.'/>
+<link rel='canonical' href='https://www.offlined.org/'/>
+<!-- Idiomas para los buscadores: cada idioma vive en /xx/ -->
+<link href='https://www.offlined.org/es/' hreflang='es' rel='alternate'/>
+<link href='https://www.offlined.org/en/' hreflang='en' rel='alternate'/>
+<link href='https://www.offlined.org/fr/' hreflang='fr' rel='alternate'/>
+<link href='https://www.offlined.org/pt/' hreflang='pt' rel='alternate'/>
+<link href='https://www.offlined.org/de/' hreflang='de' rel='alternate'/>
+<link href='https://www.offlined.org/it/' hreflang='it' rel='alternate'/>
+<link href='https://www.offlined.org/zh/' hreflang='zh' rel='alternate'/>
+<link href='https://www.offlined.org/hi/' hreflang='hi' rel='alternate'/>
+<link href='https://www.offlined.org/ar/' hreflang='ar' rel='alternate'/>
+<link href='https://www.offlined.org/ru/' hreflang='ru' rel='alternate'/>
+<link href='https://www.offlined.org/' hreflang='x-default' rel='alternate'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<script>
+(function(){
+  var L = ["es", "en", "fr", "pt", "de", "it", "zh", "hi", "ar", "ru"], l = null;
+  var m = location.search.match(/[?&]lang=([a-z]{2})/);
+  if (m && L.indexOf(m[1]) >= 0) l = m[1];
+  if (!l) { try { l = localStorage.getItem('offlined_lang'); } catch(e) {} }
+  if (!l || L.indexOf(l) < 0) {
+    var n = (navigator.languages || [navigator.language || 'en']);
+    for (var i = 0; i < n.length && !l; i++) { var c = (n[i] || '').slice(0,2); if (L.indexOf(c) >= 0) l = c; }
+  }
+  location.replace('/' + (l || 'en') + '/' + location.hash);
+})();
+</script>
+<style>body{background:#05070d;color:#e5e7eb;font:16px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#4ade80}ul{list-style:none;padding:0;columns:2}</style>
+</head>
+<body>
+<main>
+<h1>Offlined</h1>
+<p>Wikipedia, maps and AI without internet.</p>
+<ul>
+  <li><a href='/es/' hreflang='es' lang='es'>Español</a></li>
+  <li><a href='/en/' hreflang='en' lang='en'>English</a></li>
+  <li><a href='/fr/' hreflang='fr' lang='fr'>Français</a></li>
+  <li><a href='/pt/' hreflang='pt' lang='pt'>Português</a></li>
+  <li><a href='/de/' hreflang='de' lang='de'>Deutsch</a></li>
+  <li><a href='/it/' hreflang='it' lang='it'>Italiano</a></li>
+  <li><a href='/zh/' hreflang='zh' lang='zh'>中文</a></li>
+  <li><a href='/hi/' hreflang='hi' lang='hi'>हिन्दी</a></li>
+  <li><a href='/ar/' hreflang='ar' lang='ar'>العربية</a></li>
+  <li><a href='/ru/' hreflang='ru' lang='ru'>Русский</a></li>
+</ul>
+</main>
+</body>
+</html>

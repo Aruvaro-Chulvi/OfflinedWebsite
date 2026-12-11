@@ -1,0 +1,45 @@
+# Offlined
+
+> Offlined is a portable Windows 10/11 app that brings Wikipedia, world maps, a local AI assistant, an office suite and a 3D world to your PC, all working without internet. No accounts, no telemetry. Free for personal use. Available in 10 languages (English, Spanish, French, Portuguese, German, Italian, Chinese, Hindi, Arabic, Russian).
+
+Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Download size: about 1.1 GB; the app needs about 5 GB, plus whatever content packs you choose.
+
+## What it includes
+
+- Wikipedia and other Wikimedia projects offline, read from Kiwix ZIM files (from 2 to 116 GB depending on the language, with images).
+- A local conversational AI ("Michael Knowledge") that runs on your own PC: it cites Wikipedia articles, has a "Think" mode, understands images and can use your documents. AI models take 2.5–15 GB. At least 8 GB of RAM for small models, 16 GB or more for large ones; no graphics card needed (NVIDIA or Vulkan makes it faster).
+- World maps offline (whole world about 110 GB, a single country 0.3–7 GB), sky and universe, seas and oceans.
+- Wiki Flight (fly over the real world in 3D) and Wiki Submarine (dive to real shipwrecks).
+- WikiAula (courses for learning as a family) and WikiTrees (26 knowledge trees, more than 35,000 topics linked to Wikipedia).
+- Parental controls with one profile per child and an age-adapted AI.
+- Media library (gallery with AI tagging and photo editor, video, music, books), office suite (documents, spreadsheets, presentations), email, contacts and calendar.
+- An encrypted safe for private files, portable Windows apps, add-ons (games and tools) and a "digital recovery plan" for moving your data out of 16 cloud services.
+- A 100% offline mode and a privacy report that logs every connection.
+
+## Key facts
+
+- Internet is only needed to download the app and the packs you choose; everything else works offline.
+- Portable: it runs from a USB drive (a USB 3.2 SSD is recommended) and can be moved to another drive.
+- Not code-signed yet, so Windows SmartScreen shows a warning: "More info" → "Run anyway". Download it only from offlined.org or the official GitHub page.
+- Schools, organisations and companies need written permission: offlined_os@proton.me.
+
+## Links
+
+- [Website (English)](https://www.offlined.org/en/): features, FAQ and space calculator
+- [Download (latest release on GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest)
+- [Source and issues on GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED)
+- [Add-ons and SDK](https://github.com/Aruvaro-Chulvi/OfflinedAddons)
+- [Video: Offlined v4 in under three minutes](https://www.youtube.com/watch?v=pcQRRpMRHMI)
+- [Community on Reddit](https://www.reddit.com/r/Offlined/)
+
+## Other languages
+
+- [Español](https://www.offlined.org/es/)
+- [Français](https://www.offlined.org/fr/)
+- [Português](https://www.offlined.org/pt/)
+- [Deutsch](https://www.offlined.org/de/)
+- [Italiano](https://www.offlined.org/it/)
+- [中文](https://www.offlined.org/zh/)
+- [हिन्दी](https://www.offlined.org/hi/)
+- [العربية](https://www.offlined.org/ar/)
+- [Русский](https://www.offlined.org/ru/)
