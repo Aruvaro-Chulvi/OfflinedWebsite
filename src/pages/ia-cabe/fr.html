@@ -1,0 +1,41 @@
+---
+slug: quelle-ia-pour-mon-pc
+title: Quel modèle d'IA tient sur mon PC ? Calculateur RAM et VRAM · Offlined
+description: Choisissez votre RAM et la mémoire de votre carte graphique et voyez quels modèles d'IA locale vous pouvez utiliser sans internet : Qwen, Gemma, Phi-4 ou GPT-OSS. Rapide, lent ou impossible, d'un coup d'œil.
+nav: Quelle IA pour mon PC ?
+---
+<h1>Quel modèle d'IA tient sur mon PC ?</h1>
+
+<p class='lead'>Une IA qui fonctionne sans internet vit dans la mémoire de votre ordinateur. Indiquez la RAM dont vous disposez et la mémoire de votre carte graphique : nous vous disons quels modèles tournent bien, lesquels sont justes et lesquels ne rentrent pas.</p>
+
+{{ai_fit}}
+
+<p class='note'>Ce sont les modèles qu'Offlined télécharge et exécute sur votre PC. Les chiffres sont approximatifs : ils dépendent aussi du processeur, de la longueur de la conversation et de ce qui est ouvert en même temps.</p>
+
+<h2>Comment lire le résultat</h2>
+<ul>
+  <li><strong>Rapide :</strong> le modèle tient entièrement dans la carte graphique. Les réponses arrivent presque au rythme de lecture.</li>
+  <li><strong>Bien :</strong> une partie tourne sur la carte graphique, le reste en RAM. Un peu plus lent, mais confortable.</li>
+  <li><strong>Tourne sur le processeur :</strong> sans carte graphique pour aider. Très bien avec les petits modèles ; avec les grands, il faut de la patience.</li>
+  <li><strong>Juste :</strong> il démarre, mais le PC est chargé et les réponses tardent.</li>
+  <li><strong>Ne rentre pas :</strong> pas assez de mémoire pour le charger.</li>
+</ul>
+
+<h2>Comment connaître votre RAM et votre VRAM</h2>
+<ol class='steps'>
+  <li>Appuyez sur <strong>Ctrl + Maj + Échap</strong> pour ouvrir le Gestionnaire des tâches.</li>
+  <li>Allez dans <strong>Performance</strong> et cliquez sur <strong>Mémoire</strong> : la RAM totale s'affiche en haut à droite.</li>
+  <li>Cliquez sur <strong>GPU</strong> : la « Mémoire GPU dédiée » est votre VRAM. Si vous ne voyez que la « Mémoire GPU partagée », votre carte graphique est intégrée.</li>
+</ol>
+
+<h2>Et si j'ai peu de mémoire ?</h2>
+<p>Avec 8 Go de RAM, vous pouvez déjà utiliser les petits modèles, comme Qwen 3.5 4B ou Phi-4 Mini, qui répondent bien aux questions du quotidien, résument des textes et citent Wikipédia. Les grands modèles raisonnent mieux et écrivent avec plus d'aisance, mais demandent 16 Go ou plus, ou une carte graphique bien dotée en mémoire.</p>
+
+{{faq}}
+<details><summary>Faut-il une carte graphique pour utiliser une IA locale ?</summary><p>Non. Tous les modèles fonctionnent avec le seul processeur et la RAM. La carte graphique les rend beaucoup plus rapides, surtout les grands.</p></details>
+<details><summary>Quelle place occupent-ils sur le disque ?</summary><p>Ce qu'indique la colonne « Téléchargement » : entre 2,5 et 15 Go par modèle. Vous ne téléchargez que ceux que vous choisissez.</p></details>
+<details><summary>Mes conversations sortent-elles de mon ordinateur ?</summary><p>Non. Le modèle tourne sur votre PC sans connexion ; rien n'est envoyé à aucun serveur.</p></details>
+<details><summary>Cette page envoie-t-elle mes données quelque part ?</summary><p>Non. Le calcul se fait dans votre navigateur. Le nom de la carte graphique qui apparaît parfois est lu par le navigateur lui-même et ne quitte pas votre appareil.</p></details>
+{{/faq}}
+
+{{download}}

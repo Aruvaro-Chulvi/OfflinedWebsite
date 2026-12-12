@@ -80,6 +80,20 @@ blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--a
 details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
 footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
 footer a{color:var(--muted)}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
 </style>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kiwix、Internet-in-a-Box 还是 Offlined：哪个适合你", "description": "坦诚比较三种离线使用维基百科等内容的方式：Kiwix、Internet-in-a-Box 和 Offlined。各自适合谁、有什么区别。", "inLanguage": "zh", "url": "https://www.offlined.org/zh/kiwix-vs-internet-in-a-box-vs-offlined/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "Kiwix、Internet-in-a-Box 还是 Offlined：哪个适合你", "item": "https://www.offlined.org/zh/kiwix-vs-internet-in-a-box-vs-offlined/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Offlined 是 Kiwix 的复制品吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>不是。Offlined 使用 Kiwix 的 ZIM 文件和服务器来提供维基百科，我们对此心怀感激，并在应用中注明了出处。其他所有功能（地图、AI、办公、课程、家长控制）都是我们自己开发的。</p>"}}, {"@type": "Question", "name": "哪个最适合学校？", "acceptedAnswer": {"@type": "Answer", "text": "<p>如果你希望很多学生用自己的设备同时连接，选 Internet-in-a-Box。如果学校有 Windows 电脑，想在每台电脑上使用课程、AI 和家长控制，选 Offlined；这种情况下请联系我们，因为学校需要我们的书面许可。</p>"}}, {"@type": "Question", "name": "Offlined 能在手机上用吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>不能，它仅支持 Windows。在手机上，请用 Kiwix 打开同样的维基百科文件。</p>"}}, {"@type": "Question", "name": "它们各需要多少钱？", "acceptedAnswer": {"@type": "Answer", "text": "<p>三个都是免费的。Kiwix 和 Internet-in-a-Box 是开源软件；Offlined 个人使用免费。</p>"}}]}]}</script>
 <script>try{localStorage.setItem('offlined_lang','zh')}catch(e){}</script>
@@ -145,7 +159,7 @@ footer a{color:var(--muted)}
 
 <div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a><div class='note'>Windows 10/11 · 64 位 · 便携版<br/>也可从这里下载： <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
 
-<nav class='more box'><h2 style='margin-top:0'>更多指南</h2><ul><li><a href='/zh/offline-wikipedia/'>离线维基百科</a></li><li><a href='/zh/offline-ai/'>离线本地 AI</a></li><li><a href='/zh/offline-maps/'>离线地图</a></li><li><a href='/zh/safe-computer-for-kids/'>儿童安全电脑</a></li><li><a href='/zh/emergency-digital-kit/'>应急数字工具包</a></li><li><a href='/zh/fly-over-the-world-in-3d/'>3D 飞越世界</a></li><li><a href='/zh/wikipedia-on-a-usb-drive/'>U 盘里的维基百科</a></li><li><a href='/zh/offline-chatgpt-alternatives/'>离线版 ChatGPT 替代品</a></li></ul></nav>
+<nav class='more box'><h2 style='margin-top:0'>更多指南</h2><ul><li><a href='/zh/offline-wikipedia/'>离线维基百科</a></li><li><a href='/zh/offline-ai/'>离线本地 AI</a></li><li><a href='/zh/offline-maps/'>离线地图</a></li><li><a href='/zh/safe-computer-for-kids/'>儿童安全电脑</a></li><li><a href='/zh/emergency-digital-kit/'>应急数字工具包</a></li><li><a href='/zh/fly-over-the-world-in-3d/'>3D 飞越世界</a></li><li><a href='/zh/wikipedia-on-a-usb-drive/'>U 盘里的维基百科</a></li><li><a href='/zh/offline-chatgpt-alternatives/'>离线版 ChatGPT 替代品</a></li><li><a href='/zh/which-ai-model-fits-my-pc/'>我的电脑能跑哪个 AI？</a></li><li><a href='/zh/wikipedia-size-by-language/'>维基百科有多大？</a></li></ul></nav>
 </main>
 <footer>
   <p><a href='/zh/'>返回 Offlined</a> · <a href='/zh/news/'>更新动态</a> · <a href='/feed.xml'>RSS</a> · <a href='/zh/press/'>媒体</a> · <a href='/zh/ecosystem/'>生态系统</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>

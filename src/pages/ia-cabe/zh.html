@@ -1,0 +1,41 @@
+---
+slug: which-ai-model-fits-my-pc
+title: 我的电脑能运行哪个 AI 模型？内存与显存计算器 · Offlined
+description: 选择你的内存和显卡显存，看看哪些本地 AI 模型可以在无网络时使用：Qwen、Gemma、Phi-4 或 GPT-OSS。快、慢还是放不下，一目了然。
+nav: 我的电脑能跑哪个 AI？
+---
+<h1>我的电脑能运行哪个 AI 模型？</h1>
+
+<p class='lead'>无需联网的 AI 运行在你电脑的内存里。告诉我们你有多少内存、显卡有多少显存，我们就告诉你哪些模型运行流畅、哪些勉强可用、哪些放不下。</p>
+
+{{ai_fit}}
+
+<p class='note'>这些是 Offlined 下载并在你电脑上运行的模型。数值仅供参考：还取决于处理器、对话长度以及同时打开的其他程序。</p>
+
+<h2>如何理解结果</h2>
+<ul>
+  <li><strong>快：</strong>整个模型都能放进显卡，回答速度接近阅读速度。</li>
+  <li><strong>良好：</strong>一部分在显卡上运行，其余在内存中。稍慢，但仍然流畅。</li>
+  <li><strong>在处理器上运行：</strong>没有显卡帮忙。小模型表现不错；大模型需要耐心。</li>
+  <li><strong>勉强：</strong>能启动，但电脑负载很高，回答较慢。</li>
+  <li><strong>放不下：</strong>内存不足，无法加载。</li>
+</ul>
+
+<h2>如何查看内存和显存</h2>
+<ol class='steps'>
+  <li>按 <strong>Ctrl + Shift + Esc</strong> 打开任务管理器。</li>
+  <li>进入<strong>性能</strong>，点击<strong>内存</strong>：右上角显示内存总量。</li>
+  <li>点击 <strong>GPU</strong>：“专用 GPU 内存”就是显存。如果只看到“共享 GPU 内存”，说明你用的是集成显卡。</li>
+</ol>
+
+<h2>内存不多怎么办？</h2>
+<p>有 8 GB 内存就能使用小模型，例如 Qwen 3.5 4B 或 Phi-4 Mini。它们能很好地回答日常问题、总结文本并引用维基百科。大模型推理更强、写作更流畅，但需要 16 GB 以上内存，或显存充足的显卡。</p>
+
+{{faq}}
+<details><summary>使用本地 AI 必须有显卡吗？</summary><p>不需要。所有模型都可以只靠处理器和内存运行。显卡能让它们快很多，尤其是大模型。</p></details>
+<details><summary>它们占用多少磁盘空间？</summary><p>见“下载大小”一栏：每个模型 2.5 到 15 GB。你只需下载自己选择的模型。</p></details>
+<details><summary>我的对话会离开我的电脑吗？</summary><p>不会。模型在你的电脑上离线运行，不会向任何服务器发送内容。</p></details>
+<details><summary>这个页面会把我的数据发送出去吗？</summary><p>不会。计算在你的浏览器中完成。有时显示的显卡名称由浏览器自行读取，不会离开你的设备。</p></details>
+{{/faq}}
+
+{{download}}

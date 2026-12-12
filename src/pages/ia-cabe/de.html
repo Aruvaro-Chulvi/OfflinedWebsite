@@ -1,0 +1,41 @@
+---
+slug: welche-ki-passt-auf-meinen-pc
+title: Welches KI-Modell passt auf meinen PC? RAM- und VRAM-Rechner · Offlined
+description: Wähle deinen Arbeitsspeicher und den Speicher deiner Grafikkarte und sieh, welche lokalen KI-Modelle du ohne Internet nutzen kannst: Qwen, Gemma, Phi-4 oder GPT-OSS. Schnell, langsam oder passt nicht – auf einen Blick.
+nav: Welche KI passt auf meinen PC?
+---
+<h1>Welches KI-Modell passt auf meinen PC?</h1>
+
+<p class='lead'>Eine KI, die ohne Internet funktioniert, lebt im Speicher deines Computers. Sag uns, wie viel RAM du hast und wie viel Speicher deine Grafikkarte hat, und wir sagen dir, welche Modelle gut laufen, welche knapp sind und welche nicht passen.</p>
+
+{{ai_fit}}
+
+<p class='note'>Das sind die Modelle, die Offlined herunterlädt und auf deinem PC ausführt. Die Werte sind Richtwerte: Sie hängen auch vom Prozessor, von der Länge des Gesprächs und davon ab, was sonst noch geöffnet ist.</p>
+
+<h2>So liest du das Ergebnis</h2>
+<ul>
+  <li><strong>Schnell:</strong> Das ganze Modell passt in die Grafikkarte. Die Antworten kommen fast im Lesetempo.</li>
+  <li><strong>Gut:</strong> Ein Teil läuft auf der Grafikkarte, der Rest im RAM. Etwas langsamer, aber angenehm.</li>
+  <li><strong>Läuft auf dem Prozessor:</strong> ohne Hilfe einer Grafikkarte. Mit kleinen Modellen gut, mit großen braucht es Geduld.</li>
+  <li><strong>Knapp:</strong> Es startet, aber der PC ist ausgelastet und die Antworten dauern.</li>
+  <li><strong>Passt nicht:</strong> Es fehlt Speicher, um es zu laden.</li>
+</ul>
+
+<h2>So findest du RAM und VRAM heraus</h2>
+<ol class='steps'>
+  <li>Drücke <strong>Strg + Umschalt + Esc</strong>, um den Task-Manager zu öffnen.</li>
+  <li>Öffne <strong>Leistung</strong> und klicke auf <strong>Arbeitsspeicher</strong>: Oben rechts steht der gesamte RAM.</li>
+  <li>Klicke auf <strong>GPU</strong>: „Dedizierter GPU-Speicher“ ist dein VRAM. Siehst du nur „Gemeinsam genutzter GPU-Speicher“, ist deine Grafik integriert.</li>
+</ol>
+
+<h2>Und wenn ich wenig Speicher habe?</h2>
+<p>Mit 8 GB RAM kannst du schon die kleinen Modelle nutzen, etwa Qwen 3.5 4B oder Phi-4 Mini. Sie beantworten Alltagsfragen gut, fassen Texte zusammen und zitieren Wikipedia. Große Modelle denken besser und schreiben flüssiger, brauchen aber 16 GB oder mehr oder eine Grafikkarte mit viel Speicher.</p>
+
+{{faq}}
+<details><summary>Brauche ich eine Grafikkarte für eine lokale KI?</summary><p>Nein. Alle Modelle laufen allein mit Prozessor und RAM. Eine Grafikkarte macht sie deutlich schneller, vor allem die großen.</p></details>
+<details><summary>Wie viel Speicherplatz brauchen sie?</summary><p>Das, was in der Spalte „Download“ steht: zwischen 2,5 und 15 GB pro Modell. Du lädst nur die herunter, die du auswählst.</p></details>
+<details><summary>Verlassen meine Gespräche meinen Computer?</summary><p>Nein. Das Modell läuft ohne Verbindung auf deinem PC; nichts wird an einen Server geschickt.</p></details>
+<details><summary>Schickt diese Seite meine Daten irgendwohin?</summary><p>Nein. Die Berechnung läuft in deinem Browser. Den Namen der Grafikkarte, der manchmal erscheint, liest der Browser selbst aus; er verlässt dein Gerät nicht.</p></details>
+{{/faq}}
+
+{{download}}

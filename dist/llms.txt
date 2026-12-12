@@ -26,6 +26,8 @@ Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Do
 ## Links
 
 - [Website (English)](https://www.offlined.org/en/): features, FAQ and space calculator
+- [Which AI model fits my PC? (RAM and VRAM calculator)](https://www.offlined.org/en/which-ai-model-fits-my-pc/)
+- [How big is Wikipedia? Download size in 300+ languages, from the Kiwix catalog](https://www.offlined.org/en/wikipedia-size-by-language/)
 - [Download (latest release on GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest)
 - [Mirror: SourceForge](https://sourceforge.net/projects/offlined/)
 - [Permanent copy of v4.0.0 on the Internet Archive](https://archive.org/details/offlined-v4.0.0)

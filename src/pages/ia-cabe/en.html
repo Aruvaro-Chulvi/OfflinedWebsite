@@ -1,0 +1,41 @@
+---
+slug: which-ai-model-fits-my-pc
+title: Which AI model fits my PC? RAM and VRAM calculator · Offlined
+description: Pick your RAM and graphics card memory and see which local AI models you can run without internet: Qwen, Gemma, Phi-4 or GPT-OSS. Fast, slow or doesn't fit, at a glance.
+nav: Which AI fits my PC?
+---
+<h1>Which AI model fits my PC?</h1>
+
+<p class='lead'>An AI that works without internet lives in your computer's memory. Tell us how much RAM you have and how much memory your graphics card has, and we'll tell you which models run well, which are tight and which don't fit.</p>
+
+{{ai_fit}}
+
+<p class='note'>These are the models Offlined downloads and runs on your PC. Figures are approximate: they also depend on your processor, how long the conversation is and what else is open.</p>
+
+<h2>How to read the result</h2>
+<ul>
+  <li><strong>Fast:</strong> the whole model fits on the graphics card. Answers come out at about reading speed.</li>
+  <li><strong>Good:</strong> part of it runs on the graphics card and the rest in RAM. A bit slower, still comfortable.</li>
+  <li><strong>Runs on the processor:</strong> no graphics card to help. Fine with small models; with big ones, be patient.</li>
+  <li><strong>Tight:</strong> it starts, but the PC is under load and answers take a while.</li>
+  <li><strong>Doesn't fit:</strong> not enough memory to load it.</li>
+</ul>
+
+<h2>How to check your RAM and VRAM</h2>
+<ol class='steps'>
+  <li>Press <strong>Ctrl + Shift + Esc</strong> to open Task Manager.</li>
+  <li>Go to <strong>Performance</strong> and click <strong>Memory</strong>: total RAM is shown at the top right.</li>
+  <li>Click <strong>GPU</strong>: "Dedicated GPU memory" is your VRAM. If you only see "Shared GPU memory", your graphics are integrated.</li>
+</ol>
+
+<h2>What if I don't have much memory?</h2>
+<p>With 8 GB of RAM you can already use the small models, such as Qwen 3.5 4B or Phi-4 Mini, which handle everyday questions, summarise text and cite Wikipedia. Bigger models reason better and write more fluently, but they need 16 GB or more, or a graphics card with plenty of memory.</p>
+
+{{faq}}
+<details><summary>Do I need a graphics card to run a local AI?</summary><p>No. Every model runs on just the processor and RAM. A graphics card makes them much faster, especially the big ones.</p></details>
+<details><summary>How much disk space do they take?</summary><p>What the "Download" column says: between 2.5 and 15 GB per model. You only download the ones you choose.</p></details>
+<details><summary>Do my conversations leave my computer?</summary><p>No. The model runs on your PC without a connection; nothing is sent to any server.</p></details>
+<details><summary>Does this page send my data anywhere?</summary><p>No. The calculation happens in your browser. The graphics card name that sometimes appears is read by the browser itself and never leaves your device.</p></details>
+{{/faq}}
+
+{{download}}

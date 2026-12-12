@@ -1,0 +1,5481 @@
+{
+"ab": {
+"flavours": {
+"maxi": {
+"articles": 8590,
+"bytes": 51712000,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8590,
+"bytes": 17439744,
+"date": "2026-10"
+}
+},
+"lang3": "abk",
+"title": "Авикипедиа"
+},
+"ace": {
+"flavours": {
+"maxi": {
+"articles": 15012,
+"bytes": 40536064,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 15012,
+"bytes": 14308352,
+"date": "2026-10"
+}
+},
+"lang3": "ace",
+"title": "Wikipedia"
+},
+"ady": {
+"flavours": {
+"maxi": {
+"articles": 1261,
+"bytes": 10597376,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1261,
+"bytes": 3151872,
+"date": "2026-11"
+}
+},
+"lang3": "ady",
+"title": "Википедие"
+},
+"af": {
+"flavours": {
+"maxi": {
+"articles": 163636,
+"bytes": 1745415168,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 163636,
+"bytes": 478510080,
+"date": "2026-10"
+}
+},
+"lang3": "afr",
+"title": "Wikipedia"
+},
+"alt": {
+"flavours": {
+"maxi": {
+"articles": 1343,
+"bytes": 25728000,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1343,
+"bytes": 10457088,
+"date": "2026-10"
+}
+},
+"lang3": "alt",
+"title": "Википедия"
+},
+"am": {
+"flavours": {
+"maxi": {
+"articles": 23195,
+"bytes": 119288832,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 23195,
+"bytes": 33553408,
+"date": "2026-10"
+}
+},
+"lang3": "amh",
+"title": "ውክፔዲያ"
+},
+"ami": {
+"flavours": {
+"maxi": {
+"articles": 2012,
+"bytes": 17441792,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2012,
+"bytes": 6983680,
+"date": "2026-10"
+}
+},
+"lang3": "ami",
+"title": "Wikipedia"
+},
+"an": {
+"flavours": {
+"maxi": {
+"articles": 134157,
+"bytes": 1017257984,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 134157,
+"bytes": 232403968,
+"date": "2026-10"
+}
+},
+"lang3": "arg",
+"title": "Wikipedia"
+},
+"ang": {
+"flavours": {
+"maxi": {
+"articles": 10520,
+"bytes": 73090048,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 10520,
+"bytes": 12115968,
+"date": "2026-10"
+}
+},
+"lang3": "ang",
+"title": "Wikipǣdia"
+},
+"anp": {
+"flavours": {
+"maxi": {
+"articles": 3563,
+"bytes": 24188928,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3563,
+"bytes": 6910976,
+"date": "2026-10"
+}
+},
+"lang3": "anp",
+"title": "विकिपीडिया"
+},
+"ar": {
+"flavours": {
+"maxi": {
+"articles": 2417392,
+"bytes": 19095710720,
+"date": "2026-05"
+},
+"mini": {
+"articles": 3518910,
+"bytes": 5501335552,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 2443369,
+"bytes": 9035386880,
+"date": "2026-08"
+}
+},
+"lang3": "ara",
+"title": "ويكيبيديا"
+},
+"arc": {
+"flavours": {
+"maxi": {
+"articles": 3783,
+"bytes": 15898624,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3783,
+"bytes": 2744320,
+"date": "2026-10"
+}
+},
+"lang3": "arc",
+"title": "ܘܝܩܝܦܕܝܐ"
+},
+"ary": {
+"flavours": {
+"maxi": {
+"articles": 41536,
+"bytes": 185638912,
+"date": "2026-10"
+},
+"mini": {
+"articles": 41500,
+"bytes": 37871616,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 41536,
+"bytes": 67324928,
+"date": "2026-10"
+}
+},
+"lang3": "ary",
+"title": "ويكيبيديا"
+},
+"arz": {
+"flavours": {
+"maxi": {
+"articles": 1663736,
+"bytes": 11875558400,
+"date": "2026-08"
+},
+"nopic": {
+"articles": 1663727,
+"bytes": 2992273408,
+"date": "2026-08"
+}
+},
+"lang3": "arz",
+"title": "ويكيبيديا"
+},
+"as": {
+"flavours": {
+"maxi": {
+"articles": 48673,
+"bytes": 537128960,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 48673,
+"bytes": 222849024,
+"date": "2026-10"
+}
+},
+"lang3": "asm",
+"title": "অসমীয়া ৱিকিপিডিয়া"
+},
+"ast": {
+"flavours": {
+"maxi": {
+"articles": 169182,
+"bytes": 2821780480,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 169182,
+"bytes": 799201280,
+"date": "2026-10"
+}
+},
+"lang3": "ast",
+"title": "Wikipedia"
+},
+"atj": {
+"flavours": {
+"maxi": {
+"articles": 2290,
+"bytes": 20147200,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2290,
+"bytes": 2875392,
+"date": "2026-10"
+}
+},
+"lang3": "atj",
+"title": "Wikipetcia"
+},
+"av": {
+"flavours": {
+"maxi": {
+"articles": 6149,
+"bytes": 44239872,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6149,
+"bytes": 18603008,
+"date": "2026-10"
+}
+},
+"lang3": "ava",
+"title": "Wikipedia"
+},
+"avk": {
+"flavours": {
+"maxi": {
+"articles": 30386,
+"bytes": 422587392,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 30386,
+"bytes": 137503744,
+"date": "2026-10"
+}
+},
+"lang3": "avk",
+"title": "Wikipedia"
+},
+"awa": {
+"flavours": {
+"maxi": {
+"articles": 4501,
+"bytes": 28056576,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4501,
+"bytes": 10510336,
+"date": "2026-10"
+}
+},
+"lang3": "awa",
+"title": "विकिपीडिया"
+},
+"ay": {
+"flavours": {
+"maxi": {
+"articles": 6044,
+"bytes": 46290944,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6044,
+"bytes": 8488960,
+"date": "2026-10"
+}
+},
+"lang3": "aym",
+"title": "Wikipedia"
+},
+"az": {
+"flavours": {
+"maxi": {
+"articles": 342004,
+"bytes": 3329041408,
+"date": "2026-03"
+},
+"mini": {
+"articles": 342005,
+"bytes": 371569664,
+"date": "2026-03"
+},
+"nopic": {
+"articles": 342001,
+"bytes": 991679488,
+"date": "2026-03"
+}
+},
+"lang3": "aze",
+"title": "Vikipediya"
+},
+"azb": {
+"flavours": {
+"maxi": {
+"articles": 274928,
+"bytes": 2252448768,
+"date": "2026-10"
+},
+"mini": {
+"articles": 274924,
+"bytes": 325983232,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 274926,
+"bytes": 631531520,
+"date": "2026-10"
+}
+},
+"lang3": "azb",
+"title": "ویکی‌پدیا"
+},
+"ba": {
+"flavours": {
+"maxi": {
+"articles": 86116,
+"bytes": 954071040,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 86116,
+"bytes": 359880704,
+"date": "2026-10"
+}
+},
+"lang3": "bak",
+"title": "Википедия"
+},
+"ban": {
+"flavours": {
+"maxi": {
+"articles": 42553,
+"bytes": 337434624,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 42553,
+"bytes": 141911040,
+"date": "2026-10"
+}
+},
+"lang3": "ban",
+"title": "Wikipédia"
+},
+"bar": {
+"flavours": {
+"maxi": {
+"articles": 44313,
+"bytes": 406661120,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 44314,
+"bytes": 89945088,
+"date": "2026-10"
+}
+},
+"lang3": "bar",
+"title": "Wikipedia"
+},
+"bcl": {
+"flavours": {
+"maxi": {
+"articles": 30933,
+"bytes": 358325248,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 30933,
+"bytes": 93962240,
+"date": "2026-10"
+}
+},
+"lang3": "bcl",
+"title": "Wikipedia"
+},
+"be": {
+"flavours": {
+"maxi": {
+"articles": 548330,
+"bytes": 4021102592,
+"date": "2026-09"
+},
+"mini": {
+"articles": 547333,
+"bytes": 756900864,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 548329,
+"bytes": 1544454144,
+"date": "2026-09"
+}
+},
+"lang3": "bel",
+"title": "Вікіпедыя"
+},
+"be-tarask": {
+"flavours": {
+"maxi": {
+"articles": 132982,
+"bytes": 1152567296,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 132982,
+"bytes": 462380032,
+"date": "2026-10"
+}
+},
+"lang3": "bel",
+"title": "Вікіпэдыя"
+},
+"bg": {
+"flavours": {
+"maxi": {
+"articles": 454897,
+"bytes": 4601853952,
+"date": "2026-10"
+},
+"mini": {
+"articles": 453983,
+"bytes": 561518592,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 454897,
+"bytes": 1580284928,
+"date": "2026-10"
+}
+},
+"lang3": "bul",
+"title": "Уикипедия"
+},
+"bho": {
+"flavours": {
+"maxi": {
+"articles": 16255,
+"bytes": 100052992,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16255,
+"bytes": 32470016,
+"date": "2026-10"
+}
+},
+"lang3": "bho",
+"title": "विकिपीडिया"
+},
+"bi": {
+"flavours": {
+"maxi": {
+"articles": 1924,
+"bytes": 14807040,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1924,
+"bytes": 1646592,
+"date": "2026-10"
+}
+},
+"lang3": "bis",
+"title": "Wikipedia"
+},
+"bjn": {
+"flavours": {
+"maxi": {
+"articles": 13906,
+"bytes": 89560064,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 13906,
+"bytes": 25116672,
+"date": "2026-10"
+}
+},
+"lang3": "bjn",
+"title": "Wikipidia"
+},
+"blk": {
+"flavours": {
+"maxi": {
+"articles": 3978,
+"bytes": 45292544,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3978,
+"bytes": 24584192,
+"date": "2026-10"
+}
+},
+"lang3": "blk",
+"title": "ဝီခီပီးဒီးယား"
+},
+"bm": {
+"flavours": {
+"maxi": {
+"articles": 1541,
+"bytes": 14667776,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1541,
+"bytes": 1900544,
+"date": "2026-10"
+}
+},
+"lang3": "bam",
+"title": "Wikipedia"
+},
+"bn": {
+"flavours": {
+"maxi": {
+"articles": 445320,
+"bytes": 3711346688,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 445320,
+"bytes": 1608117248,
+"date": "2026-10"
+}
+},
+"lang3": "ben",
+"title": "উইকিপিডিয়া"
+},
+"bo": {
+"flavours": {
+"maxi": {
+"articles": 17880,
+"bytes": 89987072,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 17880,
+"bytes": 40859648,
+"date": "2026-10"
+}
+},
+"lang3": "bod",
+"title": "Wikipedia"
+},
+"bpy": {
+"flavours": {
+"maxi": {
+"articles": 25961,
+"bytes": 171394048,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 25961,
+"bytes": 64784384,
+"date": "2026-10"
+}
+},
+"lang3": "bpy",
+"title": "উইকিপিডিয়া"
+},
+"br": {
+"flavours": {
+"maxi": {
+"articles": 117787,
+"bytes": 1176252416,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 117787,
+"bytes": 236921856,
+"date": "2026-10"
+}
+},
+"lang3": "bre",
+"title": "Wikipedia"
+},
+"bs": {
+"flavours": {
+"maxi": {
+"articles": 215164,
+"bytes": 1547611136,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 215164,
+"bytes": 676764672,
+"date": "2026-10"
+}
+},
+"lang3": "bos",
+"title": "Wikipedia"
+},
+"bug": {
+"flavours": {
+"maxi": {
+"articles": 16388,
+"bytes": 117829632,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16388,
+"bytes": 93287424,
+"date": "2026-10"
+}
+},
+"lang3": "bug",
+"title": "Wikipedia"
+},
+"bxr": {
+"flavours": {
+"maxi": {
+"articles": 4412,
+"bytes": 47763456,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4412,
+"bytes": 12895232,
+"date": "2026-10"
+}
+},
+"lang3": "bxr",
+"title": "Wikipedia"
+},
+"ca": {
+"flavours": {
+"maxi": {
+"articles": 1314588,
+"bytes": 16391361536,
+"date": "2026-08"
+},
+"mini": {
+"articles": 1314574,
+"bytes": 1305046016,
+"date": "2026-08"
+},
+"nopic": {
+"articles": 1314584,
+"bytes": 4274300928,
+"date": "2026-08"
+}
+},
+"lang3": "cat",
+"title": "Viquipèdia"
+},
+"cbk": {
+"flavours": {
+"maxi": {
+"articles": 4380,
+"bytes": 42921984,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4380,
+"bytes": 8935424,
+"date": "2026-10"
+}
+},
+"lang3": "cbk",
+"title": "Wikipedia"
+},
+"cdo": {
+"flavours": {
+"maxi": {
+"articles": 19243,
+"bytes": 108009472,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 19243,
+"bytes": 24762368,
+"date": "2026-10"
+}
+},
+"lang3": "cdo",
+"title": "Wikipedia"
+},
+"ce": {
+"flavours": {
+"maxi": {
+"articles": 921126,
+"bytes": 6406238208,
+"date": "2026-08"
+},
+"mini": {
+"articles": 921125,
+"bytes": 1137606656,
+"date": "2026-08"
+},
+"nopic": {
+"articles": 921125,
+"bytes": 3262343168,
+"date": "2026-08"
+}
+},
+"lang3": "che",
+"title": "Википеди"
+},
+"ceb": {
+"flavours": {
+"maxi": {
+"articles": 10113076,
+"bytes": 17850529792,
+"date": "2026-10"
+},
+"mini": {
+"articles": 10112758,
+"bytes": 9986372608,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 10112867,
+"bytes": 13014215680,
+"date": "2026-09"
+}
+},
+"lang3": "ceb",
+"title": "Wikipedia"
+},
+"ch": {
+"flavours": {
+"maxi": {
+"articles": 826,
+"bytes": 6064128,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 826,
+"bytes": 1418240,
+"date": "2026-11"
+}
+},
+"lang3": "cha",
+"title": "Wikipedia"
+},
+"chr": {
+"flavours": {
+"maxi": {
+"articles": 1953,
+"bytes": 14661632,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1953,
+"bytes": 1883136,
+"date": "2026-10"
+}
+},
+"lang3": "chr",
+"title": "Wikipedia"
+},
+"chy": {
+"flavours": {
+"maxi": {
+"articles": 1075,
+"bytes": 12641280,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1075,
+"bytes": 1548288,
+"date": "2026-10"
+}
+},
+"lang3": "chy",
+"title": "Tsétsêhéstâhese Wikipedia"
+},
+"ckb": {
+"flavours": {
+"maxi": {
+"articles": 139094,
+"bytes": 975276032,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 139093,
+"bytes": 406473728,
+"date": "2026-10"
+}
+},
+"lang3": "ckb",
+"title": "ویکیپیدیا"
+},
+"co": {
+"flavours": {
+"maxi": {
+"articles": 13343,
+"bytes": 156906496,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 13343,
+"bytes": 19988480,
+"date": "2026-10"
+}
+},
+"lang3": "cos",
+"title": "Wikipedia"
+},
+"cr": {
+"flavours": {
+"maxi": {
+"articles": 1,
+"bytes": 230400,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1,
+"bytes": 230400,
+"date": "2026-11"
+}
+},
+"lang3": "cre",
+"title": "Wikipedia"
+},
+"crh": {
+"flavours": {
+"maxi": {
+"articles": 36542,
+"bytes": 176131072,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 36543,
+"bytes": 59026432,
+"date": "2026-09"
+}
+},
+"lang3": "crh",
+"title": "Vikipediya"
+},
+"cs": {
+"flavours": {
+"maxi": {
+"articles": 975537,
+"bytes": 9994267648,
+"date": "2026-09"
+},
+"mini": {
+"articles": 963753,
+"bytes": 988285952,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 975533,
+"bytes": 3430402048,
+"date": "2026-09"
+}
+},
+"lang3": "ces",
+"title": "Wikipedie"
+},
+"csb": {
+"flavours": {
+"maxi": {
+"articles": 6731,
+"bytes": 74719232,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6731,
+"bytes": 13603840,
+"date": "2026-10"
+}
+},
+"lang3": "csb",
+"title": "Wikipedia"
+},
+"cu": {
+"flavours": {
+"maxi": {
+"articles": 2807,
+"bytes": 15734784,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2807,
+"bytes": 3620864,
+"date": "2026-10"
+}
+},
+"lang3": "chu",
+"title": "Википєдїꙗ"
+},
+"cv": {
+"flavours": {
+"maxi": {
+"articles": 67778,
+"bytes": 461038592,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 67778,
+"bytes": 162515968,
+"date": "2026-10"
+}
+},
+"lang3": "chv",
+"title": "Википеди"
+},
+"cy": {
+"flavours": {
+"maxi": {
+"articles": 344720,
+"bytes": 2853852160,
+"date": "2026-10"
+},
+"mini": {
+"articles": 344547,
+"bytes": 411018240,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 344720,
+"bytes": 765258752,
+"date": "2026-10"
+}
+},
+"lang3": "cym",
+"title": "Wicipedia"
+},
+"da": {
+"flavours": {
+"maxi": {
+"articles": 505788,
+"bytes": 4071429120,
+"date": "2026-09"
+},
+"mini": {
+"articles": 500476,
+"bytes": 575007744,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 505788,
+"bytes": 1372424192,
+"date": "2026-09"
+}
+},
+"lang3": "dan",
+"title": "Wikipedia"
+},
+"dag": {
+"flavours": {
+"maxi": {
+"articles": 17205,
+"bytes": 271619072,
+"date": "2026-12"
+},
+"mini": {
+"articles": 16736,
+"bytes": 21587968,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 17205,
+"bytes": 86027264,
+"date": "2026-12"
+}
+},
+"lang3": "dag",
+"title": "Wikipidia"
+},
+"de": {
+"flavours": {
+"maxi": {
+"articles": 5774556,
+"bytes": 50179760128,
+"date": "2026-12"
+},
+"mini": {
+"articles": 5653793,
+"bytes": 5780480000,
+"date": "2026-12"
+},
+"nopic": {
+"articles": 5153780,
+"bytes": 18585337856,
+"date": "2026-10"
+}
+},
+"lang3": "deu",
+"title": "Wikipedia"
+},
+"din": {
+"flavours": {
+"maxi": {
+"articles": 644,
+"bytes": 7009280,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 644,
+"bytes": 1788928,
+"date": "2026-11"
+}
+},
+"lang3": "din",
+"title": "Wikipedia"
+},
+"diq": {
+"flavours": {
+"maxi": {
+"articles": 47542,
+"bytes": 475547648,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 47542,
+"bytes": 175266816,
+"date": "2026-10"
+}
+},
+"lang3": "diq",
+"title": "Wikipedia"
+},
+"dsb": {
+"flavours": {
+"maxi": {
+"articles": 4208,
+"bytes": 62571520,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4208,
+"bytes": 8574976,
+"date": "2026-10"
+}
+},
+"lang3": "dsb",
+"title": "Wikipedija"
+},
+"dty": {
+"flavours": {
+"maxi": {
+"articles": 4385,
+"bytes": 46487552,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4385,
+"bytes": 14732288,
+"date": "2026-10"
+}
+},
+"lang3": "dty",
+"title": "विकिपिडिया"
+},
+"dv": {
+"flavours": {
+"maxi": {
+"articles": 5522,
+"bytes": 30524416,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5522,
+"bytes": 12111872,
+"date": "2026-10"
+}
+},
+"lang3": "div",
+"title": "ވިކިޕީޑިއާ"
+},
+"dz": {
+"flavours": {
+"maxi": {
+"articles": 1876,
+"bytes": 15284224,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1876,
+"bytes": 5753856,
+"date": "2026-10"
+}
+},
+"lang3": "dzo",
+"title": "Wikipedia"
+},
+"ee": {
+"flavours": {
+"maxi": {
+"articles": 1904,
+"bytes": 13017088,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1904,
+"bytes": 3615744,
+"date": "2026-10"
+}
+},
+"lang3": "ewe",
+"title": "Wikipedia"
+},
+"el": {
+"flavours": {
+"maxi": {
+"articles": 385920,
+"bytes": 5215480832,
+"date": "2026-09"
+},
+"mini": {
+"articles": 383824,
+"bytes": 549033984,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 385920,
+"bytes": 2013375488,
+"date": "2026-09"
+}
+},
+"lang3": "ell",
+"title": "Βικιπαίδεια"
+},
+"eml": {
+"flavours": {
+"maxi": {
+"articles": 18024,
+"bytes": 132960256,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 18024,
+"bytes": 33070080,
+"date": "2026-10"
+}
+},
+"lang3": "egl",
+"title": "Wikipedia"
+},
+"en": {
+"flavours": {
+"maxi": {
+"articles": 21673012,
+"bytes": 127418088448,
+"date": "2026-08"
+},
+"mini": {
+"articles": 18095848,
+"bytes": 14386799616,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 19191219,
+"bytes": 52690707456,
+"date": "2026-06"
+}
+},
+"lang3": "eng",
+"title": "Wikipedia"
+},
+"en-simple": {
+"flavours": {
+"maxi": {
+"articles": 400061,
+"bytes": 3121061888,
+"date": "2026-09"
+},
+"mini": {
+"articles": 395241,
+"bytes": 530482176,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 400061,
+"bytes": 1094936576,
+"date": "2026-09"
+}
+},
+"lang3": "eng",
+"title": "Wikipedia in simple English"
+},
+"eo": {
+"flavours": {
+"maxi": {
+"articles": 634087,
+"bytes": 7166217216,
+"date": "2026-10"
+},
+"mini": {
+"articles": 621134,
+"bytes": 729528320,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 634086,
+"bytes": 1490319360,
+"date": "2026-10"
+}
+},
+"lang3": "epo",
+"title": "Vikipedio"
+},
+"es": {
+"flavours": {
+"maxi": {
+"articles": 4232639,
+"bytes": 36516617216,
+"date": "2026-10"
+},
+"mini": {
+"articles": 4205442,
+"bytes": 4114469888,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4232654,
+"bytes": 13298215936,
+"date": "2026-10"
+}
+},
+"lang3": "spa",
+"title": "Wikipedia"
+},
+"et": {
+"flavours": {
+"maxi": {
+"articles": 447326,
+"bytes": 2890440704,
+"date": "2026-10"
+},
+"mini": {
+"articles": 446121,
+"bytes": 354538496,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 447326,
+"bytes": 889003008,
+"date": "2026-10"
+}
+},
+"lang3": "est",
+"title": "Vikipeedia"
+},
+"eu": {
+"flavours": {
+"maxi": {
+"articles": 649538,
+"bytes": 9062303744,
+"date": "2026-09"
+},
+"mini": {
+"articles": 649119,
+"bytes": 752507904,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 649540,
+"bytes": 2581135360,
+"date": "2026-09"
+}
+},
+"lang3": "eus",
+"title": "Wikipedia"
+},
+"ext": {
+"flavours": {
+"maxi": {
+"articles": 5942,
+"bytes": 87522304,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5942,
+"bytes": 17844224,
+"date": "2026-10"
+}
+},
+"lang3": "ext",
+"title": "Güiquipedia"
+},
+"fa": {
+"flavours": {
+"maxi": {
+"articles": 3755472,
+"bytes": 15267231744,
+"date": "2026-11"
+},
+"mini": {
+"articles": 3747915,
+"bytes": 3662905344,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 3755457,
+"bytes": 7689905152,
+"date": "2026-11"
+}
+},
+"lang3": "fas",
+"title": "ویکی‌پدیا"
+},
+"fat": {
+"flavours": {
+"maxi": {
+"articles": 2360,
+"bytes": 16019456,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2360,
+"bytes": 6614016,
+"date": "2026-10"
+}
+},
+"lang3": "fat",
+"title": "Wikipedia"
+},
+"ff": {
+"flavours": {
+"maxi": {
+"articles": 34949,
+"bytes": 213023744,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 34949,
+"bytes": 77329408,
+"date": "2026-10"
+}
+},
+"lang3": "ful",
+"title": "Wikipedia"
+},
+"fi": {
+"flavours": {
+"maxi": {
+"articles": 958536,
+"bytes": 7930528768,
+"date": "2026-09"
+},
+"mini": {
+"articles": 948509,
+"bytes": 1084232704,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 958536,
+"bytes": 2804414464,
+"date": "2026-09"
+}
+},
+"lang3": "fin",
+"title": "Wikipedia"
+},
+"fj": {
+"flavours": {
+"maxi": {
+"articles": 2781,
+"bytes": 19462144,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2781,
+"bytes": 3108864,
+"date": "2026-10"
+}
+},
+"lang3": "fij",
+"title": "Wikipedia"
+},
+"fo": {
+"flavours": {
+"maxi": {
+"articles": 19663,
+"bytes": 129298432,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 19663,
+"bytes": 33251328,
+"date": "2026-10"
+}
+},
+"lang3": "fao",
+"title": "Wikipedia"
+},
+"fon": {
+"flavours": {
+"maxi": {
+"articles": 7251,
+"bytes": 24739840,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 7251,
+"bytes": 6387712,
+"date": "2026-10"
+}
+},
+"lang3": "fon",
+"title": "Wikipedya"
+},
+"fr": {
+"flavours": {
+"maxi": {
+"articles": 4587563,
+"bytes": 55438794752,
+"date": "2026-05"
+},
+"mini": {
+"articles": 5269253,
+"bytes": 5669742592,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 4587621,
+"bytes": 12912823296,
+"date": "2026-05"
+}
+},
+"lang3": "fra",
+"title": "Wikipédia"
+},
+"frp": {
+"flavours": {
+"maxi": {
+"articles": 9697,
+"bytes": 53798912,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9697,
+"bytes": 11393024,
+"date": "2026-10"
+}
+},
+"lang3": "frp",
+"title": "Vouiquipèdia"
+},
+"frr": {
+"flavours": {
+"maxi": {
+"articles": 38326,
+"bytes": 266649600,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 38326,
+"bytes": 47126528,
+"date": "2026-10"
+}
+},
+"lang3": "frr",
+"title": "Wikipedia"
+},
+"fur": {
+"flavours": {
+"maxi": {
+"articles": 8300,
+"bytes": 62875648,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8300,
+"bytes": 13532160,
+"date": "2026-10"
+}
+},
+"lang3": "fur",
+"title": "Vichipedie"
+},
+"fy": {
+"flavours": {
+"maxi": {
+"articles": 104220,
+"bytes": 940868608,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 104220,
+"bytes": 223029248,
+"date": "2026-10"
+}
+},
+"lang3": "fry",
+"title": "Wikipedy"
+},
+"ga": {
+"flavours": {
+"maxi": {
+"articles": 101732,
+"bytes": 1022323712,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 101732,
+"bytes": 231366656,
+"date": "2026-10"
+}
+},
+"lang3": "gle",
+"title": "Vicipéid"
+},
+"gag": {
+"flavours": {
+"maxi": {
+"articles": 3427,
+"bytes": 29776896,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3427,
+"bytes": 7180288,
+"date": "2026-10"
+}
+},
+"lang3": "gag",
+"title": "Vikipediya"
+},
+"gan": {
+"flavours": {
+"maxi": {
+"articles": 9831,
+"bytes": 35268608,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9831,
+"bytes": 13393920,
+"date": "2026-10"
+}
+},
+"lang3": "gan",
+"title": "維基百科"
+},
+"gcr": {
+"flavours": {
+"maxi": {
+"articles": 2439,
+"bytes": 19956736,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2439,
+"bytes": 3267584,
+"date": "2026-10"
+}
+},
+"lang3": "gcr",
+"title": "Wikipédja"
+},
+"gd": {
+"flavours": {
+"maxi": {
+"articles": 25102,
+"bytes": 186110976,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 25102,
+"bytes": 37135360,
+"date": "2026-10"
+}
+},
+"lang3": "gla",
+"title": "Uicipeid"
+},
+"gl": {
+"flavours": {
+"maxi": {
+"articles": 350108,
+"bytes": 3858028544,
+"date": "2026-10"
+},
+"mini": {
+"articles": 349371,
+"bytes": 501079040,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 350108,
+"bytes": 1392229376,
+"date": "2026-10"
+}
+},
+"lang3": "glg",
+"title": "Wikipedia"
+},
+"glk": {
+"flavours": {
+"maxi": {
+"articles": 51736,
+"bytes": 776027136,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 51736,
+"bytes": 103429120,
+"date": "2026-10"
+}
+},
+"lang3": "glk",
+"title": "Wikipedia"
+},
+"gn": {
+"flavours": {
+"maxi": {
+"articles": 9473,
+"bytes": 66979840,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9473,
+"bytes": 14559232,
+"date": "2026-10"
+}
+},
+"lang3": "grn",
+"title": "Vikipetã"
+},
+"gom": {
+"flavours": {
+"maxi": {
+"articles": 4831,
+"bytes": 43122688,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4831,
+"bytes": 17616896,
+"date": "2026-10"
+}
+},
+"lang3": "gom",
+"title": "विकिपीडिया"
+},
+"gor": {
+"flavours": {
+"maxi": {
+"articles": 16193,
+"bytes": 47056896,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16193,
+"bytes": 23514112,
+"date": "2026-10"
+}
+},
+"lang3": "gor",
+"title": "Wikipedia"
+},
+"got": {
+"flavours": {
+"maxi": {
+"articles": 1886,
+"bytes": 12652544,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1886,
+"bytes": 3559424,
+"date": "2026-11"
+}
+},
+"lang3": "got",
+"title": "Wikipedia"
+},
+"gsw": {
+"flavours": {
+"maxi": {
+"articles": 38090,
+"bytes": 591097856,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 38090,
+"bytes": 147419136,
+"date": "2026-10"
+}
+},
+"lang3": "gsw",
+"title": "Wikipedia"
+},
+"gu": {
+"flavours": {
+"maxi": {
+"articles": 35230,
+"bytes": 270151680,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 35231,
+"bytes": 117835776,
+"date": "2026-10"
+}
+},
+"lang3": "guj",
+"title": "વિકિપીડિયા"
+},
+"guc": {
+"flavours": {
+"maxi": {
+"articles": 1149,
+"bytes": 15633408,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1149,
+"bytes": 2783232,
+"date": "2026-11"
+}
+},
+"lang3": "guc",
+"title": "Wikipeetia"
+},
+"gur": {
+"flavours": {
+"maxi": {
+"articles": 1903,
+"bytes": 12717056,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1904,
+"bytes": 5808128,
+"date": "2026-10"
+}
+},
+"lang3": "gur",
+"title": "Wikipiidiya"
+},
+"guw": {
+"flavours": {
+"maxi": {
+"articles": 2289,
+"bytes": 11060224,
+"date": "2026-11"
+}
+},
+"lang3": "guw",
+"title": "Wikipedia"
+},
+"gv": {
+"flavours": {
+"maxi": {
+"articles": 9970,
+"bytes": 98579456,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9970,
+"bytes": 27938816,
+"date": "2026-10"
+}
+},
+"lang3": "glv",
+"title": "Wikipedia"
+},
+"ha": {
+"flavours": {
+"maxi": {
+"articles": 134000,
+"bytes": 1841018880,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 134000,
+"bytes": 545964032,
+"date": "2026-10"
+}
+},
+"lang3": "hau",
+"title": "Wikipedia"
+},
+"hak": {
+"flavours": {
+"maxi": {
+"articles": 14551,
+"bytes": 139236352,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 14551,
+"bytes": 23953408,
+"date": "2026-10"
+}
+},
+"lang3": "hak",
+"title": "Wikipedia"
+},
+"haw": {
+"flavours": {
+"maxi": {
+"articles": 3525,
+"bytes": 22784000,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3525,
+"bytes": 4512768,
+"date": "2026-10"
+}
+},
+"lang3": "haw",
+"title": "Wikipedia"
+},
+"he": {
+"flavours": {
+"maxi": {
+"articles": 659905,
+"bytes": 8659616768,
+"date": "2026-07"
+},
+"mini": {
+"articles": 647986,
+"bytes": 819746816,
+"date": "2026-07"
+},
+"nopic": {
+"articles": 659907,
+"bytes": 3355684864,
+"date": "2026-07"
+}
+},
+"lang3": "heb",
+"title": "ויקיפדיה"
+},
+"hi": {
+"flavours": {
+"maxi": {
+"articles": 246697,
+"bytes": 1920491520,
+"date": "2026-10"
+},
+"mini": {
+"articles": 246057,
+"bytes": 438556672,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 246697,
+"bytes": 917955584,
+"date": "2026-10"
+}
+},
+"lang3": "hin",
+"title": "विकिपीडिया"
+},
+"hif": {
+"flavours": {
+"maxi": {
+"articles": 14246,
+"bytes": 79284224,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 14246,
+"bytes": 22150144,
+"date": "2026-10"
+}
+},
+"lang3": "hif",
+"title": "Wikipedia"
+},
+"hr": {
+"flavours": {
+"maxi": {
+"articles": 308523,
+"bytes": 3083886592,
+"date": "2026-09"
+},
+"mini": {
+"articles": 307919,
+"bytes": 335838208,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 308523,
+"bytes": 1016027136,
+"date": "2026-09"
+}
+},
+"lang3": "hrv",
+"title": "Wikipedija"
+},
+"hsb": {
+"flavours": {
+"maxi": {
+"articles": 20713,
+"bytes": 188186624,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 20713,
+"bytes": 34760704,
+"date": "2026-10"
+}
+},
+"lang3": "hsb",
+"title": "Wikipedija"
+},
+"ht": {
+"flavours": {
+"maxi": {
+"articles": 80058,
+"bytes": 593111040,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 80058,
+"bytes": 131020800,
+"date": "2026-10"
+}
+},
+"lang3": "hat",
+"title": "Wikipedya"
+},
+"hu": {
+"flavours": {
+"maxi": {
+"articles": 820444,
+"bytes": 12017786880,
+"date": "2026-06"
+},
+"mini": {
+"articles": 897006,
+"bytes": 1158164480,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 903233,
+"bytes": 4247143424,
+"date": "2026-10"
+}
+},
+"lang3": "hun",
+"title": "Wikipédia"
+},
+"hy": {
+"flavours": {
+"maxi": {
+"articles": 835936,
+"bytes": 6319783936,
+"date": "2026-11"
+},
+"mini": {
+"articles": 834995,
+"bytes": 1137191936,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 835935,
+"bytes": 2735017984,
+"date": "2026-11"
+}
+},
+"lang3": "hye",
+"title": "Վիքիպեդիա"
+},
+"hyw": {
+"flavours": {
+"maxi": {
+"articles": 18215,
+"bytes": 282942464,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 18215,
+"bytes": 83424256,
+"date": "2026-10"
+}
+},
+"lang3": "hyw",
+"title": "Ուիքիփետիա"
+},
+"ia": {
+"flavours": {
+"maxi": {
+"articles": 36108,
+"bytes": 766511104,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 36108,
+"bytes": 78996480,
+"date": "2026-10"
+}
+},
+"lang3": "ina",
+"title": "Wikipedia"
+},
+"id": {
+"flavours": {
+"maxi": {
+"articles": 1662987,
+"bytes": 10246757376,
+"date": "2026-11"
+},
+"mini": {
+"articles": 1650631,
+"bytes": 1876680704,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1662982,
+"bytes": 4822671360,
+"date": "2026-11"
+}
+},
+"lang3": "ind",
+"title": "Wikipedia"
+},
+"ie": {
+"flavours": {
+"maxi": {
+"articles": 14421,
+"bytes": 158624768,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 14421,
+"bytes": 29470720,
+"date": "2026-10"
+}
+},
+"lang3": "ile",
+"title": "Wikipedia"
+},
+"ig": {
+"flavours": {
+"maxi": {
+"articles": 58477,
+"bytes": 576717824,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 58477,
+"bytes": 225735680,
+"date": "2026-10"
+}
+},
+"lang3": "ibo",
+"title": "Wikipedia"
+},
+"ik": {
+"flavours": {
+"maxi": {
+"articles": 1405,
+"bytes": 9440256,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1405,
+"bytes": 1690624,
+"date": "2026-11"
+}
+},
+"lang3": "ipk",
+"title": "Wikipedia"
+},
+"ilo": {
+"flavours": {
+"maxi": {
+"articles": 27371,
+"bytes": 185109504,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 27371,
+"bytes": 67122176,
+"date": "2026-10"
+}
+},
+"lang3": "ilo",
+"title": "Wikipedia"
+},
+"inh": {
+"flavours": {
+"maxi": {
+"articles": 6249,
+"bytes": 32386048,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6249,
+"bytes": 10705920,
+"date": "2026-10"
+}
+},
+"lang3": "inh",
+"title": "Википеди"
+},
+"io": {
+"flavours": {
+"maxi": {
+"articles": 74010,
+"bytes": 518362112,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 74010,
+"bytes": 87382016,
+"date": "2026-10"
+}
+},
+"lang3": "ido",
+"title": "Wikipedio"
+},
+"is": {
+"flavours": {
+"maxi": {
+"articles": 96904,
+"bytes": 708911104,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 96904,
+"bytes": 190181376,
+"date": "2026-10"
+}
+},
+"lang3": "isl",
+"title": "Wikipedia"
+},
+"it": {
+"flavours": {
+"maxi": {
+"articles": 3574866,
+"bytes": 26679401472,
+"date": "2026-11"
+},
+"mini": {
+"articles": 3516300,
+"bytes": 3536007168,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 3573843,
+"bytes": 10747890688,
+"date": "2026-11"
+}
+},
+"lang3": "ita",
+"title": "Wikipedia"
+},
+"iu": {
+"flavours": {
+"maxi": {
+"articles": 1285,
+"bytes": 8033280,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1285,
+"bytes": 2027520,
+"date": "2026-11"
+}
+},
+"lang3": "iku",
+"title": "ᐅᐃᑭᐱᑎᐊ"
+},
+"ja": {
+"flavours": {
+"maxi": {
+"articles": 2447459,
+"bytes": 30762575872,
+"date": "2026-06"
+},
+"mini": {
+"articles": 2375681,
+"bytes": 3310633984,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 2447471,
+"bytes": 15848758272,
+"date": "2026-06"
+}
+},
+"lang3": "jpn",
+"title": "Wikipedia"
+},
+"jam": {
+"flavours": {
+"maxi": {
+"articles": 2333,
+"bytes": 19292160,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2333,
+"bytes": 2724864,
+"date": "2026-10"
+}
+},
+"lang3": "jam",
+"title": "Wikipidia"
+},
+"jbo": {
+"flavours": {
+"maxi": {
+"articles": 3267,
+"bytes": 18826240,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3267,
+"bytes": 3125248,
+"date": "2026-10"
+}
+},
+"lang3": "jbo",
+"title": "Wikipedia"
+},
+"jv": {
+"flavours": {
+"maxi": {
+"articles": 98862,
+"bytes": 602853376,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 98863,
+"bytes": 207339520,
+"date": "2026-09"
+}
+},
+"lang3": "jav",
+"title": "Wikipédia"
+},
+"ka": {
+"flavours": {
+"maxi": {
+"articles": 250692,
+"bytes": 2851469312,
+"date": "2026-10"
+},
+"mini": {
+"articles": 250292,
+"bytes": 438368256,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 250692,
+"bytes": 1024807936,
+"date": "2026-10"
+}
+},
+"lang3": "kat",
+"title": "ვიკიპედია"
+},
+"kaa": {
+"flavours": {
+"maxi": {
+"articles": 15102,
+"bytes": 173138944,
+"date": "2026-07"
+},
+"nopic": {
+"articles": 16473,
+"bytes": 67395584,
+"date": "2026-10"
+}
+},
+"lang3": "kaa",
+"title": "Wikipedia"
+},
+"kab": {
+"flavours": {
+"maxi": {
+"articles": 10798,
+"bytes": 107480064,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 10798,
+"bytes": 18304000,
+"date": "2026-10"
+}
+},
+"lang3": "kab",
+"title": "Wikipedia"
+},
+"kbd": {
+"flavours": {
+"maxi": {
+"articles": 2211,
+"bytes": 24915968,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2211,
+"bytes": 5609472,
+"date": "2026-10"
+}
+},
+"lang3": "kbd",
+"title": "Уикипедиэ"
+},
+"kbp": {
+"flavours": {
+"maxi": {
+"articles": 2886,
+"bytes": 29853696,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2886,
+"bytes": 4212736,
+"date": "2026-10"
+}
+},
+"lang3": "kbp",
+"title": "Wikipediya"
+},
+"kcg": {
+"flavours": {
+"maxi": {
+"articles": 2876,
+"bytes": 31559680,
+"date": "2026-10"
+},
+"mini": {
+"articles": 2876,
+"bytes": 5148672,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2876,
+"bytes": 6592512,
+"date": "2026-10"
+}
+},
+"lang3": "kcg",
+"title": "Wikipedia"
+},
+"kg": {
+"flavours": {
+"maxi": {
+"articles": 2501,
+"bytes": 15281152,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 2501,
+"bytes": 2851840,
+"date": "2026-09"
+}
+},
+"lang3": "kon",
+"title": "Wikipedia"
+},
+"ki": {
+"flavours": {
+"maxi": {
+"articles": 3195,
+"bytes": 39299072,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3195,
+"bytes": 3856384,
+"date": "2026-10"
+}
+},
+"lang3": "kik",
+"title": "Wikipedia"
+},
+"kk": {
+"flavours": {
+"maxi": {
+"articles": 295590,
+"bytes": 2269315072,
+"date": "2026-10"
+},
+"mini": {
+"articles": 295446,
+"bytes": 379664384,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 295531,
+"bytes": 1294938112,
+"date": "2026-10"
+}
+},
+"lang3": "kaz",
+"title": "Уикипедия"
+},
+"kl": {
+"flavours": {
+"maxi": {
+"articles": 1,
+"bytes": 231424,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1,
+"bytes": 231424,
+"date": "2026-11"
+}
+},
+"lang3": "kal",
+"title": "Wikipedia"
+},
+"km": {
+"flavours": {
+"maxi": {
+"articles": 19073,
+"bytes": 225511424,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 19073,
+"bytes": 103934976,
+"date": "2026-10"
+}
+},
+"lang3": "khm",
+"title": "វិគីភីឌា"
+},
+"kn": {
+"flavours": {
+"maxi": {
+"articles": 47601,
+"bytes": 758517760,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 47601,
+"bytes": 293055488,
+"date": "2026-10"
+}
+},
+"lang3": "kan",
+"title": "ವಿಕಿಪೀಡಿಯ"
+},
+"ko": {
+"flavours": {
+"maxi": {
+"articles": 1676143,
+"bytes": 11404914688,
+"date": "2026-10"
+},
+"mini": {
+"articles": 1649414,
+"bytes": 1525397504,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1676144,
+"bytes": 5601472512,
+"date": "2026-10"
+}
+},
+"lang3": "kor",
+"title": "위키백과"
+},
+"koi": {
+"flavours": {
+"maxi": {
+"articles": 5288,
+"bytes": 36553728,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5288,
+"bytes": 7776256,
+"date": "2026-10"
+}
+},
+"lang3": "koi",
+"title": "Википедия"
+},
+"krc": {
+"flavours": {
+"maxi": {
+"articles": 5063,
+"bytes": 46180352,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5063,
+"bytes": 11369472,
+"date": "2026-10"
+}
+},
+"lang3": "krc",
+"title": "Википедия"
+},
+"ks": {
+"flavours": {
+"maxi": {
+"articles": 16603,
+"bytes": 150595584,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16603,
+"bytes": 31453184,
+"date": "2026-10"
+}
+},
+"lang3": "kas",
+"title": "وِکیٖپیٖڈیا"
+},
+"ksh": {
+"flavours": {
+"maxi": {
+"articles": 4270,
+"bytes": 25600000,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4270,
+"bytes": 6313984,
+"date": "2026-10"
+}
+},
+"lang3": "ksh",
+"title": "Wikipedia"
+},
+"ku": {
+"flavours": {
+"maxi": {
+"articles": 116136,
+"bytes": 936053760,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 116136,
+"bytes": 259687424,
+"date": "2026-10"
+}
+},
+"lang3": "kur",
+"title": "Wîkîpediya"
+},
+"kv": {
+"flavours": {
+"maxi": {
+"articles": 8612,
+"bytes": 58979328,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8612,
+"bytes": 16780288,
+"date": "2026-10"
+}
+},
+"lang3": "kom",
+"title": "Wikipedia"
+},
+"kw": {
+"flavours": {
+"maxi": {
+"articles": 11750,
+"bytes": 112724992,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 11750,
+"bytes": 15312896,
+"date": "2026-10"
+}
+},
+"lang3": "cor",
+"title": "Wikipedia"
+},
+"ky": {
+"flavours": {
+"maxi": {
+"articles": 90359,
+"bytes": 352080896,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 90359,
+"bytes": 166661120,
+"date": "2026-10"
+}
+},
+"lang3": "kir",
+"title": "Википедия"
+},
+"la": {
+"flavours": {
+"maxi": {
+"articles": 210864,
+"bytes": 1762142208,
+"date": "2026-10"
+},
+"mini": {
+"articles": 210305,
+"bytes": 180348928,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 210864,
+"bytes": 364186624,
+"date": "2026-10"
+}
+},
+"lang3": "lat",
+"title": "Vicipaedia"
+},
+"lad": {
+"flavours": {
+"maxi": {
+"articles": 6088,
+"bytes": 55733248,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6088,
+"bytes": 9992192,
+"date": "2026-10"
+}
+},
+"lang3": "lad",
+"title": "Vikipedya"
+},
+"lb": {
+"flavours": {
+"maxi": {
+"articles": 84652,
+"bytes": 721369088,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 84652,
+"bytes": 203672576,
+"date": "2026-10"
+}
+},
+"lang3": "ltz",
+"title": "Wikipedia"
+},
+"lbe": {
+"flavours": {
+"maxi": {
+"articles": 1752,
+"bytes": 14663680,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1752,
+"bytes": 2728960,
+"date": "2026-10"
+}
+},
+"lang3": "lbe",
+"title": "Википедия"
+},
+"lez": {
+"flavours": {
+"maxi": {
+"articles": 6253,
+"bytes": 50139136,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6253,
+"bytes": 18787328,
+"date": "2026-10"
+}
+},
+"lang3": "lez",
+"title": "Википедия"
+},
+"lfn": {
+"flavours": {
+"maxi": {
+"articles": 5813,
+"bytes": 68041728,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5813,
+"bytes": 11897856,
+"date": "2026-10"
+}
+},
+"lang3": "lfn",
+"title": "Vicipedia"
+},
+"lg": {
+"flavours": {
+"maxi": {
+"articles": 7952,
+"bytes": 64015360,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 7952,
+"bytes": 26424320,
+"date": "2026-10"
+}
+},
+"lang3": "lug",
+"title": "Wikipedia"
+},
+"li": {
+"flavours": {
+"maxi": {
+"articles": 56650,
+"bytes": 180908032,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 56650,
+"bytes": 51002368,
+"date": "2026-10"
+}
+},
+"lang3": "lim",
+"title": "Wikipedia"
+},
+"lij": {
+"flavours": {
+"maxi": {
+"articles": 14440,
+"bytes": 230423552,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 14440,
+"bytes": 31454208,
+"date": "2026-10"
+}
+},
+"lang3": "lij",
+"title": "Wikipedia"
+},
+"lld": {
+"flavours": {
+"maxi": {
+"articles": 185724,
+"bytes": 1346382848,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 185724,
+"bytes": 183698432,
+"date": "2026-10"
+}
+},
+"lang3": "lld",
+"title": "Wikipedia"
+},
+"lmo": {
+"flavours": {
+"maxi": {
+"articles": 101783,
+"bytes": 1216821248,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 101783,
+"bytes": 128588800,
+"date": "2026-10"
+}
+},
+"lang3": "lmo",
+"title": "Wikipedia"
+},
+"ln": {
+"flavours": {
+"maxi": {
+"articles": 7183,
+"bytes": 36215808,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 7183,
+"bytes": 9519104,
+"date": "2026-10"
+}
+},
+"lang3": "lin",
+"title": "Wikipedia"
+},
+"lo": {
+"flavours": {
+"maxi": {
+"articles": 8894,
+"bytes": 72069120,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8894,
+"bytes": 24200192,
+"date": "2026-10"
+}
+},
+"lang3": "lao",
+"title": "ວິກິພີເດຍ"
+},
+"lt": {
+"flavours": {
+"maxi": {
+"articles": 347210,
+"bytes": 2634464256,
+"date": "2026-09"
+},
+"mini": {
+"articles": 346080,
+"bytes": 335227904,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 347210,
+"bytes": 783649792,
+"date": "2026-09"
+}
+},
+"lang3": "lit",
+"title": "Vikipedija"
+},
+"ltg": {
+"flavours": {
+"maxi": {
+"articles": 1432,
+"bytes": 11819008,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1432,
+"bytes": 2683904,
+"date": "2026-10"
+}
+},
+"lang3": "ltg",
+"title": "Vikipedeja"
+},
+"lv": {
+"flavours": {
+"maxi": {
+"articles": 321846,
+"bytes": 1873839104,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 321846,
+"bytes": 626628608,
+"date": "2026-10"
+}
+},
+"lang3": "lav",
+"title": "Vikipēdija"
+},
+"lzh": {
+"flavours": {
+"maxi": {
+"articles": 22282,
+"bytes": 135648256,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 22282,
+"bytes": 56333312,
+"date": "2026-09"
+}
+},
+"lang3": "lzh",
+"title": "維基大典"
+},
+"mad": {
+"flavours": {
+"maxi": {
+"articles": 7563,
+"bytes": 65473536,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 7564,
+"bytes": 28718080,
+"date": "2026-10"
+}
+},
+"lang3": "mad",
+"title": "Wikipedia"
+},
+"mai": {
+"flavours": {
+"maxi": {
+"articles": 16703,
+"bytes": 141665280,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16703,
+"bytes": 55382016,
+"date": "2026-10"
+}
+},
+"lang3": "mai",
+"title": "विकिपिडिया"
+},
+"map-bms": {
+"flavours": {
+"maxi": {
+"articles": 15009,
+"bytes": 30120960,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 15009,
+"bytes": 13337600,
+"date": "2026-10"
+}
+},
+"lang3": "jav",
+"title": "Wikipedia"
+},
+"mdf": {
+"flavours": {
+"maxi": {
+"articles": 9533,
+"bytes": 541338624,
+"date": "2026-06"
+},
+"nopic": {
+"articles": 9535,
+"bytes": 33184768,
+"date": "2026-09"
+}
+},
+"lang3": "mdf",
+"title": "Википедиесь"
+},
+"mg": {
+"flavours": {
+"maxi": {
+"articles": 159831,
+"bytes": 691376128,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 159831,
+"bytes": 165966848,
+"date": "2026-10"
+}
+},
+"lang3": "mlg",
+"title": "Wikipedia"
+},
+"mhr": {
+"flavours": {
+"maxi": {
+"articles": 16367,
+"bytes": 82285568,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16367,
+"bytes": 26058752,
+"date": "2026-10"
+}
+},
+"lang3": "mhr",
+"title": "Википедий"
+},
+"mi": {
+"flavours": {
+"maxi": {
+"articles": 9778,
+"bytes": 33758208,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9778,
+"bytes": 9151488,
+"date": "2026-10"
+}
+},
+"lang3": "mri",
+"title": "Wikipedia"
+},
+"min": {
+"flavours": {
+"maxi": {
+"articles": 236554,
+"bytes": 386946048,
+"date": "2026-10"
+},
+"mini": {
+"articles": 236548,
+"bytes": 148207616,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 236554,
+"bytes": 239047680,
+"date": "2026-10"
+}
+},
+"lang3": "min",
+"title": "Wikipedia"
+},
+"mk": {
+"flavours": {
+"maxi": {
+"articles": 225120,
+"bytes": 3040670720,
+"date": "2026-10"
+},
+"mini": {
+"articles": 224577,
+"bytes": 347326464,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 225121,
+"bytes": 1008688128,
+"date": "2026-10"
+}
+},
+"lang3": "mkd",
+"title": "Википедија"
+},
+"ml": {
+"flavours": {
+"maxi": {
+"articles": 197934,
+"bytes": 1589387264,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 197934,
+"bytes": 618278912,
+"date": "2026-10"
+}
+},
+"lang3": "mal",
+"title": "വിക്കിപീഡിയ"
+},
+"mn": {
+"flavours": {
+"maxi": {
+"articles": 40281,
+"bytes": 425216000,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 40281,
+"bytes": 137558016,
+"date": "2026-10"
+}
+},
+"lang3": "mon",
+"title": "Википедиа"
+},
+"mni": {
+"flavours": {
+"maxi": {
+"articles": 12279,
+"bytes": 87651328,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 12279,
+"bytes": 15085568,
+"date": "2026-10"
+}
+},
+"lang3": "mni",
+"title": "ꯋꯤꯀꯤꯄꯦꯗꯤꯌꯥ"
+},
+"mnw": {
+"flavours": {
+"maxi": {
+"articles": 6936,
+"bytes": 88260608,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6936,
+"bytes": 51952640,
+"date": "2026-10"
+}
+},
+"lang3": "mnw",
+"title": "ဝဳကဳပဳဒဳယာ"
+},
+"mr": {
+"flavours": {
+"maxi": {
+"articles": 192778,
+"bytes": 807997440,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 192780,
+"bytes": 389895168,
+"date": "2026-10"
+}
+},
+"lang3": "mar",
+"title": "विकिपीडिया"
+},
+"mrj": {
+"flavours": {
+"maxi": {
+"articles": 12546,
+"bytes": 86941696,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 12546,
+"bytes": 14801920,
+"date": "2026-10"
+}
+},
+"lang3": "mrj",
+"title": "Википеди"
+},
+"ms": {
+"flavours": {
+"maxi": {
+"articles": 532811,
+"bytes": 3939315712,
+"date": "2026-10"
+},
+"mini": {
+"articles": 531125,
+"bytes": 580914176,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 532810,
+"bytes": 1949040640,
+"date": "2026-10"
+}
+},
+"lang3": "msa",
+"title": "Wikipedia"
+},
+"mt": {
+"flavours": {
+"maxi": {
+"articles": 10304,
+"bytes": 332949504,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 10304,
+"bytes": 61084672,
+"date": "2026-10"
+}
+},
+"lang3": "mlt",
+"title": "Wikipedija"
+},
+"mwl": {
+"flavours": {
+"maxi": {
+"articles": 5149,
+"bytes": 75656192,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5149,
+"bytes": 20657152,
+"date": "2026-10"
+}
+},
+"lang3": "mwl",
+"title": "Biquipédia"
+},
+"my": {
+"flavours": {
+"maxi": {
+"articles": 127545,
+"bytes": 1027090432,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 127545,
+"bytes": 716889088,
+"date": "2026-10"
+}
+},
+"lang3": "mya",
+"title": "ဝီကီပီးဒီးယား"
+},
+"myv": {
+"flavours": {
+"maxi": {
+"articles": 13116,
+"bytes": 110206976,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 13116,
+"bytes": 38542336,
+"date": "2026-10"
+}
+},
+"lang3": "myv",
+"title": "Википедиясь"
+},
+"mzn": {
+"flavours": {
+"maxi": {
+"articles": 93067,
+"bytes": 1141465088,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 93067,
+"bytes": 264517632,
+"date": "2026-10"
+}
+},
+"lang3": "mzn",
+"title": "ویکی‌پدیا"
+},
+"nah": {
+"flavours": {
+"maxi": {
+"articles": 2535,
+"bytes": 13472768,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2535,
+"bytes": 2793472,
+"date": "2026-10"
+}
+},
+"lang3": "nhe",
+"title": "Huiquipedia"
+},
+"nan": {
+"flavours": {
+"maxi": {
+"articles": 707096,
+"bytes": 2220273664,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 707096,
+"bytes": 625209344,
+"date": "2026-11"
+}
+},
+"lang3": "nan",
+"title": "Wikipedia"
+},
+"nap": {
+"flavours": {
+"maxi": {
+"articles": 16417,
+"bytes": 90124288,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 16417,
+"bytes": 27834368,
+"date": "2026-10"
+}
+},
+"lang3": "nap",
+"title": "Wikipedia"
+},
+"nb": {
+"flavours": {
+"maxi": {
+"articles": 1061553,
+"bytes": 8521604096,
+"date": "2026-09"
+},
+"mini": {
+"articles": 1057228,
+"bytes": 996566016,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 1061557,
+"bytes": 2969007104,
+"date": "2026-09"
+}
+},
+"lang3": "nob",
+"title": "Wikipedia"
+},
+"nds": {
+"flavours": {
+"maxi": {
+"articles": 112817,
+"bytes": 430600192,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 112817,
+"bytes": 143240192,
+"date": "2026-10"
+}
+},
+"lang3": "nds",
+"title": "Wikipedia"
+},
+"nds-nl": {
+"flavours": {
+"maxi": {
+"articles": 15054,
+"bytes": 86611968,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 15054,
+"bytes": 22455296,
+"date": "2026-09"
+}
+},
+"lang3": "nds",
+"title": "Wikipedia"
+},
+"ne": {
+"flavours": {
+"maxi": {
+"articles": 42548,
+"bytes": 421109760,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 42548,
+"bytes": 152596480,
+"date": "2026-10"
+}
+},
+"lang3": "nep",
+"title": "विकिपिडिया"
+},
+"new": {
+"flavours": {
+"maxi": {
+"articles": 133433,
+"bytes": 478348288,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 133433,
+"bytes": 173815808,
+"date": "2026-10"
+}
+},
+"lang3": "new",
+"title": "Wikipedia"
+},
+"nia": {
+"flavours": {
+"maxi": {
+"articles": 2399,
+"bytes": 16095232,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2399,
+"bytes": 5995520,
+"date": "2026-10"
+}
+},
+"lang3": "nia",
+"title": "Wikipedia"
+},
+"nl": {
+"flavours": {
+"maxi": {
+"articles": 3066931,
+"bytes": 23537903616,
+"date": "2026-01"
+},
+"mini": {
+"articles": 3078757,
+"bytes": 2589245440,
+"date": "2026-04"
+},
+"nopic": {
+"articles": 3078764,
+"bytes": 5806883840,
+"date": "2026-04"
+}
+},
+"lang3": "nld",
+"title": "Wikipedia"
+},
+"nn": {
+"flavours": {
+"maxi": {
+"articles": 274310,
+"bytes": 2166819840,
+"date": "2026-10"
+},
+"mini": {
+"articles": 273577,
+"bytes": 247871488,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 274310,
+"bytes": 576513024,
+"date": "2026-10"
+}
+},
+"lang3": "nno",
+"title": "Wikipedia"
+},
+"nov": {
+"flavours": {
+"maxi": {
+"articles": 2375,
+"bytes": 16550912,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2375,
+"bytes": 3899392,
+"date": "2026-10"
+}
+},
+"lang3": "nov",
+"title": "Wikipedia"
+},
+"nqo": {
+"flavours": {
+"maxi": {
+"articles": 3103,
+"bytes": 24238080,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 3103,
+"bytes": 7252992,
+"date": "2026-11"
+}
+},
+"lang3": "nqo",
+"title": "ߥߞߌߔߘߋߞߎ"
+},
+"nrf": {
+"flavours": {
+"maxi": {
+"articles": 7535,
+"bytes": 45562880,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 7535,
+"bytes": 6904832,
+"date": "2026-10"
+}
+},
+"lang3": "nrf",
+"title": "Wikipedia"
+},
+"nso": {
+"flavours": {
+"maxi": {
+"articles": 9922,
+"bytes": 32412672,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9922,
+"bytes": 14570496,
+"date": "2026-10"
+}
+},
+"lang3": "nso",
+"title": "Wikipedia"
+},
+"nv": {
+"flavours": {
+"maxi": {
+"articles": 24954,
+"bytes": 366727168,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 24954,
+"bytes": 56085504,
+"date": "2026-10"
+}
+},
+"lang3": "nav",
+"title": "Wikipedia"
+},
+"ny": {
+"flavours": {
+"maxi": {
+"articles": 1672,
+"bytes": 12833792,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1672,
+"bytes": 4424704,
+"date": "2026-10"
+}
+},
+"lang3": "nya",
+"title": "Wikipedia"
+},
+"oc": {
+"flavours": {
+"maxi": {
+"articles": 117203,
+"bytes": 1551280128,
+"date": "2026-04"
+},
+"nopic": {
+"articles": 117203,
+"bytes": 217720832,
+"date": "2026-04"
+}
+},
+"lang3": "oci",
+"title": "Wikipèdia"
+},
+"olo": {
+"flavours": {
+"maxi": {
+"articles": 6510,
+"bytes": 47183872,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6510,
+"bytes": 10095616,
+"date": "2026-10"
+}
+},
+"lang3": "olo",
+"title": "Wikipedii"
+},
+"om": {
+"flavours": {
+"maxi": {
+"articles": 2954,
+"bytes": 27145216,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2954,
+"bytes": 6982656,
+"date": "2026-10"
+}
+},
+"lang3": "orm",
+"title": "Wikipedia"
+},
+"or": {
+"flavours": {
+"maxi": {
+"articles": 42414,
+"bytes": 263734272,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 42414,
+"bytes": 106193920,
+"date": "2026-10"
+}
+},
+"lang3": "ori",
+"title": "ଉଇକିପିଡ଼ିଆ"
+},
+"os": {
+"flavours": {
+"maxi": {
+"articles": 41431,
+"bytes": 268993536,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 41431,
+"bytes": 59452416,
+"date": "2026-10"
+}
+},
+"lang3": "oss",
+"title": "Википеди"
+},
+"pa": {
+"flavours": {
+"maxi": {
+"articles": 77369,
+"bytes": 662206464,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 77369,
+"bytes": 247035904,
+"date": "2026-10"
+}
+},
+"lang3": "pan",
+"title": "ਵਿਕੀਪੀਡੀਆ"
+},
+"pag": {
+"flavours": {
+"maxi": {
+"articles": 4913,
+"bytes": 37006336,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4913,
+"bytes": 8423424,
+"date": "2026-10"
+}
+},
+"lang3": "pag",
+"title": "Wikipedia"
+},
+"pam": {
+"flavours": {
+"maxi": {
+"articles": 13541,
+"bytes": 118223872,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 13541,
+"bytes": 32446464,
+"date": "2026-10"
+}
+},
+"lang3": "pam",
+"title": "Wikipedia"
+},
+"pap": {
+"flavours": {
+"maxi": {
+"articles": 6931,
+"bytes": 97689600,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6931,
+"bytes": 17690624,
+"date": "2026-10"
+}
+},
+"lang3": "pap",
+"title": "Wikipedia"
+},
+"pcd": {
+"flavours": {
+"maxi": {
+"articles": 8177,
+"bytes": 161705984,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8177,
+"bytes": 16141312,
+"date": "2026-10"
+}
+},
+"lang3": "pcd",
+"title": "Wikipedia"
+},
+"pcm": {
+"flavours": {
+"maxi": {
+"articles": 2023,
+"bytes": 13341696,
+"date": "2026-10"
+}
+},
+"lang3": "pcm",
+"title": "Wikipedia"
+},
+"pdc": {
+"flavours": {
+"maxi": {
+"articles": 3019,
+"bytes": 24375296,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3019,
+"bytes": 3233792,
+"date": "2026-10"
+}
+},
+"lang3": "pdc",
+"title": "Wikipedia"
+},
+"pfl": {
+"flavours": {
+"maxi": {
+"articles": 4166,
+"bytes": 48157696,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4166,
+"bytes": 9149440,
+"date": "2026-10"
+}
+},
+"lang3": "pfl",
+"title": "Wikipedia"
+},
+"pi": {
+"flavours": {
+"maxi": {
+"articles": 379,
+"bytes": 3281920,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 379,
+"bytes": 1387520,
+"date": "2026-10"
+}
+},
+"lang3": "pli",
+"title": "Wikipedia"
+},
+"pih": {
+"flavours": {
+"maxi": {
+"articles": 1,
+"bytes": 231424,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1,
+"bytes": 231424,
+"date": "2026-11"
+}
+},
+"lang3": "pih",
+"title": "Wikipedia"
+},
+"pl": {
+"flavours": {
+"maxi": {
+"articles": 2303261,
+"bytes": 22731707392,
+"date": "2026-08"
+},
+"mini": {
+"articles": 2303263,
+"bytes": 2153778176,
+"date": "2026-08"
+},
+"nopic": {
+"articles": 2303267,
+"bytes": 8062790656,
+"date": "2026-08"
+}
+},
+"lang3": "pol",
+"title": "Wikipedia"
+},
+"pms": {
+"flavours": {
+"maxi": {
+"articles": 74914,
+"bytes": 374765568,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 74914,
+"bytes": 81776640,
+"date": "2026-10"
+}
+},
+"lang3": "pms",
+"title": "Wikipedia"
+},
+"pnb": {
+"flavours": {
+"maxi": {
+"articles": 93598,
+"bytes": 972184576,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 93598,
+"bytes": 345562112,
+"date": "2026-10"
+}
+},
+"lang3": "pnb",
+"title": "وکیپیڈیا"
+},
+"pnt": {
+"flavours": {
+"maxi": {
+"articles": 947,
+"bytes": 6400000,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 947,
+"bytes": 2192384,
+"date": "2026-10"
+}
+},
+"lang3": "pnt",
+"title": "Βικιπαίδεια"
+},
+"ps": {
+"flavours": {
+"maxi": {
+"articles": 29869,
+"bytes": 323864576,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 29869,
+"bytes": 139998208,
+"date": "2026-10"
+}
+},
+"lang3": "pus",
+"title": "ويکيپېډيا"
+},
+"pt": {
+"flavours": {
+"maxi": {
+"articles": 1989011,
+"bytes": 20641395712,
+"date": "2026-05"
+},
+"mini": {
+"articles": 1989024,
+"bytes": 1703536640,
+"date": "2026-05"
+},
+"nopic": {
+"articles": 1989025,
+"bytes": 7072450560,
+"date": "2026-05"
+}
+},
+"lang3": "por",
+"title": "Wikipédia"
+},
+"pwn": {
+"flavours": {
+"maxi": {
+"articles": 481,
+"bytes": 7578624,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 481,
+"bytes": 2271232,
+"date": "2026-10"
+}
+},
+"lang3": "pwn",
+"title": "Wikipedia"
+},
+"qu": {
+"flavours": {
+"maxi": {
+"articles": 45671,
+"bytes": 239801344,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 45671,
+"bytes": 60036096,
+"date": "2026-10"
+}
+},
+"lang3": "que",
+"title": "Wikipedia"
+},
+"rm": {
+"flavours": {
+"maxi": {
+"articles": 4810,
+"bytes": 82331648,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4810,
+"bytes": 17730560,
+"date": "2026-10"
+}
+},
+"lang3": "roh",
+"title": "Wikipedia"
+},
+"rmy": {
+"flavours": {
+"maxi": {
+"articles": 1127,
+"bytes": 11132928,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1127,
+"bytes": 2415616,
+"date": "2026-11"
+}
+},
+"lang3": "rmy",
+"title": "Vikipidiya"
+},
+"rn": {
+"flavours": {
+"maxi": {
+"articles": 1323,
+"bytes": 11040768,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1323,
+"bytes": 2212864,
+"date": "2026-10"
+}
+},
+"lang3": "run",
+"title": "Wikipedia"
+},
+"ro": {
+"flavours": {
+"maxi": {
+"articles": 1118175,
+"bytes": 9363045376,
+"date": "2026-09"
+},
+"mini": {
+"articles": 1114404,
+"bytes": 1013473280,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 1118173,
+"bytes": 3215569920,
+"date": "2026-09"
+}
+},
+"lang3": "ron",
+"title": "Wikipedia"
+},
+"roa-tara": {
+"flavours": {
+"maxi": {
+"articles": 11132,
+"bytes": 109036544,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 11132,
+"bytes": 20299776,
+"date": "2026-10"
+}
+},
+"lang3": "nap",
+"title": "Wikipedia"
+},
+"ru": {
+"flavours": {
+"maxi": {
+"articles": 5024467,
+"bytes": 37105728512,
+"date": "2026-10"
+},
+"mini": {
+"articles": 4966742,
+"bytes": 5980164096,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5024585,
+"bytes": 18431043584,
+"date": "2026-10"
+}
+},
+"lang3": "rus",
+"title": "Википедия"
+},
+"rue": {
+"flavours": {
+"maxi": {
+"articles": 14501,
+"bytes": 130859008,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 14501,
+"bytes": 36795392,
+"date": "2026-10"
+}
+},
+"lang3": "rue",
+"title": "Вікіпедія"
+},
+"rup": {
+"flavours": {
+"maxi": {
+"articles": 2060,
+"bytes": 15380480,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2060,
+"bytes": 3836928,
+"date": "2026-10"
+}
+},
+"lang3": "rup",
+"title": "Wikipedia"
+},
+"rw": {
+"flavours": {
+"maxi": {
+"articles": 14295,
+"bytes": 173479936,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 14295,
+"bytes": 34584576,
+"date": "2026-10"
+}
+},
+"lang3": "kin",
+"title": "Wikipedia"
+},
+"sa": {
+"flavours": {
+"maxi": {
+"articles": 24249,
+"bytes": 157147136,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 24249,
+"bytes": 74305536,
+"date": "2026-10"
+}
+},
+"lang3": "san",
+"title": "विकिपीडिया"
+},
+"sah": {
+"flavours": {
+"maxi": {
+"articles": 23744,
+"bytes": 127244288,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 23744,
+"bytes": 52794368,
+"date": "2026-10"
+}
+},
+"lang3": "sah",
+"title": "Бикипиэдьийэ"
+},
+"sat": {
+"flavours": {
+"maxi": {
+"articles": 19375,
+"bytes": 237174784,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 19375,
+"bytes": 89465856,
+"date": "2026-10"
+}
+},
+"lang3": "sat",
+"title": "ᱣᱤᱠᱤᱯᱤᱰᱤᱭᱟ"
+},
+"sc": {
+"flavours": {
+"maxi": {
+"articles": 10238,
+"bytes": 98713600,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 10238,
+"bytes": 22347776,
+"date": "2026-10"
+}
+},
+"lang3": "srd",
+"title": "Wikipedia"
+},
+"scn": {
+"flavours": {
+"maxi": {
+"articles": 41710,
+"bytes": 150863872,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 41710,
+"bytes": 39993344,
+"date": "2026-10"
+}
+},
+"lang3": "scn",
+"title": "Wikipedia"
+},
+"sco": {
+"flavours": {
+"maxi": {
+"articles": 48251,
+"bytes": 428598272,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 48251,
+"bytes": 129408000,
+"date": "2026-10"
+}
+},
+"lang3": "sco",
+"title": "Wikipedia"
+},
+"sd": {
+"flavours": {
+"maxi": {
+"articles": 30813,
+"bytes": 436258816,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 30813,
+"bytes": 125105152,
+"date": "2026-10"
+}
+},
+"lang3": "snd",
+"title": "وڪيپيڊيا"
+},
+"se": {
+"flavours": {
+"maxi": {
+"articles": 9727,
+"bytes": 52923392,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9727,
+"bytes": 13483008,
+"date": "2026-10"
+}
+},
+"lang3": "sme",
+"title": "Wikipedia"
+},
+"sg": {
+"flavours": {
+"maxi": {
+"articles": 656,
+"bytes": 6957056,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 656,
+"bytes": 897024,
+"date": "2026-11"
+}
+},
+"lang3": "sag",
+"title": "Wikipedia"
+},
+"sgs": {
+"flavours": {
+"maxi": {
+"articles": 25642,
+"bytes": 124699648,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 25642,
+"bytes": 20503552,
+"date": "2026-10"
+}
+},
+"lang3": "sgs",
+"title": "Wikipedia"
+},
+"sh": {
+"flavours": {
+"maxi": {
+"articles": 4037390,
+"bytes": 5906883584,
+"date": "2026-10"
+},
+"mini": {
+"articles": 4036909,
+"bytes": 1543895040,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4037390,
+"bytes": 3947814912,
+"date": "2026-10"
+}
+},
+"lang3": "hbs",
+"title": "Wikipedia"
+},
+"shi": {
+"flavours": {
+"maxi": {
+"articles": 11959,
+"bytes": 53984256,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 11914,
+"bytes": 15052800,
+"date": "2025-10"
+}
+},
+"lang3": "shi",
+"title": "Wikipedia"
+},
+"shi-tfng": {
+"flavours": {
+"maxi": {
+"articles": 11950,
+"bytes": 57317376,
+"date": "2026-05"
+}
+},
+"lang3": "shi",
+"title": "ⵡⵉⴽⵉⴱⵉⴷⵢⴰ"
+},
+"shn": {
+"flavours": {
+"maxi": {
+"articles": 45886,
+"bytes": 335556608,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 45886,
+"bytes": 315295744,
+"date": "2026-10"
+}
+},
+"lang3": "shn",
+"title": "ဝီႇၶီႇၽီးတီးယႃး"
+},
+"si": {
+"flavours": {
+"maxi": {
+"articles": 46357,
+"bytes": 463289344,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 46357,
+"bytes": 179509248,
+"date": "2026-10"
+}
+},
+"lang3": "sin",
+"title": "විකිපීඩියා"
+},
+"sk": {
+"flavours": {
+"maxi": {
+"articles": 442181,
+"bytes": 3652448256,
+"date": "2026-11"
+},
+"mini": {
+"articles": 441293,
+"bytes": 654905344,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 442181,
+"bytes": 1286146048,
+"date": "2026-11"
+}
+},
+"lang3": "slk",
+"title": "Wikipédia"
+},
+"skr": {
+"flavours": {
+"maxi": {
+"articles": 25328,
+"bytes": 117487616,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 25328,
+"bytes": 68731904,
+"date": "2026-10"
+}
+},
+"lang3": "skr",
+"title": "وکیپیڈیا"
+},
+"sl": {
+"flavours": {
+"maxi": {
+"articles": 294109,
+"bytes": 3318355968,
+"date": "2026-10"
+},
+"mini": {
+"articles": 290678,
+"bytes": 387443712,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 294109,
+"bytes": 1109274624,
+"date": "2026-10"
+}
+},
+"lang3": "slv",
+"title": "Wikipedija"
+},
+"sm": {
+"flavours": {
+"maxi": {
+"articles": 2019,
+"bytes": 13549568,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2019,
+"bytes": 2621440,
+"date": "2026-10"
+}
+},
+"lang3": "smo",
+"title": "Wikipedia"
+},
+"smn": {
+"flavours": {
+"maxi": {
+"articles": 8231,
+"bytes": 90164224,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8231,
+"bytes": 24739840,
+"date": "2026-10"
+}
+},
+"lang3": "smn",
+"title": "Wikipedia"
+},
+"sn": {
+"flavours": {
+"maxi": {
+"articles": 18567,
+"bytes": 43106304,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 18567,
+"bytes": 16360448,
+"date": "2026-10"
+}
+},
+"lang3": "sna",
+"title": "Wikipedia"
+},
+"so": {
+"flavours": {
+"maxi": {
+"articles": 19756,
+"bytes": 232617984,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 19756,
+"bytes": 50821120,
+"date": "2026-10"
+}
+},
+"lang3": "som",
+"title": "Wikipedia"
+},
+"sq": {
+"flavours": {
+"maxi": {
+"articles": 163013,
+"bytes": 1283904512,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 163013,
+"bytes": 443172864,
+"date": "2026-10"
+}
+},
+"lang3": "sqi",
+"title": "Wikipedia"
+},
+"sr": {
+"flavours": {
+"maxi": {
+"articles": 3353658,
+"bytes": 11819209728,
+"date": "2026-09"
+},
+"mini": {
+"articles": 3350956,
+"bytes": 2029773824,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 3353655,
+"bytes": 6897077248,
+"date": "2026-09"
+}
+},
+"lang3": "srp",
+"title": "Википедија"
+},
+"srn": {
+"flavours": {
+"maxi": {
+"articles": 1354,
+"bytes": 6429696,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1354,
+"bytes": 1324032,
+"date": "2026-10"
+}
+},
+"lang3": "srn",
+"title": "Wikipedia"
+},
+"ss": {
+"flavours": {
+"maxi": {
+"articles": 1615,
+"bytes": 13671424,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1615,
+"bytes": 3931136,
+"date": "2026-10"
+}
+},
+"lang3": "ssw",
+"title": "Wikipedia"
+},
+"st": {
+"flavours": {
+"maxi": {
+"articles": 2943,
+"bytes": 21723136,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2943,
+"bytes": 5870592,
+"date": "2026-10"
+}
+},
+"lang3": "sot",
+"title": "Wikipedia"
+},
+"stq": {
+"flavours": {
+"maxi": {
+"articles": 6878,
+"bytes": 57059328,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6878,
+"bytes": 9622528,
+"date": "2026-10"
+}
+},
+"lang3": "stq",
+"title": "Wikipedia"
+},
+"su": {
+"flavours": {
+"maxi": {
+"articles": 71768,
+"bytes": 449974272,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 71768,
+"bytes": 121382912,
+"date": "2026-10"
+}
+},
+"lang3": "sun",
+"title": "Wikipedia"
+},
+"sv": {
+"flavours": {
+"maxi": {
+"articles": 5049324,
+"bytes": 16781607936,
+"date": "2026-11"
+},
+"mini": {
+"articles": 5023908,
+"bytes": 3968989184,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 5049375,
+"bytes": 7612178432,
+"date": "2026-11"
+}
+},
+"lang3": "swe",
+"title": "Wikipedia"
+},
+"sw": {
+"flavours": {
+"maxi": {
+"articles": 159807,
+"bytes": 747748352,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 159807,
+"bytes": 260231168,
+"date": "2026-10"
+}
+},
+"lang3": "swa",
+"title": "Wikipedia"
+},
+"szl": {
+"flavours": {
+"maxi": {
+"articles": 66295,
+"bytes": 234546176,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 66295,
+"bytes": 72056832,
+"date": "2026-10"
+}
+},
+"lang3": "szl",
+"title": "Wikipedia"
+},
+"szy": {
+"flavours": {
+"maxi": {
+"articles": 5875,
+"bytes": 50913280,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5875,
+"bytes": 23322624,
+"date": "2026-10"
+}
+},
+"lang3": "szy",
+"title": "Wikipitiya"
+},
+"ta": {
+"flavours": {
+"maxi": {
+"articles": 234109,
+"bytes": 2658263040,
+"date": "2026-06"
+},
+"mini": {
+"articles": 234109,
+"bytes": 395803648,
+"date": "2026-06"
+},
+"nopic": {
+"articles": 234109,
+"bytes": 1020713984,
+"date": "2026-06"
+}
+},
+"lang3": "tam",
+"title": "விக்கிப்பீடியா"
+},
+"tay": {
+"flavours": {
+"maxi": {
+"articles": 3139,
+"bytes": 18743296,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3139,
+"bytes": 6371328,
+"date": "2026-10"
+}
+},
+"lang3": "tay",
+"title": "Wikipidia"
+},
+"tcy": {
+"flavours": {
+"maxi": {
+"articles": 4575,
+"bytes": 77813760,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 4575,
+"bytes": 23526400,
+"date": "2026-10"
+}
+},
+"lang3": "tcy",
+"title": "ವಿಕಿಪೀಡಿಯ"
+},
+"te": {
+"flavours": {
+"maxi": {
+"articles": 167390,
+"bytes": 1876610048,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 167390,
+"bytes": 867825664,
+"date": "2026-10"
+}
+},
+"lang3": "tel",
+"title": "వికీపీడియా"
+},
+"tet": {
+"flavours": {
+"maxi": {
+"articles": 2562,
+"bytes": 22059008,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2562,
+"bytes": 4101120,
+"date": "2026-10"
+}
+},
+"lang3": "tet",
+"title": "Wikipedia"
+},
+"tg": {
+"flavours": {
+"maxi": {
+"articles": 158174,
+"bytes": 824139776,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 158174,
+"bytes": 407267328,
+"date": "2026-10"
+}
+},
+"lang3": "tgk",
+"title": "Википедиа"
+},
+"th": {
+"flavours": {
+"maxi": {
+"articles": 396777,
+"bytes": 3592947712,
+"date": "2025-10"
+},
+"mini": {
+"articles": 413553,
+"bytes": 627658752,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 396777,
+"bytes": 1340812288,
+"date": "2025-10"
+}
+},
+"lang3": "tha",
+"title": "วิกิพีเดีย"
+},
+"ti": {
+"flavours": {
+"maxi": {
+"articles": 903,
+"bytes": 6850560,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 903,
+"bytes": 2586624,
+"date": "2026-11"
+}
+},
+"lang3": "tir",
+"title": "ዊኪፔዲያ"
+},
+"tk": {
+"flavours": {
+"maxi": {
+"articles": 9494,
+"bytes": 53078016,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9494,
+"bytes": 19514368,
+"date": "2026-10"
+}
+},
+"lang3": "tuk",
+"title": "Wikipediýa"
+},
+"tl": {
+"flavours": {
+"maxi": {
+"articles": 185083,
+"bytes": 808498176,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 185083,
+"bytes": 274025472,
+"date": "2026-10"
+}
+},
+"lang3": "tgl",
+"title": "Wikipedia"
+},
+"tn": {
+"flavours": {
+"maxi": {
+"articles": 7778,
+"bytes": 78729216,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 7778,
+"bytes": 30265344,
+"date": "2026-10"
+}
+},
+"lang3": "tsn",
+"title": "Wikipedia"
+},
+"to": {
+"flavours": {
+"maxi": {
+"articles": 3254,
+"bytes": 25380864,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3254,
+"bytes": 2962432,
+"date": "2026-10"
+}
+},
+"lang3": "ton",
+"title": "Wikipedia"
+},
+"tok": {
+"flavours": {
+"maxi": {
+"articles": 9546,
+"bytes": 55350272,
+"date": "2026-10"
+}
+},
+"lang3": "tok",
+"title": "lipu Wikipesija"
+},
+"tpi": {
+"flavours": {
+"maxi": {
+"articles": 1715,
+"bytes": 10584064,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1715,
+"bytes": 2353152,
+"date": "2026-10"
+}
+},
+"lang3": "tpi",
+"title": "Wikipedia"
+},
+"tr": {
+"flavours": {
+"maxi": {
+"articles": 1036899,
+"bytes": 8907256832,
+"date": "2026-09"
+},
+"mini": {
+"articles": 1030901,
+"bytes": 1220962304,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 1036886,
+"bytes": 3746435072,
+"date": "2026-09"
+}
+},
+"lang3": "tur",
+"title": "Vikipedi"
+},
+"trv": {
+"flavours": {
+"maxi": {
+"articles": 2072,
+"bytes": 28528640,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2072,
+"bytes": 6068224,
+"date": "2026-10"
+}
+},
+"lang3": "trv",
+"title": "Wikipidiya"
+},
+"ts": {
+"flavours": {
+"maxi": {
+"articles": 1761,
+"bytes": 17306624,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1761,
+"bytes": 4584448,
+"date": "2026-10"
+}
+},
+"lang3": "tso",
+"title": "Wikipedia"
+},
+"tt": {
+"flavours": {
+"maxi": {
+"articles": 810252,
+"bytes": 5896939520,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 810252,
+"bytes": 2815152128,
+"date": "2026-10"
+}
+},
+"lang3": "tat",
+"title": "Wikipedia"
+},
+"tum": {
+"flavours": {
+"maxi": {
+"articles": 20889,
+"bytes": 110626816,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 20889,
+"bytes": 40178688,
+"date": "2026-10"
+}
+},
+"lang3": "tum",
+"title": "Wikipedia"
+},
+"tw": {
+"flavours": {
+"maxi": {
+"articles": 6055,
+"bytes": 48595968,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 6055,
+"bytes": 17773568,
+"date": "2026-10"
+}
+},
+"lang3": "twi",
+"title": "Wikipedia"
+},
+"ty": {
+"flavours": {
+"maxi": {
+"articles": 1633,
+"bytes": 11215872,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1633,
+"bytes": 1858560,
+"date": "2026-11"
+}
+},
+"lang3": "tah",
+"title": "Wikipedia"
+},
+"tyv": {
+"flavours": {
+"maxi": {
+"articles": 5095,
+"bytes": 49541120,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 5095,
+"bytes": 19676160,
+"date": "2026-10"
+}
+},
+"lang3": "tyv",
+"title": "Википедия"
+},
+"udm": {
+"flavours": {
+"maxi": {
+"articles": 9664,
+"bytes": 68659200,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 9664,
+"bytes": 13915136,
+"date": "2026-10"
+}
+},
+"lang3": "udm",
+"title": "Википедия"
+},
+"ug": {
+"flavours": {
+"maxi": {
+"articles": 13603,
+"bytes": 114621440,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 13603,
+"bytes": 50044928,
+"date": "2026-10"
+}
+},
+"lang3": "uig",
+"title": "Wikipedia"
+},
+"uk": {
+"flavours": {
+"maxi": {
+"articles": 2510567,
+"bytes": 28156515328,
+"date": "2026-04"
+},
+"mini": {
+"articles": 2952432,
+"bytes": 4769228800,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2526926,
+"bytes": 10684796928,
+"date": "2026-07"
+}
+},
+"lang3": "ukr",
+"title": "Вікіпедія"
+},
+"ur": {
+"flavours": {
+"maxi": {
+"articles": 1796847,
+"bytes": 6555202560,
+"date": "2026-10"
+},
+"mini": {
+"articles": 1796187,
+"bytes": 1759606784,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 1796848,
+"bytes": 2829546496,
+"date": "2026-10"
+}
+},
+"lang3": "urd",
+"title": "ویکیپیڈیا"
+},
+"uz": {
+"flavours": {
+"maxi": {
+"articles": 700341,
+"bytes": 3581772800,
+"date": "2026-10"
+},
+"mini": {
+"articles": 700104,
+"bytes": 532830208,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 700225,
+"bytes": 1330438144,
+"date": "2026-10"
+}
+},
+"lang3": "uzb",
+"title": "Vikipediya"
+},
+"ve": {
+"flavours": {
+"maxi": {
+"articles": 1426,
+"bytes": 6922240,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 1426,
+"bytes": 2739200,
+"date": "2026-11"
+}
+},
+"lang3": "ven",
+"title": "Wikipedia"
+},
+"vec": {
+"flavours": {
+"maxi": {
+"articles": 83510,
+"bytes": 1413669888,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 83510,
+"bytes": 179193856,
+"date": "2026-10"
+}
+},
+"lang3": "vec",
+"title": "Wikipedia"
+},
+"vep": {
+"flavours": {
+"maxi": {
+"articles": 12650,
+"bytes": 161412096,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 12650,
+"bytes": 24775680,
+"date": "2026-09"
+}
+},
+"lang3": "vep",
+"title": "Vikipedii"
+},
+"vi": {
+"flavours": {
+"maxi": {
+"articles": 1620248,
+"bytes": 12446342144,
+"date": "2026-09"
+},
+"mini": {
+"articles": 1620255,
+"bytes": 1604254720,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 1620245,
+"bytes": 4190750720,
+"date": "2026-09"
+}
+},
+"lang3": "vie",
+"title": "Wikipedia"
+},
+"vls": {
+"flavours": {
+"maxi": {
+"articles": 13406,
+"bytes": 140910592,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 13406,
+"bytes": 22603776,
+"date": "2026-10"
+}
+},
+"lang3": "vls",
+"title": "Wikipedia"
+},
+"vo": {
+"flavours": {
+"maxi": {
+"articles": 73292,
+"bytes": 498435072,
+"date": "2026-10"
+},
+"mini": {
+"articles": 72194,
+"bytes": 49284096,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 73292,
+"bytes": 61264896,
+"date": "2026-10"
+}
+},
+"lang3": "vol",
+"title": "Vükiped"
+},
+"vro": {
+"flavours": {
+"maxi": {
+"articles": 8804,
+"bytes": 43826176,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 8804,
+"bytes": 11210752,
+"date": "2026-10"
+}
+},
+"lang3": "vro",
+"title": "Wikipedia"
+},
+"wa": {
+"flavours": {
+"maxi": {
+"articles": 24699,
+"bytes": 118926336,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 24699,
+"bytes": 24928256,
+"date": "2026-10"
+}
+},
+"lang3": "wln",
+"title": "Wikipedia"
+},
+"war": {
+"flavours": {
+"maxi": {
+"articles": 2261186,
+"bytes": 3202788352,
+"date": "2026-11"
+},
+"mini": {
+"articles": 2261184,
+"bytes": 1675447296,
+"date": "2026-11"
+},
+"nopic": {
+"articles": 2261186,
+"bytes": 2167543808,
+"date": "2026-11"
+}
+},
+"lang3": "war",
+"title": "Wikipedia"
+},
+"wo": {
+"flavours": {
+"maxi": {
+"articles": 2361,
+"bytes": 22745088,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2361,
+"bytes": 4571136,
+"date": "2026-10"
+}
+},
+"lang3": "wol",
+"title": "Wikipedia"
+},
+"wuu": {
+"flavours": {
+"maxi": {
+"articles": 62268,
+"bytes": 223357952,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 62268,
+"bytes": 99677184,
+"date": "2026-10"
+}
+},
+"lang3": "wuu",
+"title": "维基百科"
+},
+"xal": {
+"flavours": {
+"maxi": {
+"articles": 2132,
+"bytes": 14053376,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 2132,
+"bytes": 3122176,
+"date": "2026-10"
+}
+},
+"lang3": "xal",
+"title": "Wikipedia"
+},
+"xh": {
+"flavours": {
+"maxi": {
+"articles": 3426,
+"bytes": 25868288,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3426,
+"bytes": 10087424,
+"date": "2026-10"
+}
+},
+"lang3": "xho",
+"title": "Wikipedia"
+},
+"xmf": {
+"flavours": {
+"maxi": {
+"articles": 26307,
+"bytes": 252050432,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 26307,
+"bytes": 66180096,
+"date": "2026-10"
+}
+},
+"lang3": "xmf",
+"title": "ვიკიპედია"
+},
+"yi": {
+"flavours": {
+"maxi": {
+"articles": 28708,
+"bytes": 150956032,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 28708,
+"bytes": 47158272,
+"date": "2026-10"
+}
+},
+"lang3": "yid",
+"title": "װיקיפּעדיע"
+},
+"yo": {
+"flavours": {
+"maxi": {
+"articles": 52180,
+"bytes": 252806144,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 52180,
+"bytes": 99165184,
+"date": "2026-10"
+}
+},
+"lang3": "yor",
+"title": "Wikipedia"
+},
+"yue": {
+"flavours": {
+"maxi": {
+"articles": 238550,
+"bytes": 1696789504,
+"date": "2026-09"
+},
+"nopic": {
+"articles": 238550,
+"bytes": 628800512,
+"date": "2026-09"
+}
+},
+"lang3": "yue",
+"title": "維基百科"
+},
+"za": {
+"flavours": {
+"maxi": {
+"articles": 3837,
+"bytes": 20078592,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 3837,
+"bytes": 4159488,
+"date": "2026-10"
+}
+},
+"lang3": "zha",
+"title": "Wikipedia"
+},
+"zea": {
+"flavours": {
+"maxi": {
+"articles": 10394,
+"bytes": 68335616,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 10394,
+"bytes": 11786240,
+"date": "2026-10"
+}
+},
+"lang3": "zea",
+"title": "Wikipedia"
+},
+"zgh": {
+"flavours": {
+"maxi": {
+"articles": 16290,
+"bytes": 80935936,
+"date": "2026-10"
+}
+},
+"lang3": "zgh",
+"title": "ⵡⵉⴽⵉⴱⵉⴷⵢⴰ"
+},
+"zh": {
+"flavours": {
+"maxi": {
+"articles": 3547048,
+"bytes": 26601056256,
+"date": "2026-08"
+},
+"mini": {
+"articles": 3505388,
+"bytes": 4828333056,
+"date": "2026-07"
+},
+"nopic": {
+"articles": 3541817,
+"bytes": 14749857792,
+"date": "2026-07"
+}
+},
+"lang3": "zho",
+"title": "维基百科"
+},
+"zu": {
+"flavours": {
+"maxi": {
+"articles": 15221,
+"bytes": 124162048,
+"date": "2026-10"
+},
+"nopic": {
+"articles": 15221,
+"bytes": 24934400,
+"date": "2026-10"
+}
+},
+"lang3": "zul",
+"title": "Wikipedia"
+}
+}

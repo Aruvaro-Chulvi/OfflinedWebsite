@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Какая модель ИИ поместится на мой ПК? Калькулятор RAM и VRAM · Offlined</title>
+<meta name='description' content='Выберите объём оперативной памяти и памяти видеокарты и узнайте, какие локальные модели ИИ можно запускать без интернета: Qwen, Gemma, Phi-4 или GPT-OSS. Быстро, медленно или не поместится — с первого взгляда.'/>
+<link rel='canonical' href='https://www.offlined.org/ru/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/que-ia-cabe-en-mi-pc/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/quelle-ia-pour-mon-pc/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/que-ia-cabe-no-meu-pc/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/welche-ki-passt-auf-meinen-pc/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/quale-ia-per-il-mio-pc/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/which-ai-model-fits-my-pc/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/ru/which-ai-model-fits-my-pc/'/>
+<meta property='og:title' content='Какая модель ИИ поместится на мой ПК? Калькулятор RAM и VRAM · Offlined'/>
+<meta property='og:description' content='Выберите объём оперативной памяти и памяти видеокарты и узнайте, какие локальные модели ИИ можно запускать без интернета: Qwen, Gemma, Phi-4 или GPT-OSS. Быстро, медленно или не поместится — с первого взгляда.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Какая модель ИИ поместится на мой ПК?", "description": "Выберите объём оперативной памяти и памяти видеокарты и узнайте, какие локальные модели ИИ можно запускать без интернета: Qwen, Gemma, Phi-4 или GPT-OSS. Быстро, медленно или не поместится — с первого взгляда.", "inLanguage": "ru", "url": "https://www.offlined.org/ru/which-ai-model-fits-my-pc/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/ru/"}, {"@type": "ListItem", "position": 2, "name": "Какая модель ИИ поместится на мой ПК?", "item": "https://www.offlined.org/ru/which-ai-model-fits-my-pc/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужна ли видеокарта для локального ИИ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Нет. Все модели работают только на процессоре и оперативной памяти. Видеокарта делает их гораздо быстрее, особенно большие.</p>"}}, {"@type": "Question", "name": "Сколько места на диске они занимают?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Столько, сколько указано в столбце «Загрузка»: от 2,5 до 15 ГБ на модель. Вы скачиваете только те, что выберете.</p>"}}, {"@type": "Question", "name": "Покидают ли мои разговоры компьютер?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Нет. Модель работает на вашем ПК без подключения; ничего не отправляется ни на какой сервер.</p>"}}, {"@type": "Question", "name": "Отправляет ли эта страница мои данные куда-нибудь?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Нет. Расчёт выполняется в вашем браузере. Название видеокарты, которое иногда появляется, браузер считывает сам, и оно не покидает ваше устройство.</p>"}}]}, {"@type": "WebApplication", "name": "Какая модель ИИ поместится на мой ПК?", "url": "https://www.offlined.org/ru/which-ai-model-fits-my-pc/", "inLanguage": "ru", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://www.offlined.org/#org"}}]}</script>
+<script>try{localStorage.setItem('offlined_lang','ru')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/ru/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Скачать Offlined</a>
+  <details class='langs'><summary>RU ▾</summary><ul><li><a href='/es/que-ia-cabe-en-mi-pc/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/which-ai-model-fits-my-pc/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/quelle-ia-pour-mon-pc/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/que-ia-cabe-no-meu-pc/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/welche-ki-passt-auf-meinen-pc/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/quale-ia-per-il-mio-pc/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/which-ai-model-fits-my-pc/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/which-ai-model-fits-my-pc/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/which-ai-model-fits-my-pc/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/which-ai-model-fits-my-pc/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/ru/'>Offlined</a> / Руководства</nav>
+<h1>Какая модель ИИ поместится на мой ПК?</h1>
+
+<p class='lead'>ИИ, который работает без интернета, живёт в памяти вашего компьютера. Укажите, сколько у вас оперативной памяти и сколько памяти у видеокарты, — и мы подскажем, какие модели работают хорошо, какие на пределе, а какие не поместятся.</p>
+
+<div class='tool' id='aifit'>
+<div class='tool-in'>
+<label>Оперативная память (RAM)<select id='af-ram'><option value='4'>4 ГБ</option><option value='6'>6 ГБ</option><option value='8'>8 ГБ</option><option value='12'>12 ГБ</option><option value='16' selected>16 ГБ</option><option value='24'>24 ГБ</option><option value='32'>32 ГБ</option><option value='48'>48 ГБ</option><option value='64'>64 ГБ</option></select></label>
+<label>Память видеокарты (VRAM)<select id='af-vram'><option value='0' selected>Нет отдельной видеокарты / встроенная</option><option value='2'>2 ГБ</option><option value='4'>4 ГБ</option><option value='6'>6 ГБ</option><option value='8'>8 ГБ</option><option value='10'>10 ГБ</option><option value='12'>12 ГБ</option><option value='16'>16 ГБ</option><option value='20'>20 ГБ</option><option value='24'>24 ГБ</option><option value='32'>32 ГБ</option></select></label>
+</div>
+<p class='reco' id='af-reco' aria-live='polite'></p>
+<div class='tbl-wrap'><table id='af-tbl'><thead><tr><th>Модель</th><th>Загрузка</th><th>Мин. RAM</th><th>Рекоменд. RAM</th><th>Для быстрой работы</th><th>На вашем ПК</th></tr></thead>
+<tbody><tr data-id='phi4-mini'><td><strong>Phi-4 Mini</strong><br/><span class='tags'>3.8B · очень лёгкий</span></td><td class='n'>2,5 ГБ</td><td class='n'>6 ГБ</td><td class='n'>8 ГБ</td><td class='n'>4 ГБ VRAM</td><td class='st'>—</td></tr><tr data-id='qwen35-4b'><td><strong>Qwen 3.5 · 4B</strong><br/><span class='tags'>4B · видит изображения, режим «Думать»</span></td><td class='n'>2,7 ГБ</td><td class='n'>6 ГБ</td><td class='n'>8 ГБ</td><td class='n'>5 ГБ VRAM</td><td class='st'>—</td></tr><tr data-id='gemma4-e4b'><td><strong>Gemma 4 · E4B</strong><br/><span class='tags'>8B (E4B) · видит изображения, режим «Думать»</span></td><td class='n'>5,0 ГБ</td><td class='n'>8 ГБ</td><td class='n'>16 ГБ</td><td class='n'>7 ГБ VRAM</td><td class='st'>—</td></tr><tr data-id='qwen35-9b'><td><strong>Qwen 3.5 · 9B</strong><br/><span class='tags'>9B · видит изображения, режим «Думать», программирование</span></td><td class='n'>5,7 ГБ</td><td class='n'>8 ГБ</td><td class='n'>16 ГБ</td><td class='n'>8 ГБ VRAM</td><td class='st'>—</td></tr><tr data-id='gpt-oss'><td><strong>GPT-OSS 20B</strong><br/><span class='tags'>20B · режим «Думать», программирование</span></td><td class='n'>11,6 ГБ</td><td class='n'>6 ГБ</td><td class='n'>16 ГБ</td><td class='n'>14 ГБ VRAM</td><td class='st'>—</td></tr><tr data-id='qwen38-27b'><td><strong>Qwen 3.8 · 27B</strong><br/><span class='tags'>27B · видит изображения, режим «Думать», программирование</span></td><td class='n'>15,3 ГБ</td><td class='n'>20 ГБ</td><td class='n'>32 ГБ</td><td class='n'>17 ГБ VRAM</td><td class='st'>—</td></tr></tbody></table></div>
+<p class='hint' id='af-hint'></p>
+</div>
+<script>(function(){
+var M=[{"id": "phi4-mini", "name": "Phi-4 Mini", "size": 2.49, "min": 6, "rec": 8, "need": 4}, {"id": "qwen35-4b", "name": "Qwen 3.5 \u00b7 4B", "size": 2.74, "min": 6, "rec": 8, "need": 5}, {"id": "gemma4-e4b", "name": "Gemma 4 \u00b7 E4B", "size": 4.98, "min": 8, "rec": 16, "need": 7}, {"id": "qwen35-9b", "name": "Qwen 3.5 \u00b7 9B", "size": 5.68, "min": 8, "rec": 16, "need": 8}, {"id": "gpt-oss", "name": "GPT-OSS 20B", "size": 11.62, "min": 6, "rec": 16, "need": 14}, {"id": "qwen38-27b", "name": "Qwen 3.8 \u00b7 27B", "size": 15.33, "min": 20, "rec": 32, "need": 17}],T={"fast": "Быстро: целиком помещается в видеокарту", "mixed": "Хорошо: делится между видеокартой и RAM", "cpu": "Работает на процессоре, медленнее", "tight": "На пределе: работает, но медленно", "no": "Не поместится", "reco": "Для вашего ПК советуем", "reco_none": "С таким объёмом памяти ИИ Offlined не запустится: нужно не меньше 6 ГБ RAM.", "detected": "Браузер сообщает, что ваша видеокарта —", "detected2": "Объём VRAM смотрите в характеристиках производителя."};
+var R=document.getElementById('af-ram'),V=document.getElementById('af-vram');
+function status(m,ram,vram){
+  if(ram<m.min) return 'no';
+  if(vram>=m.need) return 'fast';
+  if(vram>0&&vram>=m.need*0.5&&ram>=m.rec*0.75) return 'mixed';
+  if(ram>=m.rec) return 'cpu';
+  return 'tight';
+}
+function run(){
+  var ram=+R.value,vram=+V.value,best=null,bs=-1,tier={fast:3,mixed:2,cpu:1,tight:0,no:-1};
+  M.forEach(function(m){
+    var s=status(m,ram,vram),tr=document.querySelector("#af-tbl tr[data-id='"+m.id+"']"),c=tr.lastElementChild;
+    c.className='st '+s; c.textContent=T[s];
+    var ok=tier[s]>=2||(s==='cpu'&&m.size<=3);
+    if(ok){var sc=tier[s]*100+m.size; if(sc>bs){bs=sc;best=m;}}
+  });
+  document.querySelectorAll('#af-tbl tr.best').forEach(function(r){r.classList.remove('best');});
+  var out=document.getElementById('af-reco');
+  if(best){document.querySelector("#af-tbl tr[data-id='"+best.id+"']").classList.add('best');
+    out.innerHTML='';out.appendChild(document.createTextNode(T.reco+': '));
+    var b=document.createElement('strong');b.textContent=best.name;out.appendChild(b);}
+  else if(ram<6) out.textContent=T.reco_none;
+  else {var q=M[1];document.querySelector("#af-tbl tr[data-id='"+q.id+"']").classList.add('best');
+    out.innerHTML='';out.appendChild(document.createTextNode(T.reco+': '));var b2=document.createElement('strong');b2.textContent=q.name;out.appendChild(b2);}
+}
+R.addEventListener('change',run);V.addEventListener('change',run);run();
+try{var gl=document.createElement('canvas').getContext('webgl'),ext=gl&&gl.getExtension('WEBGL_debug_renderer_info');
+  var g=ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL);
+  if(g){var p=String(g).replace(/^ANGLE \((.*)\)$/,'$1').split(',');g=(p[1]||p[0]).replace(/ Direct3D.*$/,'').replace(/\s*\(0x[0-9a-f]+\)/i,'').trim();
+    document.getElementById('af-hint').textContent=T.detected+': '+g+'. '+T.detected2;}}catch(e){}
+})();</script>
+
+<p class='note'>Это модели, которые Offlined скачивает и запускает на вашем ПК. Цифры приблизительные: они зависят также от процессора, длины разговора и того, что ещё открыто.</p>
+
+<h2>Как читать результат</h2>
+<ul>
+  <li><strong>Быстро:</strong> модель целиком помещается в видеокарту. Ответы появляются почти со скоростью чтения.</li>
+  <li><strong>Хорошо:</strong> часть работает на видеокарте, остальное — в оперативной памяти. Чуть медленнее, но комфортно.</li>
+  <li><strong>Работает на процессоре:</strong> без помощи видеокарты. С небольшими моделями — нормально, с большими нужно терпение.</li>
+  <li><strong>На пределе:</strong> запускается, но ПК сильно нагружен и ответы задерживаются.</li>
+  <li><strong>Не поместится:</strong> не хватает памяти, чтобы её загрузить.</li>
+</ul>
+
+<h2>Как узнать объём RAM и VRAM</h2>
+<ol class='steps'>
+  <li>Нажмите <strong>Ctrl + Shift + Esc</strong>, чтобы открыть Диспетчер задач.</li>
+  <li>Перейдите в <strong>Производительность</strong> и выберите <strong>Память</strong>: общий объём RAM указан справа вверху.</li>
+  <li>Выберите <strong>Графический процессор</strong>: «Выделенная память графического процессора» — это VRAM. Если видна только «Общая память», графика у вас встроенная.</li>
+</ol>
+
+<h2>А если памяти мало?</h2>
+<p>С 8 ГБ RAM уже можно пользоваться небольшими моделями, например Qwen 3.5 4B или Phi-4 Mini: они хорошо отвечают на повседневные вопросы, пересказывают тексты и ссылаются на Википедию. Большие модели лучше рассуждают и пишут свободнее, но им нужно 16 ГБ и больше или видеокарта с большим объёмом памяти.</p>
+
+
+<details><summary>Нужна ли видеокарта для локального ИИ?</summary><p>Нет. Все модели работают только на процессоре и оперативной памяти. Видеокарта делает их гораздо быстрее, особенно большие.</p></details>
+<details><summary>Сколько места на диске они занимают?</summary><p>Столько, сколько указано в столбце «Загрузка»: от 2,5 до 15 ГБ на модель. Вы скачиваете только те, что выберете.</p></details>
+<details><summary>Покидают ли мои разговоры компьютер?</summary><p>Нет. Модель работает на вашем ПК без подключения; ничего не отправляется ни на какой сервер.</p></details>
+<details><summary>Отправляет ли эта страница мои данные куда-нибудь?</summary><p>Нет. Расчёт выполняется в вашем браузере. Название видеокарты, которое иногда появляется, браузер считывает сам, и оно не покидает ваше устройство.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Скачать Offlined</a><div class='note'>Windows 10/11 · 64 бит · портативная<br/>Также на <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Другие руководства</h2><ul><li><a href='/ru/offline-wikipedia/'>Википедия офлайн</a></li><li><a href='/ru/offline-ai/'>Локальный ИИ без интернета</a></li><li><a href='/ru/offline-maps/'>Офлайн-карты</a></li><li><a href='/ru/safe-computer-for-kids/'>Безопасный компьютер для детей</a></li><li><a href='/ru/emergency-digital-kit/'>Цифровой тревожный чемоданчик</a></li><li><a href='/ru/fly-over-the-world-in-3d/'>Полёт над миром в 3D</a></li><li><a href='/ru/wikipedia-on-a-usb-drive/'>Википедия на флешке</a></li><li><a href='/ru/offline-chatgpt-alternatives/'>Альтернативы ChatGPT без интернета</a></li><li><a href='/ru/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix, Internet-in-a-Box или Offlined</a></li><li><a href='/ru/wikipedia-size-by-language/'>Сколько весит Википедия?</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/ru/'>Вернуться в Offlined</a> · <a href='/ru/news/'>Новости</a> · <a href='/feed.xml'>RSS</a> · <a href='/ru/press/'>Пресса</a> · <a href='/ru/ecosystem/'>Экосистема</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined не связан с Фондом Викимедиа или Kiwix.</p>
+</footer>
+</body>
+</html>

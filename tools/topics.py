@@ -23,6 +23,8 @@ import json
 import re
 from pathlib import Path
 
+import webtools
+
 ROOT = Path(__file__).resolve().parent.parent
 PAGES = ROOT / "src" / "pages"
 
@@ -144,7 +146,7 @@ def load_topics(langs):
     if not PAGES.exists():
         return topics
     order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight",
-             "wikipedia-usb", "alternativas-chatgpt", "comparativa"]
+             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano"]
     dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
                   key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for d in dirs:
@@ -229,6 +231,8 @@ def video_block(topic, lang, site):
     return out, ld
 
 
+CSS += webtools.CSS_EXTRA
+
 def render(topic, lang, meta, body, ctx):
     u = UI[lang]
     site, langs, names = ctx["site"], ctx["langs"], ctx["names"]
@@ -242,6 +246,7 @@ def render(topic, lang, meta, body, ctx):
         else:
             body = re.sub(r"(<p class='lead'>.*?</p>)", lambda m: m.group(1) + "\n\n" + vhtml, body, count=1, flags=re.S)
     body = body.replace("{{wiki_sizes}}", wiki_table(lang, ctx["wiki_sizes"], names))
+    body, is_tool = webtools.expand(body, lang, ctx, u)
     body = body.replace("{{download}}", f"<div class='cta'><a class='btn' href='{ctx['download']}'>{u['download']}</a>"
                                         f"<div class='note'>{u['dl_note']}<br/>{ALSO_ON[lang]} "
                                         f"<a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · "
@@ -279,6 +284,11 @@ def render(topic, lang, meta, body, ctx):
     ]}
     if faq:
         ld["@graph"].append({"@type": "FAQPage", "mainEntity": faq})
+    if is_tool:
+        ld["@graph"].append({"@type": "WebApplication", "name": h1_text, "url": url, "inLanguage": lang,
+                             "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)",
+                             "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+                             "publisher": {"@id": f"{site}/#org"}})
     if vld:
         ld["@graph"].append(vld)
 
@@ -391,8 +401,8 @@ def build_topics(dist, ctx):
 # en contexto: ayudan a Google a ver qué páginas importan y llevan lectores).
 SECTION_GUIDES = {
     "s-who": ["ninos", "emergencias"],
-    "s-modules": ["wikipedia", "mapas", "ia-local", "wikipedia-usb"],
-    "s-ai": ["ia-local", "alternativas-chatgpt"],
+    "s-modules": ["wikipedia", "mapas", "ia-local", "wikipedia-usb", "wikipedia-tamano"],
+    "s-ai": ["ia-local", "alternativas-chatgpt", "ia-cabe"],
     "s-3d": ["wiki-flight", "mapas"],
     "s-edu": ["wikipedia", "comparativa"],
     "s-parental": ["ninos"],
