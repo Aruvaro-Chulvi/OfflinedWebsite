@@ -209,10 +209,12 @@ def only_own_language(rest, lang):
     return rest[:start] + json.dumps(keep, ensure_ascii=False, indent=1) + rest[end:]
 
 
-def build_page(lang, head_top, head_block, rest, guides=""):
+def build_page(lang, head_top, head_block, rest, guides="", topics=None):
     page = head_top + head_block + "\n" + hreflang_links() + only_own_language(rest, lang)
     if guides:
         page = must_sub(r"(<footer class='footer'>)", guides + "\n\\1", page, "el pie de la web", count=1)
+    if topics:
+        page = topics_mod.inject_section_links(page, lang, topics)
     page = page.replace(f"{SITE}/?lang={lang}", page_url(lang))
     # RSS: los lectores de noticias lo encuentran solos desde cualquier página
     page = must_sub(r"(<link href='[^']*' hreflang='x-default' rel='alternate'/>)",
@@ -443,7 +445,8 @@ def main():
     for l in LANGS:
         (DIST / l).mkdir()
         page = build_page(l, head_top, blocks[l], rest,
-                          topics_mod.footer_links(l, tctx["topics"], (tctx.get("news_slugs") or {}).get(l)))
+                          topics_mod.footer_links(l, tctx["topics"], (tctx.get("news_slugs") or {}).get(l)),
+                          tctx["topics"])
         if "<b:" in page or "data:blog" in page:
             fail(f"quedan etiquetas de Blogger en /{l}/")
         (DIST / l / "index.html").write_text(page, encoding="utf-8", newline="")

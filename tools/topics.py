@@ -302,3 +302,35 @@ def build_topics(dist, ctx):
             group[lang] = f"{ctx['site']}/{lang}/{meta['slug']}/"
         groups.append(group)
     return groups
+
+# Secciones de la portada → guías que se enlazan al final de cada una (enlaces
+# en contexto: ayudan a Google a ver qué páginas importan y llevan lectores).
+SECTION_GUIDES = {
+    "s-who": ["ninos", "emergencias"],
+    "s-modules": ["wikipedia", "mapas", "ia-local"],
+    "s-ai": ["ia-local"],
+    "s-3d": ["wiki-flight", "mapas"],
+    "s-edu": ["wikipedia"],
+    "s-parental": ["ninos"],
+}
+
+
+def inject_section_links(page, lang, topics):
+    """Adds a small 'Guides: …' line before the end of each mapped section."""
+    label = UI[lang]["guides"]
+    for sec, keys in SECTION_GUIDES.items():
+        links = [topics[k][lang][0] for k in keys if k in topics and lang in topics[k]]
+        if not links:
+            continue
+        start = page.find(f"id='{sec}'")
+        if start < 0:
+            continue
+        end = page.find("</section>", start)
+        if end < 0:
+            continue
+        html_links = " · ".join(f"<a href='/{lang}/{m['slug']}/' style='color:#4ade80'>{html.escape(m['nav'])}</a>" for m in links)
+        line = (f"<p class='ofl-sec-guides' style='max-width:1100px;margin:22px auto 0;padding:0 20px;text-align:center;"
+                f"font-size:.9rem;color:#7a879f'>📖 {html.escape(label)}: {html_links}</p>\n")
+        page = page[:end] + line + page[end:]
+    return page
+
