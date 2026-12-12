@@ -1,0 +1,20 @@
+{
+ "version": "4.0.0",
+ "tag": "v4.0.0",
+ "date": "2026-12-11",
+ "release_url": "https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v4.0.0",
+ "download_url": "https://github.com/Aruvaro-Chulvi/OFFLINED/releases/download/v4.0.0/Offlined.v4.0.0.Windows.x64.zip",
+ "sha256": "9d1623969073a3ec7d4cb71f68732dd91da2343e3191228ba8c5180f347ff7e6",
+ "news": {
+  "es": "https://www.offlined.org/es/novedades/",
+  "en": "https://www.offlined.org/en/news/",
+  "fr": "https://www.offlined.org/fr/nouveautes/",
+  "pt": "https://www.offlined.org/pt/novidades/",
+  "de": "https://www.offlined.org/de/neuigkeiten/",
+  "it": "https://www.offlined.org/it/novita/",
+  "zh": "https://www.offlined.org/zh/news/",
+  "hi": "https://www.offlined.org/hi/news/",
+  "ar": "https://www.offlined.org/ar/news/",
+  "ru": "https://www.offlined.org/ru/news/"
+ }
+}

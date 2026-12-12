@@ -30,6 +30,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import topics as topics_mod  # noqa: E402
+import news as news_mod  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "index.blogger.html"
@@ -213,6 +214,10 @@ def build_page(lang, head_top, head_block, rest, guides=""):
     if guides:
         page = must_sub(r"(<footer class='footer'>)", guides + "\n\\1", page, "el pie de la web", count=1)
     page = page.replace(f"{SITE}/?lang={lang}", page_url(lang))
+    # RSS: los lectores de noticias lo encuentran solos desde cualquier página
+    page = must_sub(r"(<link href='[^']*' hreflang='x-default' rel='alternate'/>)",
+                    "\\1\n<link rel='alternate' type='application/atom+xml' title='Offlined' href='" + SITE + "/feed.xml'/>",
+                    page, "el hreflang x-default", count=1)
     page = must_sub(r"<html lang='es'[^>]*>",
                     f"<html lang='{lang}' dir='{'rtl' if lang == 'ar' else 'ltr'}'>",
                     page, "<html>", count=1)
@@ -422,6 +427,12 @@ def main():
     tctx = {"site": SITE, "langs": LANGS, "names": LANG_NAMES, "download": DOWNLOAD_URL,
             "today": date.today().isoformat(), "wiki_sizes": json.loads(zm.group(1))["wiki"],
             "topics": topics_mod.load_topics(LANGS)}
+    print("   Leyendo las releases de GitHub (Novedades, RSS, version.json)...")
+    releases = news_mod.fetch_releases()
+    if releases:
+        tctx["news_slugs"] = dict(news_mod.SLUG)
+    for l in LANGS:
+        topics_mod.UI[l]["news"] = news_mod.T[l]["nav"]
 
     print("3/5 Generando páginas por idioma...")
     if DIST.exists():
@@ -431,7 +442,8 @@ def main():
         shutil.copy2(IMG_CACHE / name, DIST / "img" / name)
     for l in LANGS:
         (DIST / l).mkdir()
-        page = build_page(l, head_top, blocks[l], rest, topics_mod.footer_links(l, tctx["topics"]))
+        page = build_page(l, head_top, blocks[l], rest,
+                          topics_mod.footer_links(l, tctx["topics"], (tctx.get("news_slugs") or {}).get(l)))
         if "<b:" in page or "data:blog" in page:
             fail(f"quedan etiquetas de Blogger en /{l}/")
         (DIST / l / "index.html").write_text(page, encoding="utf-8", newline="")
@@ -442,6 +454,11 @@ def main():
     (DIST / "index.html").write_text(root_page(og_image), encoding="utf-8")
     (DIST / "404.html").write_text(NOT_FOUND, encoding="utf-8")
     groups = topics_mod.build_topics(DIST, tctx)
+    if releases:
+        news_mod.write_version_json(DIST, releases, SITE)
+        news_mod.write_feed(DIST, releases, SITE)
+        groups.append(news_mod.build_news(DIST, releases, tctx, topics_mod))
+        print(f"  Novedades, feed.xml y version.json (última: {releases[0]['tag']})")
     print(f"  {sum(len(g) for g in groups)} páginas de guías ({len(groups)} temas)")
     (DIST / "sitemap.xml").write_text(sitemap(groups), encoding="utf-8")
     (DIST / "robots.txt").write_text(ROBOTS, encoding="utf-8")

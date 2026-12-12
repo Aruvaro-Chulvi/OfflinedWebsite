@@ -109,6 +109,9 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointe
 .more ul{padding-inline-start:1.1em}
 @media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
 .top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
 footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
 footer a{color:var(--muted)}
 """
@@ -204,21 +207,43 @@ def render(topic, lang, meta, body, ctx):
     if faq:
         ld["@graph"].append({"@type": "FAQPage", "mainEntity": faq})
 
+    slugs = {l: versions[l][0]["slug"] for l in langs if l in versions}
+    return page_shell(lang, meta["title"], meta["description"], url, slugs, body, ld, ctx,
+                      crumb=u["guides"], more=more)
+
+
+def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", more="", og_type="article"):
+    """Common HTML around a guide or the News page. slugs = {lang: slug} of the
+    same page in every language that has it (for hreflang and the language menu)."""
+    u = UI[lang]
+    site, langs, names = ctx["site"], ctx["langs"], ctx["names"]
+    alts = "\n".join(f"<link rel='alternate' hreflang='{l}' href='{site}/{l}/{slugs[l]}/'/>" for l in langs if l in slugs)
+    dl = "en" if "en" in slugs else lang
+    alts += f"\n<link rel='alternate' hreflang='x-default' href='{site}/{dl}/{slugs[dl]}/'/>"
+    lang_links = "".join(f"<li><a href='/{l}/{slugs[l]}/' hreflang='{l}' lang='{l}'>{names[l]}</a></li>"
+                         for l in langs if l in slugs)
+    news = ctx.get("news_slugs") or {}
+    feed = f"<link rel='alternate' type='application/atom+xml' title='Offlined' href='{site}/feed.xml'/>"
+    extra = ""
+    if lang in news:
+        extra = (f" · <a href='/{lang}/{news[lang]}/'>{u['news']}</a>"
+                 f" · <a href='/feed.xml'>RSS</a>")
     rtl = " dir='rtl'" if lang == "ar" else ""
     return f"""<!DOCTYPE html>
 <html lang='{lang}'{rtl}>
 <head>
 <meta charset='utf-8'/>
 <meta name='viewport' content='width=device-width, initial-scale=1'/>
-<title>{html.escape(meta['title'])}</title>
-<meta name='description' content='{html.escape(meta['description'], quote=True)}'/>
+<title>{html.escape(title)}</title>
+<meta name='description' content='{html.escape(description, quote=True)}'/>
 <link rel='canonical' href='{url}'/>
 {alts}
-<meta property='og:type' content='article'/>
+{feed}
+<meta property='og:type' content='{og_type}'/>
 <meta property='og:site_name' content='offlined.org'/>
 <meta property='og:url' content='{url}'/>
-<meta property='og:title' content='{html.escape(meta['title'], quote=True)}'/>
-<meta property='og:description' content='{html.escape(meta['description'], quote=True)}'/>
+<meta property='og:title' content='{html.escape(title, quote=True)}'/>
+<meta property='og:description' content='{html.escape(description, quote=True)}'/>
 <meta property='og:image' content='{site}/img/offlined_og_v4.jpg'/>
 <meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
 <meta name='twitter:card' content='summary_large_image'/>
@@ -238,12 +263,12 @@ def render(topic, lang, meta, body, ctx):
   <details class='langs'><summary>{lang.upper()} ▾</summary><ul>{lang_links}</ul></details>
 </div></header>
 <main>
-<nav class='crumbs'><a href='/{lang}/'>Offlined</a> / {html.escape(u['guides'])}</nav>
+<nav class='crumbs'><a href='/{lang}/'>Offlined</a> / {html.escape(crumb)}</nav>
 {body}
 {more}
 </main>
 <footer>
-  <p><a href='/{lang}/'>{u['back']}</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p><a href='/{lang}/'>{u['back']}</a>{extra} · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
   <p>{u['footer']}</p>
 </footer>
 </body>
@@ -251,14 +276,18 @@ def render(topic, lang, meta, body, ctx):
 """
 
 
-def footer_links(lang, topics):
-    """Small 'Guides' block injected into the main page of each language."""
+def footer_links(lang, topics, news_slug=None):
+    """Small 'Guides' + 'News · RSS · GitHub' block injected into the main page of each language."""
     items = [(v[lang][0]) for t, v in topics.items() if lang in v]
-    if not items:
-        return ""
-    links = " · ".join(f"<a href='/{lang}/{m['slug']}/'>{html.escape(m['nav'])}</a>" for m in items)
-    return (f"<nav class='ofl-guides' style='max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f'>"
-            f"<strong style='color:#b4c0d4'>{UI[lang]['guides']}:</strong> {links}</nav>")
+    st = "max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f"
+    out = ""
+    if items:
+        links = " · ".join(f"<a href='/{lang}/{m['slug']}/'>{html.escape(m['nav'])}</a>" for m in items)
+        out += f"<nav class='ofl-guides' style='{st}'><strong style='color:#b4c0d4'>{UI[lang]['guides']}:</strong> {links}</nav>"
+    if news_slug:
+        out += (f"<nav class='ofl-news' style='{st};padding-top:6px'><a href='/{lang}/{news_slug}/'>{html.escape(UI[lang]['news'])}</a>"
+                f" · <a href='/feed.xml'>RSS</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a></nav>")
+    return out
 
 
 def build_topics(dist, ctx):

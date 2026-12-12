@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Nouveautés d&#x27;Offlined : versions et changements</title>
+<meta name='description' content='L&#x27;historique des versions d&#x27;Offlined avec leurs notes, et comment être averti des nouvelles sans réseaux sociaux ni liste de diffusion : RSS, GitHub ou l&#x27;application elle-même.'/>
+<link rel='canonical' href='https://www.offlined.org/fr/nouveautes/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/novedades/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/news/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/nouveautes/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/novidades/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/neuigkeiten/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/novita/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/news/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/news/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/news/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/news/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/news/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='website'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/fr/nouveautes/'/>
+<meta property='og:title' content='Nouveautés d&#x27;Offlined : versions et changements'/>
+<meta property='og:description' content='L&#x27;historique des versions d&#x27;Offlined avec leurs notes, et comment être averti des nouvelles sans réseaux sociaux ni liste de diffusion : RSS, GitHub ou l&#x27;application elle-même.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "Nouveautés d'Offlined", "description": "L'historique des versions d'Offlined avec leurs notes, et comment être averti des nouvelles sans réseaux sociaux ni liste de diffusion : RSS, GitHub ou l'application elle-même.", "inLanguage": "fr", "url": "https://www.offlined.org/fr/nouveautes/", "about": {"@id": "https://www.offlined.org/#app"}, "dateModified": "2026-12-11"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/fr/"}, {"@type": "ListItem", "position": 2, "name": "Nouveautés", "item": "https://www.offlined.org/fr/nouveautes/"}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','fr')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/fr/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a>
+  <details class='langs'><summary>FR ▾</summary><ul><li><a href='/es/novedades/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/news/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/nouveautes/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/novidades/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/neuigkeiten/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/novita/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/news/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/news/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/news/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/news/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/fr/'>Offlined</a> / Nouveautés</nav>
+<h1>Nouveautés d'Offlined</h1><p class='lead'>Toutes les versions d'Offlined, de la plus récente à la plus ancienne, avec leurs notes.</p><section class='box'><h2 style='margin-top:0'>Comment être averti des nouvelles versions</h2><p class='note'>Sans réseaux sociaux ni liste de diffusion : choisis ce que tu préfères.</p><h3>📡 RSS</h3><p>Ajoute <code>https://www.offlined.org/feed.xml</code> à ton lecteur de flux (Feedly, Thunderbird, Inoreader…) et chaque nouvelle version t'arrivera.</p><h3>🐙 GitHub</h3><p>Si tu as un compte GitHub, ouvre <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>le dépôt d'Offlined</a> et clique sur <strong>Watch → Custom → Releases → Apply</strong>. GitHub t'enverra un e-mail à chaque nouvelle version.</p><h3>💻 Dans l'application</h3><p>À partir de la v4.0.1, dans <strong>Aide → Rechercher une nouvelle version</strong>. Tu peux aussi la laisser vérifier une fois par semaine. C'est désactivé par défaut et rien n'est envoyé : elle lit seulement un fichier de ce site.</p></section><p class='note'>Les notes de chaque version sont en anglais.</p><p class='note' style='text-transform:uppercase;letter-spacing:.06em'>Dernière version</p><h2 id='v4.0.0'>Offlined v4.0.0</h2><p class='note'>Publiée le 11 déc. 2026 · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v4.0.0'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p><strong>Offlined becomes a complete offline office and a place to explore the world in 3D.</strong> v4 brings a built-in <strong>Office</strong> suite (PDF editor, text documents, spreadsheets, presentations, whiteboards and audio notes), two new 3D experiences — <strong>Wiki Flight</strong> over your offline maps and <strong>Wiki Submarine</strong> under the sea —, a smarter AI chat that can think, look at images and use tools, and lets you <strong>stop the AI models and free their memory</strong> at any time. Maps can now be downloaded <strong>by country, by region or state, or by drawing a square on the map</strong>, and <strong>you no longer need to download Wikipedia to start</strong>: with internet you can read it online. Add to that new map layers, <strong>12 signed addons</strong> you can install with one click, WikiAula in English, a <strong>reorganized menu</strong> with a new <strong>Help</strong> menu, new sidebars in the chat, Images and the other file sections, a redesigned photo gallery and editor, a mute button for the whole app, and a full review of the interface in light and dark mode.</p>
+<blockquote><strong>Upgrading from v3:</strong> close Offlined v3 and copy (or move) your <code>Offlined Data\</code> folder next to the new <code>Offlined.exe</code> <strong>before you open v4 for the first time</strong>. Your profiles, progress, album, chats and downloads carry over. If you already opened v4, close it, delete the new <code>Offlined Data\</code> folder it created (it only holds the sample content), and then put yours in its place — don't mix the two folders. If you used the Notes, Spreadsheet, Whiteboard or Audio notes <strong>addons</strong>, your files are moved automatically into the new Office apps the first time you start v4. The folders inside each profile are also reorganized automatically into <code>My files</code> (your documents and exports) and <code>App data</code> (everything Offlined keeps for you) — nothing is lost or overwritten.</blockquote>
+<h5>🚀 Quick start (Windows 10/11)</h5>
+<ol>
+<li><strong>Download</strong> <code>Offlined.v4.0.0.Windows.x64.zip</code> from the <em>Assets</em> at the bottom of this page and <strong>extract it</strong> anywhere — a folder, an external drive or a USB stick.</li>
+<li><strong>Open <code>Offlined.exe</code>.</strong> Windows will warn you because the app isn't code-signed yet: click <em>More info → Run anyway</em>.</li>
+<li><strong>Click «Set up your Offlined»</strong> on Home: in three steps it builds a download plan for your computer. Sample photos, music, video and mail are already there to try from the first minute.</li>
+</ol>
+<h4>🛠️ Fixes</h4>
+<h5>Interface</h5>
+<ul>
+<li>No more grey Windows boxes: every confirmation and every reload now uses Offlined's own window, and the «Leave site?» warning is gone.</li>
+<li><strong>Dark mode:</strong> 24 active buttons (Calendar filters, Contacts sorting, EPUB reader tabs, search categories, Sky log…) were white text on a light background and could not be read. Fixed.</li>
+<li>More than 30 hard-to-read texts fixed in both modes: task dates in the Calendar, Contacts hints, Mail counters, WikiNets panel, overdue tasks and amber warnings in dark mode, stamps in My WikiAlbum.</li>
+<li>Buttons are grey everywhere, as in the rest of Offlined: no more blue or purple buttons in Wiki Flight, Wiki Submarine, Universe, Maps, the Library, Sync, Privacy or the image viewer.</li>
+<li>«Recent» on the Home screen is readable on any wallpaper.</li>
+<li>Conversations without a title showed «Untitled» in English; they now say «Untitled conversation» in your language.</li>
+</ul>
+<h5>Translations</h5>
+<ul>
+<li>Wiki Submarine: 63 texts (time of day, keys, lamp, cameras, documentary, hints) were only in Spanish and English; now in all 10 languages.</li>
+<li>Aircraft names in Wiki Flight, the subtitle settings panel and several tooltips translated into all 10 languages.</li>
+</ul>
+<h5>Downloads and wikis</h5>
+<ul>
+<li><strong>Damaged ZIM files are repaired instead of deleted</strong>: if a download stops or a file is corrupt, Offlined offers «Repair and resume the download» and only fetches the missing part (checked against the official MD5).</li>
+<li>Downloading a large map region (a big country, a continent) no longer gets stuck at 99 % and starts again: the progress is read from the map tool itself.</li>
+<li>If the map server (Protomaps) is down, Offlined finds the map builds by date and tells you what is happening.</li>
+<li>Your own ZIMs on a portable drive keep working when the drive gets a different letter on another PC.</li>
+</ul>
+<h5>AI</h5>
+<ul>
+<li>Michael Knowledge keeps each study room in its own conversation, and an answer can no longer end up in the wrong chat.</li>
+<li>On slower computers the chat now says from the first second that the first answer may take a few minutes, instead of showing only «Thinking… 160 s».</li>
+<li><strong>Protection against crashes on computers with shared graphics memory</strong> (laptops, handheld PCs): AI models load one at a time, and if the computer restarted while the AI was running, or the graphics driver is very old, Offlined switches to a safe mode and tells you how to go back.</li>
+<li>When there isn't enough free memory, the chat says so instead of «Loading…» forever.</li>
+</ul>
+<h5>Your data</h5>
+<ul>
+<li>Damaged progress files are set aside instead of breaking a game, and games don't save over your progress if it couldn't be loaded.</li>
+<li>Before locking for inactivity or quitting, Offlined saves your open Office documents and asks if something is unsaved.</li>
+</ul>
+<h5>Office</h5>
+<ul>
+<li>The spreadsheet engine now ships with Offlined, so spreadsheets work without internet from the very first launch.</li>
+</ul>
+<h4>✨ Improvements</h4>
+<h5>🏢 Office <em>(new menu)</em></h5>
+<p>Everything you need to work with documents, offline. Each app keeps its files in its own folder inside <em>Office &amp; more</em> (the old <em>Other files</em>), and you can open them with a double click from there.</p>
+<ul>
+<li><strong>PDF editor:</strong> open and import PDFs; rotate, remove, reorder and extract pages, also from several PDFs at once; add blank pages or pages from another PDF; <strong>page numbers, watermark and password protection</strong>. PDFs from elsewhere are saved as a copy — the original is never touched.</li>
+<li><strong>Text document:</strong> a new word processor with headings 1–6, lists, tables and images, <strong>font size and typeface</strong>, superscript and subscript, <strong>outline panel</strong>, page breaks, <strong>page setup</strong> (size, orientation, margins) and <strong>header, footer and page numbers</strong>. Imports and exports Word (.docx), LibreOffice (.odt), Markdown, HTML, text and PDF.</li>
+<li><strong>Spreadsheet:</strong> formulas, several sheets, filters, sorting, conditional formatting, data validation, notes and tables, and print settings (fit to width, repeat the first row…). Imports and exports Excel (.xlsx), LibreOffice (.ods), CSV, HTML and PDF.</li>
+<li><strong>Presentations:</strong> slides with text, images, shapes and tables, layouts, themes, speaker notes, slide numbers and full-screen <em>Present</em> mode with a <strong>presenter view</strong> (current and next slide, notes and clock). Select several elements to align or distribute them, and paste images and screenshots with Ctrl+V. Opens basic PowerPoint (.pptx) files and exports to .pptx and PDF.</li>
+<li><strong>Whiteboards / Drawings:</strong> freehand, shapes and arrows, collections and templates, presentation mode with a laser pointer, a strip of pages, <strong>search the text inside your drawings</strong>, export the selection or each frame, import and export (PNG, SVG, PDF).</li>
+<li><strong>Audio notes:</strong> record with the microphone you choose, live waveform, pause and resume, markers, <strong>keep recording</strong> on an existing note, a text note next to the audio, <strong>improve the sound</strong> (even out the volume and remove noise), loop between markers, and import audio or the sound of a video. Recordings are saved to disk as you go, so nothing is lost if something closes.</li>
+<li><strong>Templates in 10 languages:</strong> when you press «New» you can start from a letter, a CV, minutes, a recipe, an invoice, a household budget, a school timetable, a school project… And every app comes with a <strong>«Demo»</strong> file in your language that shows what it can do.</li>
+<li><strong>Recovery drafts:</strong> your documents are saved as drafts every few seconds; if Offlined closes unexpectedly, it offers to recover them the next time.</li>
+<li><strong>Opened files:</strong> Word, Excel, PowerPoint, PDF or drawing files you opened from your folders appear at the top of each app's sidebar, so you can open them again in one click.</li>
+<li><strong>Open in place:</strong> double-click a Word, Excel, PowerPoint or PDF file in your folders and it opens in Office and saves over the original — no copies. If saving would lose something the app can't keep, Offlined warns you and offers to save a copy instead. The previous version goes to the Trash, and a recovery draft protects your work.</li>
+<li><strong>Recent files</strong> on the Office home screen.</li>
+<li><strong>Portable Apps</strong> moved here, at the bottom of the Office menu.</li>
+<li>If you leave an app with unsaved changes, Offlined warns you first.</li>
+</ul>
+<h5>✈️ Wiki Flight <em>(new, from Maps)</em></h5>
+<ul>
+<li>Fly over <strong>your own offline maps</strong> with real relief, forests, rivers, roads, railways and buildings, in any season and weather. Take off from the ✈️ button in Maps or right-click «Fly from here».</li>
+<li>Free flight, exploration and <strong>guided tours</strong> built from Wikipedia articles, including 21 tours made by the community (Madrid, Toledo, Rome, Paris, London, Tuscany, the Pyramids, Angkor, Istanbul, the Great Wall…): fly to each place and read its article on the way — every article you read becomes a card in My WikiAlbum.</li>
+<li><strong>Read while you fly:</strong> the article scrolls in a strip at the bottom of the screen, at the reading speed you choose, with its photos. Press <strong>P</strong> and the <strong>autopilot</strong> flies you to the next ring while you read.</li>
+<li><strong>Tours your way:</strong> skip a stop, choose how high to fly, take <strong>postcards</strong> of each stop, collect stamps in your <strong>passport</strong>, see your best time, and save any flight as a tour of your own.</li>
+<li><strong>What's around you:</strong> «On your left… on your right…» tells you which Wikipedia places you are flying over.</li>
+<li>Four aircraft (light plane, seaplane, aerobatic and fighter jet) with real cockpits and pilots, tutorial, replay, photo mode, pause, results and its own music.</li>
+<li>Cities look like cities: houses with pitched roofs, residential towers, offices, glass and stone skyscrapers, shops at street level and lit windows at night. <strong>Roofs and façades change with each region of the world</strong> (tiled old towns, white villages, pink Jaipur, dark Dutch brick…), and the streets have pavements, squares, zebra crossings, parked cars, benches, sports pitches and parks. The clock shows the <strong>local time</strong> of the place you are flying over.</li>
+<li><strong>Faster:</strong> the cities you fly over are saved on disk (up to the size you choose), so the second visit loads in a few seconds, and a new 45 fps option helps modest computers.</li>
+<li><strong>3D landmarks</strong> made by the community (more than 170, from the Puerta de Alcalá to the Alhambra, the Colosseum or Angkor), sitting on the real terrain.</li>
+<li><strong>A new download catalogue</strong> for 3D landmarks, shipwrecks and tours: search, filters by country, era or author, and a map view to pick what you want.</li>
+<li>Your flights and your photos appear as a layer in Maps.</li>
+</ul>
+<h5>🌊 Wiki Submarine <em>(new)</em></h5>
+<ul>
+<li>Dive the oceans at 1:100 scale over the <strong>GEBCO 2026</strong> seafloor, with Wikipedia articles waiting as rings to discover.</li>
+<li><strong>Dive to shipwrecks</strong> from Seas &amp; Oceans («3D wrecks», «Dive here»): more than 100 wreck models made by the community, with light and sound underwater.</li>
+<li><strong>A guided visit of each wreck:</strong> numbered spots from bow to stern, a plan of the wreck, a depth ruler, «where you are» (port, starboard, bow, stern), lights you can switch, and the article in a reading strip.</li>
+<li><strong>Richer wreck cards in Seas &amp; Oceans:</strong> depth, state, water temperature, «what you'll see», where to start the dive, related wrecks, and <strong>My dives</strong> with the spots you have already seen.</li>
+<li>Documentary mode, cameras, lamp, time of day, atlas, ambient sound (breathing, creaks, distant sonar) and its own music.</li>
+</ul>
+<h5>🗺️ Maps</h5>
+<ul>
+<li><strong>Download only the part of the world you need.</strong> Choose a <strong>country</strong> (197, by its real outline), one or several <strong>regions, states or provinces</strong> of 81 large countries (Texas, California, Andalusia, Bavaria…), or <strong>draw a square by hand on the map</strong>. Offlined tells you the exact size before downloading, and recognises your downloaded areas later so you can update them.</li>
+<li>New <strong>Layers</strong> menu in four groups: the world by zones (countries by indicator, climate, biomes, time zones, ice and glaciers), water and nature, transport, and history and culture (UNESCO sites, who was born here, history with a time bar, languages, volcanoes and summits, tectonic plates and earthquakes).</li>
+<li><strong>Countries by indicator:</strong> population, density, GDP, HDI, plugs, driving side, voltage… with the endemic species of each country, which open in WikiTrees.</li>
+<li><strong>Mine</strong> menu: your favourites, photos, contacts, calendar events and flights — only what you actually have is shown, with a counter of what's switched on.</li>
+</ul>
+<h5>🤖 AI chat</h5>
+<ul>
+<li><strong>Think</strong>: off, automatic (only for hard questions) or always; the reasoning is shown folded above the answer.</li>
+<li><strong>Images in the chat</strong> with vision models (Qwen 3.5, Gemma 4). If your chat model can see, Offlined uses it for everything (chat, image viewer, photo tagging); a separate vision model is only offered if it can't.</li>
+<li><strong>Sources</strong> in the chat bar: off, automatic (the AI decides when to look) or always; choose Offlined's wikis, your Office documents and your own ZIMs, in the order you prefer.</li>
+<li><strong>Tools</strong>: the AI can search your wikis (with citations), calculate, check your calendar and contacts, and find places and distances.</li>
+<li><strong>Working folder</strong>: let the AI read a folder of yours and propose changes that you approve one by one (it never runs commands). Images and folders are added from the <strong>＋</strong> button.</li>
+<li><strong>Stop the AI and free its memory.</strong> The new <strong>Models (X)</strong> button in the status bar shows which AI models are loaded (green: none, yellow: one, red: two or more), how much RAM each one uses, and lets you <strong>free each one with one click</strong> to get your computer's memory back. There you also choose when they are freed automatically (after 15, 30 or 60 minutes without use, or never) — never while someone is studying with Michael Knowledge.</li>
+<li><strong>Heavy features by computer</strong>: on modest PCs, what could freeze the computer is locked with a padlock and an explanation; you can still enable it in Settings.</li>
+<li>New chat sidebar: grouped by date, folders, pinned conversations; Michael Knowledge's conversations are filed automatically (@wikipedia, @wikiaula, @myzims, @docs).</li>
+<li>Michael Knowledge keeps the article pinned to the conversation and picks the right sections for each question, also at the end of long articles.</li>
+<li><strong>Share agents</strong>: export an agent to a file and import the ones your friends send you.</li>
+</ul>
+<h5>📖 Wikis</h5>
+<ul>
+<li><strong>You no longer need to download Wikipedia to use Offlined.</strong> If you have internet, you can read <strong>Wikipedia, Wiktionary, Wikivoyage and Wikiquote online</strong> in the same reader, with Michael Knowledge's citations, Wiki Links and My WikiAlbum working as usual. Choose <em>Start without downloading the Wikipedias</em> in «Set up your Offlined», or switch it in Settings: offline only, automatic (online only for what you haven't downloaded) or always online. Off by default, with a warning before connecting; the articles you read are kept so you can read them again without internet. A few features that need the whole Wikipedia (WikiNets, the geographic index, WikiMed) still need the download.</li>
+<li><strong>My ZIMs</strong> (back to its old name): folders and tags, chat with a whole folder or tag, and thousands of ZIM files without slowing down.</li>
+<li><strong>WikiAula in English</strong> (US-adapted), next to Spanish. Michael Knowledge's verdict now counts when it corrects your practice.</li>
+<li><strong>Community WikiTrees</strong>: build a tree with an AI, submit it through a form on GitHub, and download the approved ones inside Offlined.</li>
+<li><strong>WikiNets, much richer:</strong> a preview card when you hover a point, pictures in the big points, two-way links drawn thicker, «bridge» articles that join your open branches, reading progress for each branch, colours by the section of the article that links it, and <strong>«Why are they related?»</strong>, where Michael Knowledge explains the link with quotes from both articles.</li>
+<li><strong>My WikiAlbum</strong> has new albums for the Universe, the shipwrecks, the 3D landmarks and every guided tour.</li>
+<li>WikiRace is now called <strong>Wiki Links</strong> and, together with Learn Geography and Learn Astronomy, is now an addon (see Addons).</li>
+</ul>
+<h5>🖼️ Images, music, video and books</h5>
+<ul>
+<li><strong>New folder sidebar</strong> in Images, Video, Music, Books, Office &amp; more and Exports, in the same style as the chat: favourite folders, recent folders and the whole folder tree; rename, move, create subfolders or upload files from the right-click menu; drag files onto a folder to move them; collapses to a slim bar of icons.</li>
+<li><strong>«Search by tags» and «Find duplicates» have moved</strong> to the top of the Images sidebar, just above «New folder» (and to its icon bar when collapsed). Searching by tag now copes with tens of thousands of photos.</li>
+<li><strong>Redesigned photo gallery</strong>: the tags of each photo are in a full-height sidebar with collapsible sections and the AI analysis card, next to the photo, the strip and the zoom.</li>
+<li><strong>Redesigned photo editor</strong>: a toolbar with 9 tools (Transform, Filters, Adjust, Effects, Curves, Sharpen, Draw, Watermark, Export), a fixed histogram, filter previews, and new tools — whites, blacks, tint, vibrance, clarity, noise reduction, drawing (pencil, marker, arrows, shapes) and more crop ratios. Hold «\» to compare with the original. <strong>Safety net:</strong> before overwriting a photo Offlined keeps a copy of the original, and an «Original» button in the viewer brings it back.</li>
+<li>Redesigned photo tagger: a sidebar with the progress of each folder, thumbnails marked as tagged or pending, and a fixed bar to tag, pause or cancel.</li>
+<li>Empty sections explain how to add your first files.</li>
+</ul>
+<h5>🌌 Universe</h5>
+<ul>
+<li>Real orbits from NASA JPL, a hybrid solar system (comparable sizes overall, real sizes when you visit a world) and a real catalogue of galaxies from Wikidata, with photos and edge-on galaxies with dust lanes.</li>
+<li>About 140 new objects (the stars closest to the Sun, pulsars and black holes, stars with planets, nebulae, galaxies, new moons and dwarf planets) and almost 90 new photos.</li>
+<li><strong>Coming up in the sky:</strong> the next eclipses and events, calculated from the real orbits. Also constellations seen from the Sun, the names of catalogue galaxies when you hover them, and rings on everything that has a card.</li>
+</ul>
+<h5>👤 Your data</h5>
+<ul>
+<li><strong>Import my data…</strong> (Files menu): one place to bring in your Google Takeout (mail, contacts, calendar, photos, Drive, Keep, Maps places, YouTube, books, bookmarks), Apple, Microsoft, Meta, WhatsApp, Telegram or X exports, or any folder — each thing goes to its section.</li>
+<li><strong>Maintenance</strong> (new): Computer, Free up space and <strong>Check my Offlined</strong> in one screen. Check my Offlined verifies your wikis, maps, AI models and data, and offers to repair what is damaged. The DISK meter in the status bar opens it.</li>
+<li><strong>Ask your documents</strong>: ask the AI about your own documents, spreadsheets and PDFs from the ✦ in each Office app's sidebar, with the source of each answer.</li>
+<li><strong>Downloads centre</strong>: every download in one place, with pause, continue and automatic retries — also the downloads of «Set up your Offlined».</li>
+<li><strong>Trash</strong> with new tabs for AI (chats, agents) and Mail.</li>
+<li>Mail import shows its progress and can be cancelled.</li>
+</ul>
+<h5>🧩 Addons</h5>
+<ul>
+<li>New <strong>Available</strong> tab in Addons → Manage Addons: install official, <strong>signed</strong> addons with one click, and update them from the same place. Offlined checks the signature before installing anything.</li>
+<li>Uninstalling an addon keeps its data, in case you install it again. Each profile has its own addon data, so one person's games don't mix with another's.</li>
+</ul>
+<p><strong>Addons available to download from Offlined today:</strong></p>
+<p>| Addon | Type | What it does | |---|---|---| | 🧮 <strong>Sudoku</strong> | Game | Classic 9×9 sudoku with eight levels, from very easy to deadly; every puzzle is graded by the techniques it needs. | | ♟️ <strong>Chess</strong> | Game | Play against the computer with four levels from beginner to master, an optional clock and hints, with our own chess engine. | | ➰ <strong>Circuit</strong> | Game | Draw one closed loop through the dots so each number shows how many of its sides the loop uses. Six sizes, 5×5 to 15×15. | | 💣 <strong>Minesweeper</strong> | Game | Four levels, a first click that is always safe and boards that can be solved by logic alone, without guessing. | | ➗ <strong>Calcudoku</strong> | Game | Each number once per row and column, and every cage gives its result with + − × ÷. Six sizes, 4×4 to 9×9. | | ✈️ <strong>Arcade Flow Sky Defender</strong> | Game | Air-combat survival over your own maps: defend a giant tower against ever stronger waves of enemy aircraft. | | 🔗 <strong>Wiki Links</strong> | Game | The old WikiRace: get from one Wikipedia article to another using only its links: against the clock, fewest hops or free game. | | 🌍 <strong>Learn Geography</strong> | Learning | Countries, capitals, flags, rivers and world wonders on an atlas map, with spaced review, challenges and achievements. | | 🔭 <strong>Learn Astronomy</strong> | Learning | Constellations, stars, planets and Messier objects on an interactive sky, with «Look tonight…» and minigames. | | 🔳 <strong>QR generator</strong> | Tool | QR codes for links, Wi-Fi (also WPA3), contacts, email, phone, SMS, WhatsApp, places, events, SEPA payments and text, with colours, shapes, a logo and a caption; PNG, SVG or printed label sheets. | | 🔄 <strong>File converter</strong> | Office | Images (also iPhone HEIC photos), audio, video, documents, spreadsheets and PDFs to other formats; compress or split PDFs, or join PDFs and images into one. Add files straight from your Offlined folders or from your computer. Nothing leaves your computer. | | 📺 <strong>Share on the local network</strong> | Media | Watch your Offlined videos, music, photos and books on the TV, phone or console at home with the free Jellyfin app, which Offlined downloads, checks, sets up and runs for you. Protected with a PIN and only switched on in the home network you trust. |</p>
+<ul>
+<li>The addon SDK and the catalogue now live in their own GitHub project.</li>
+</ul>
+<h5>🎨 Interface and help</h5>
+<ul>
+<li><strong>A reorganized menu.</strong> The top bar now reads 🔍 Search · your <strong>profile</strong> (Home, Settings, Switch user, Contacts, Calendar, Mail, Safe, Maintenance) · <strong>AI</strong> · <strong>Wikis</strong> · <strong>World</strong> (Maps, Seas &amp; Oceans, Sky, Universe) · <strong>Files</strong> (Images, Video, Music, Books, Office &amp; more, Exports, Sync, Import my data, Trash) · <strong>Office</strong> · <strong>Addons</strong> · <strong>Help</strong>. Repeated entries were removed, names were unified (one Trash, one Safe, one Addons manager…) and every option now lives in one place.</li>
+<li><strong>🔊 Mute button</strong> next to the language selector: silences the whole app at once — music, videos, games and addons — and remembers it.</li>
+<li><strong>Sound stops when you leave</strong>: Wiki Flight and Wiki Submarine pause when you go to another section or minimise the window, addon games close when you leave them (Offlined asks first if a game is in progress), and the song in the music player waits while you fly and continues when you come back.</li>
+<li><strong>Your music in the games</strong>: replace the music of Wiki Flight, Wiki Submarine, Universe and Arcade Flow Sky Defender with a song or a playlist of your own.</li>
+<li><strong>Undo</strong> after deleting conversations, contacts, map favourites, Office files, Safe entries and album pages.</li>
+<li><strong>Pick up where you left off</strong> on the Home screen: the last article, book, course, game, document, video or song.</li>
+<li><strong>Drag a file</strong> from Images, Video, Music, Books or Office &amp; more and a bar appears to drop it on Michael Knowledge (ask about it), the Safe, the Map (give it a place), the Calendar, a Contact (as their photo) or the File converter.</li>
+<li><strong>One right-click menu everywhere</strong>: the same options for a file or a folder in every section.</li>
+<li><strong>Ctrl+K</strong> opens the global search from any section.</li>
+<li>New <strong>❓ Help</strong> menu: What is Offlined, Instructions, Guided tour, Keyboard shortcuts, Digital recovery plan, Privacy report, Feedback, Legal notice and Supporters. You can hide it, or some of its entries, in Settings → Menu.</li>
+<li>The welcome window appears only the first time for each person; after that it's in Help → What is Offlined.</li>
+<li>A loading wheel appears when something takes a moment after a click, so you know it's working.</li>
+<li>Simpler menus: one place to free the AI's memory, one place to choose the model, privacy in Help and in the status bar shield. Hiding the AI group in «Customize the menu» turns the AI off.</li>
+<li>Better keyboard use: Esc closes windows, focus stays inside dialogs, and icon-only buttons are read aloud by screen readers.</li>
+<li>A full review of contrast in light and dark mode, consistent grey buttons and Offlined's own dialogs everywhere.</li>
+<li>Guided tour with the new Office and Help menus, and Instructions rewritten in all 10 languages.</li>
+</ul>
+<h4>🌐 Sister projects on GitHub</h4>
+<p>| Project | What it is | Licence | |---|---|---| | <a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'><strong>OfflinedAddons</strong></a> <em>(new)</em> | Addon SDK, template and the signed catalogue of official addons | MIT (each addon has its own open licence) | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'><strong>OfflinedSea3DModels</strong></a> <em>(new)</em> | 3D models of shipwrecks and underwater sites for Wiki Submarine, by Wikidata id | Models CC BY 4.0 / CC0 · code MIT | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'><strong>OfflinedLandmarks3D</strong></a> <em>(new)</em> | 3D models of monuments and landmarks for Wiki Flight, by Wikidata id | Models CC BY 4.0 / CC0 · code MIT | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'><strong>OfflinedTours</strong></a> <em>(new)</em> | Guided tours for Wiki Flight and Wiki Submarine, made by the community | CC BY 4.0 / CC0 · code MIT | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'><strong>WikiTrees</strong></a> | The WikiTrees study diagrams, web viewer and community trees | CC BY-NC-SA 4.0 | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'><strong>WikiClassroom</strong></a> | The WikiAula courses (Spanish and English) as ZIM files | CC BY-SA 4.0 | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'><strong>OfflinedSeafloor</strong></a> | Seafloor and relief packs built from GEBCO 2026 | CC BY-NC-SA 4.0 | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'><strong>OfflinedSeaCharts</strong></a> | Nautical sea marks by country, from OpenStreetMap | ODbL 1.0 |</p>
+<p>Made a 3D model or a guided tour? Each project explains how to send it. Sending is not publishing: every submission is reviewed by hand, which can take time.</p>
+<h4>📝 Other changes</h4>
+<ul>
+<li>The Notes, Spreadsheet, Whiteboard and Audio notes <strong>addons</strong> are now part of Offlined (Office menu); your files are moved automatically.</li>
+<li>The File converter and Share on the local network are now optional addons: install them from Addons → Available if you want them.</li>
+<li>WikiGames is gone from the Wikis menu: Wiki Links, Learn Geography and Learn Astronomy are now addons, and your progress in them is kept. The global achievements were removed (the family ranking keeps the weekly points).</li>
+<li>«Other files» is now called <strong>«Office &amp; more»</strong>, and each profile's folders are reorganized into <code>My files</code> and <code>App data</code> automatically.</li>
+<li>The «Navigation» tab of Seas &amp; Oceans (nautical charts and routes) is hidden for now while it is improved.</li>
+<li>The addon developer documentation moved from the app to the OfflinedAddons project.</li>
+<li>No AI models or Wikipedia are bundled: download what you need from inside the app.</li>
+</ul>
+<p><strong>Offlined v4.0.0</strong> · <a href='https://www.offlined.org/'>offlined.org</a> · Made by Álvaro C. Chulvi</p></div><h2>Versions précédentes</h2><details class='rel'><summary><strong>Offlined v3.0.0</strong> · 7 nov. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v3.0.0'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p><strong>The biggest update since Offlined was born.</strong> v3 brings a full course library (WikiAula), a new way to explore Wikipedia as a network (WikiNets), a rebuilt Maps section with relief, 3D buildings and new layers, the return of Seas &amp; Oceans, an expanded Universe, 26 WikiTrees with more than 35,000 nodes, family rankings — and a long list of fixes from a full security, privacy and stability audit.</p>
+<blockquote><strong>Upgrading from v2.x:</strong> copy your <code>Offlined Data\</code> folder next to the new <code>Offlined.exe</code>. Your profiles, progress, album, chats and downloads carry over; WikiTrees progress is moved automatically to the new, larger trees.</blockquote>
+<h4>🛠️ Fixes</h4>
+<h5>Security</h5>
+<ul>
+<li>Content you open (EPUB books, HTML files in the Library, your own ZIMs, addons) can no longer reach Offlined's internal functions. EPUB scripts are disabled, Library HTML/SVG is sandboxed, and every page of the app now has a strict Content Security Policy.</li>
+<li>Offlined's local server now only answers to <code>127.0.0.1</code> / <code>localhost</code>, closing a way a malicious website could read data from the app (including an unlocked Safe).</li>
+<li>Internal files (user profiles, parental-control settings, databases) are protected against being overwritten, renamed or deleted from the file tools — a child profile can no longer switch parental control off.</li>
+<li>Executables can no longer be launched from outside the Portable Apps folder, and blocked file types also apply when renaming.</li>
+<li>Failed PIN attempts are now remembered across restarts, with increasing lockouts.</li>
+</ul>
+<h5>Privacy</h5>
+<ul>
+<li>Opening Maps without a map installed no longer contacts the internet.</li>
+<li>The Whiteboard ships its own fonts instead of downloading them.</li>
+<li>With parental control on, online catalogs and map lookups are blocked too, not only downloads.</li>
+</ul>
+<h5>AI</h5>
+<ul>
+<li>Turning the AI off, or switching away from GPT-OSS, now really frees the model — no more two models in RAM at once or crashes from a released model.</li>
+<li>«Summarize with AI» for PDF and EPUB documents works again.</li>
+<li>Messages sent automatically to Encartha (summaries, quizzes) are saved properly in the conversation.</li>
+</ul>
+<h5>Profiles</h5>
+<ul>
+<li>Background tasks (photo auto-tagging, search re-index) no longer keep writing into another person's data after «Switch user».</li>
+<li>Saving several things at the same moment no longer fails with a «file in use» error (all saves are now atomic).</li>
+</ul>
+<h5>Downloads, Wikis and Maps</h5>
+<ul>
+<li>Kiwix errors like «Error proxying to kiwix: All connection attempts failed» are gone: Offlined checks every ZIM before opening it, restarts kiwix-serve if it stops, and offers «Delete and download again» for damaged files.</li>
+<li>Map downloads no longer die when the PC goes to sleep, and the World/Europe maps no longer disappear part-way: downloads keep the PC awake, retry on network drops and resume where they stopped.</li>
+<li>«Update ZIM» now frees the space of the old file, and «Free up space» closes whatever is using a file before deleting it.</li>
+<li>Downloads to FAT32 drives warn before starting if the file is over 4 GB.</li>
+<li>Renamed or «maxi» ZIMs (Wiktionary and others) are recognised correctly; your own ZIMs load more reliably.</li>
+<li>Searching inside a wiki opens the proper search page.</li>
+<li>Map favourites keep their categories.</li>
+<li>Reinstalling an addon always keeps its data, even if the installation fails.</li>
+</ul>
+<h5>Content</h5>
+<ul>
+<li><strong>Learn Astronomy</strong> works again (every question was failing).</li>
+<li>Barnard and Caldwell nebulae linked to musical works — fixed. Accented titles no longer open the wrong article (e.g. Portuguese <em>Baço</em> → <em>Baco</em>).</li>
+<li>All <strong>271,850</strong> Wikipedia links in WikiTrees, the games and WikiRace were checked one by one against the local Wikipedia of each of the 10 languages.</li>
+<li>An offensive label in the English Animalia tree was replaced.</li>
+</ul>
+<h5>Interface</h5>
+<ul>
+<li>Three popups (Explore place, Assign coordinates, Use photo as avatar) were unreadable in light mode.</li>
+<li>Error messages such as «Failed to fetch» or «HTTP 500» are now explained in your language.</li>
+<li>Dates and numbers follow the app language.</li>
+<li>Video and music in other sections pause when you change section; picture-in-picture returns you to its section.</li>
+<li>Leaving the Universe, the games or Maps for 2 minutes releases their graphics memory.</li>
+<li>Dialog buttons are consistent across the app.</li>
+<li>More consistent translations: European Portuguese throughout, informal <em>du</em> in German, <em>vous</em> in French.</li>
+</ul>
+<h4>✨ Improvements</h4>
+<h5>🎓 WikiAula — a free course library <em>(new)</em></h5>
+<ul>
+<li><strong>717 lessons</strong>: Mathematics from Grade 1 to Grade 12 and Physics &amp; Chemistry from Grade 8 to Grade 12 (Spanish first; more languages to come).</li>
+<li>Wikipedia-style lessons with watercolour illustrations, diagrams to scale, worked examples, «Try it yourself» boxes, common mistakes and a summary.</li>
+<li><strong>Unlimited practice</strong>: every lesson has exercise generators (more than 66,000 generated questions checked), plus unit tests.</li>
+<li>Encartha as a personal tutor, progress saved per profile, and every lesson collectable in My WikiAlbum.</li>
+<li>Downloaded from inside the app (Wikis → WikiAula) and updated with one click.</li>
+</ul>
+<h5>🕸️ WikiNets <em>(new)</em></h5>
+<ul>
+<li>Explore Wikipedia as a network of links: search an article, open its links, unfold branches, see the shortest path back to the start.</li>
+<li>Bigger nodes = more connected articles; a gold ring marks what you have already read.</li>
+<li>History, favourites and «Show in WikiNets» from the right-click menu of any Wikipedia article.</li>
+</ul>
+<h5>🌳 WikiTrees</h5>
+<ul>
+<li>From <strong>18 to 26 trees</strong> and from <strong>6,999 to 35,704 nodes</strong> (×5).</li>
+<li>New trees: Physics, Chemistry, Medicines (ATC), Diseases (ICD-10), World mythologies, Empires &amp; civilizations, World cuisines and Nutrients.</li>
+<li>Every existing tree greatly expanded (Animalia ×16, Astronomy ×6, Museums ×6, Plantae ×5…), and missing languages completed wherever an exact article exists.</li>
+<li>Trees open fully expanded, and zoom no longer pushes the levels off the sides of the screen.</li>
+<li>Hover card with image, first sentence, path and your progress.</li>
+<li>Each tree loads only your language (up to 15× less data).</li>
+</ul>
+<h5>📇 My WikiAlbum</h5>
+<ul>
+<li>Large trees are split into sections by branch (Animalia · Birds…).</li>
+<li>New sections for every WikiGames deck and every WikiAula subject.</li>
+<li>Collapsible sidebar groups.</li>
+</ul>
+<h5>🎮 WikiGames</h5>
+<ul>
+<li>Simpler and clearer: Learn Geography, Learn Astronomy and WikiRace, always in classic 10-question rounds.</li>
+<li>The «Collection» tab was replaced by My WikiAlbum.</li>
+</ul>
+<h5>🌌 Universe <em>(formerly «3D Systems»)</em></h5>
+<ul>
+<li>Now in the <strong>World</strong> menu, right under Sky.</li>
+<li>Much bigger: 15 more moons, the dwarf planets Eris, Haumea and Makemake, Vesta and Pallas, the 300 brightest stars, the Messier objects, the Local Group, and models of the Nearby and Observable Universe.</li>
+<li>About 100 new real photos (public domain / CC BY), each linked to its local Wikipedia article.</li>
+<li>«See in Sky» from the Sun, Moon and planets.</li>
+</ul>
+<h5>🔭 Sky</h5>
+<ul>
+<li><strong>Object search</strong> in the top bar: planets, constellations, stars, Messier and NGC/IC objects, with an animation that centres, zooms and highlights the object.</li>
+<li>«See in the sky» from the right-click menu of a Wikipedia article.</li>
+</ul>
+<h5>🗺️ Maps</h5>
+<ul>
+<li><strong>Reliable downloads</strong> of dated map builds, with resume and integrity check.</li>
+<li><strong>Countries by real outline</strong> (197, with flags) and four detail levels — with the exact size shown before downloading.</li>
+<li><strong>My maps</strong>: open, update, verify, rename, delete — and <strong>link maps from a USB drive</strong> or any folder without copying them.</li>
+<li><strong>Offline street and place search</strong> index for each map.</li>
+<li>World map in the background around regional maps; data date shown in the attribution.</li>
+<li><strong>Relief</strong> (shaded terrain) and <strong>3D view</strong>, plus <strong>3D buildings</strong>.</li>
+<li><strong>More map layers</strong>: rivers, lakes &amp; reservoirs, dams, trains, ferries, cable cars, airports, protected areas and military zones — all combinable.</li>
+<li><strong>Wikipedia on the map</strong>: articles appear as points on Maps (replacing the separate WikiMaps section), with read/unread marks, random discovery, search and favourites.</li>
+<li>Fullscreen mode.</li>
+</ul>
+<h5>🌊 Seas &amp; Oceans <em>(back, rebuilt)</em></h5>
+<ul>
+<li>Seafloor relief of the whole planet from <strong>GEBCO 2026</strong>, with 3D view and depth on click.</li>
+<li>More than <strong>5,300 named undersea features</strong> (ridges, trenches, seamounts…) with their Wikipedia article when one exists.</li>
+<li>Click any sea to see its name, ocean, depth and article.</li>
+<li><strong>Nautical charts by country</strong>: about one million sea marks for 195 countries, downloaded in seconds.</li>
+</ul>
+<h5>👨‍👩‍👧 Family</h5>
+<ul>
+<li><strong>Family ranking</strong> on the «Who are you?» screen: explored articles, tests, achievements, approved WikiAula courses, level, streak, weekly points and family medals.</li>
+<li><strong>Switch user</strong> without closing the session — and you can cancel and go back.</li>
+</ul>
+<h5>🤖 AI</h5>
+<ul>
+<li><strong>Free the model's memory automatically</strong> after 15, 30 (default) or 60 minutes without use — never while someone is studying with Encartha — plus a «Free AI memory» button.</li>
+<li><strong>Turn off AI</strong> completely for a profile: every AI button disappears.</li>
+<li>Switching user while the AI is busy asks whether to wait, cancel or stay; interrupted photo tagging can be resumed later.</li>
+<li>Full-article summaries in parts, and quizzes that avoid repeating questions.</li>
+</ul>
+<h5>🧭 Personalise your menu</h5>
+<ul>
+<li>Rename sections, choose any icon (or none), pick from 30 colours, reorder groups and sections, and move sections between menus.</li>
+</ul>
+<h5>⏯️ Downloads</h5>
+<ul>
+<li><strong>Pause / Continue / Discard</strong> for every large download: Wikipedia and other ZIMs, AI models, WikiAula, maps, relief and more.</li>
+</ul>
+<h5>🔒 Privacy &amp; security</h5>
+<ul>
+<li><strong>Signed addons</strong>: official addons are verified; others install only after a warning and show an «Unverified» badge.</li>
+<li>Your own ZIMs open <strong>without scripts</strong> by default (can be allowed per ZIM).</li>
+<li><strong>Mail</strong>: remote images are blocked until you press «Show images».</li>
+<li>Helper programs (kiwix-serve, map tools) always close together with Offlined.</li>
+</ul>
+<h5>📖 Reading and everyday use</h5>
+<ul>
+<li>E-book reader with Kindle-style tap zones and keyboard shortcuts.</li>
+<li><strong>Find in page</strong> (Ctrl+F).</li>
+<li><strong>Right-click in text fields</strong>: spelling suggestions, Cut, Copy, Paste and Undo.</li>
+<li>«My ZIMs» is now <strong>My Wikis</strong>, in the Wikis menu.</li>
+</ul>
+<h5>📚 Help</h5>
+<ul>
+<li>New guided tours: WikiGames, WikiAula, My Wikis, WikiNets and Trash.</li>
+<li>Instructions updated in all 10 languages.</li>
+</ul>
+<h4>🌐 Sister projects on GitHub</h4>
+<p>Parts of the Offlined ecosystem are now published as open projects, so anyone can use, check and improve them:</p>
+<p>| Project | What it is | Licence | |---|---|---| | <a href='https://github.com/Aruvaro-Chulvi/WikiTrees'><strong>WikiTrees</strong></a> | The WikiTrees study diagrams, with a web viewer you can use online: <a href='https://aruvaro-chulvi.github.io/WikiTrees/'>aruvaro-chulvi.github.io/WikiTrees</a> | CC BY-NC-SA 4.0 | | <a href='https://github.com/Aruvaro-Chulvi/WikiClassroom'><strong>WikiClassroom</strong></a> | The WikiAula courses as a ZIM file, readable in Offlined or any Kiwix reader | CC BY-SA 4.0 | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'><strong>OfflinedSeafloor</strong></a> | Seafloor and relief packs built from GEBCO 2026 | CC BY-NC-SA 4.0 | | <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'><strong>OfflinedSeaCharts</strong></a> | Nautical sea marks by country, from OpenStreetMap | ODbL 1.0 |</p>
+<p>Found a wrong link in a tree? Open an issue in WikiTrees — there is a form for it.</p>
+<h4>📝 Other changes</h4>
+<ul>
+<li>The separate <strong>WikiMaps</strong> section is gone: its Wikipedia points now live inside Maps.</li>
+<li>Timed and survival game modes and «Where is it?» were removed from the games.</li>
+<li>The download is about 60 MB larger because it now includes the map tools (<code>pmtiles</code>).</li>
+<li>No AI models, Wikipedia or maps are bundled: download what you need from inside the app.</li>
+</ul>
+<p><strong>Offlined v3.0.0</strong> · <a href='https://www.offlined.org/'>offlined.org</a> ·</p></div></details><details class='rel'><summary><strong>Offlined v2.0.2</strong> · 18 oct. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v2.0.2'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p>A focused update built around community testing. A huge thank you to <strong>u/microtoniac</strong> on Reddit, who put v2.0.1 through its paces: their own AI server through <strong>LocalAI</strong>, external ZIM files, every Encartha study mode (Explain, Quizzes, "Why?", Exam) and Offlined's own models on an <strong>NVIDIA graphics card</strong>. Their detailed, step-by-step report pinned down the bugs fixed below. Feedback like this makes Offlined better for everyone. Thank you! 💙</p>
+<blockquote>👉 [Download Offlined v2.0.2] Not available, visit latest release.</blockquote>
+<p>[](https://www.youtube.com/watch?v=UHPD2keAT4w)</p>
+<h4>🛠️ Fixes</h4>
+<h5>🚀 NVIDIA graphics cards: models now load fully into VRAM</h5>
+<p>Offlined's own AI models (for example Qwen 3.5 9B and 27B) were loading only about <strong>half into the graphics card's memory (VRAM)</strong> and half into normal system RAM, even when the card had plenty of free space. Running entirely in VRAM is much faster, so answers were noticeably slower than they should have been.</p>
+<ul>
+<li><strong>Cause:</strong> to decide how much of the model goes to the GPU, Offlined measured free <strong>system RAM</strong>, not the card's own memory. That approach is right for integrated graphics (laptops, handhelds like the Steam Deck), which share RAM with the processor, but it cut the model in half on dedicated NVIDIA cards.</li>
+<li><strong>Fixed:</strong> with an NVIDIA card, Offlined now reads the card's <strong>real free VRAM</strong> and keeps a safety margin for the conversation memory (context) and for Windows. If the model fits, <strong>all of it goes to the GPU</strong>.</li>
+<li><strong>Output layer on the GPU too:</strong> even when everything fit, the model's last layer stayed on the processor and slowed down every word. It now goes to the GPU as well.</li>
+<li>If the model doesn't fit completely, as many layers as possible go to the GPU and the rest run on the processor, as before.</li>
+<li><strong>Integrated graphics are unchanged:</strong> they keep the same careful memory limits that prevent crashes.</li>
+</ul>
+<h5>🎓 "Explain it to me": the first half of the answer disappeared</h5>
+<p>When the AI paused mid-answer and briefly started "thinking" again (a <code>&lt;think&gt;</code> tag showed up in the text), everything written so far was wiped and only the second half remained.</p>
+<ul>
+<li><strong>Cause:</strong> long answers reached the reply limit (only 1,024 tokens with your own AI server, even with a 60,000-token context) and Offlined asked the model to continue. If the model reasoned again in that second step, Offlined treated the whole first part as hidden reasoning and dropped it.</li>
+<li><strong>Fixed:</strong> reasoning is now removed block by block, and each step is cleaned separately, so <strong>text already shown is never erased</strong>. A stray <code>&lt;think&gt;</code> no longer appears on screen either.</li>
+<li><strong>More room per answer:</strong> each reply can now use the free context, up to 4,096 tokens, so long explanations rarely need to be continued at all.</li>
+<li>Applies to Offlined's own models <strong>and</strong> to your own AI server (Ollama, LM Studio, LocalAI, llama-server…).</li>
+</ul>
+<h5>💬 Empty answers after the AI "thinks"</h5>
+<p>Sometimes the AI spent its whole turn reasoning and returned nothing.</p>
+<ul>
+<li>Offlined now makes <strong>one extra attempt asking for a direct answer</strong>.</li>
+<li>If it's still empty, you get a clear notice with a <strong>Retry</strong> button instead of a blank bubble, and the empty turn is not saved into the conversation.</li>
+</ul>
+<h5>🌓 Response statistics were unreadable</h5>
+<p>The time / tokens / speed line under each answer used a border colour and was nearly invisible, especially in the dark theme. It now uses proper secondary text colour in both themes.</p>
+<h5>Other fixes</h5>
+<ul>
+<li><strong>Updates could run old code:</strong> after updating, some interface files could still load from the WebView2 cache. Every interface file is now versioned automatically.</li>
+<li><strong>Maps on narrow screens:</strong> buttons in the map panel no longer overflow off the edge.</li>
+</ul>
+<h4>✨ Improvements</h4>
+<h5>🌳 WikiTrees: see the whole tree</h5>
+<ul>
+<li>Trees now <strong>open fully expanded</strong>, so you see the full shape at a glance and which branches are biggest.</li>
+<li>New <strong>"Expand all"</strong> button next to <strong>"Collapse"</strong>.</li>
+</ul>
+<h5>🤖 + Models</h5>
+<ul>
+<li><strong>"Use my own AI server"</strong> is now at the top, before the filters, at the full width of the model grid, with a red <strong>"Advanced"</strong> tag.</li>
+<li><strong>Shorter model descriptions</strong> (20–25 words), and each card's logo now sits inside its specs box, so cards are more compact.</li>
+</ul>
+<h5>🗺️ Maps</h5>
+<ul>
+<li><strong>Time zones, Climate, Biomes</strong> and <strong>"More Wikipedia info about maps"</strong> are grouped in a collapsible <strong>"More Wikipedia info"</strong> section, for a tidier panel.</li>
+</ul>
+<h5>⚙️ Settings</h5>
+<ul>
+<li><strong>Parental control</strong> is now a full-width section with a clear <strong>"How it works"</strong> guide: what it blocks, what keeps working, how the PIN and recovery code work, and an honest note that it is an everyday lock, not total protection.</li>
+<li><strong>Keyboard shortcuts</strong> moved into the settings grid, with matching icons.</li>
+</ul>
+<h4>📦 Notes</h4>
+<ul>
+<li>All new and changed texts are available in all <strong>10 languages</strong>.</li>
+<li>Still 100% offline: no accounts, no cloud, no tracking.</li>
+</ul>
+<p><strong>Feedback welcome!</strong> If you still see a cut or empty answer with your setup (especially with Ollama, LM Studio or LocalAI), or if a model still doesn't load fully into your graphics card's memory, please open an issue or reply on Reddit with the model, server and graphics card you use. 💙</p></div></details><details class='rel'><summary><strong>Offlined v2.0.1</strong> · 17 oct. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v2.0.1'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p>This release is shaped by your feedback on Reddit (r/Kiwix, r/ollama and others). Thank you to everyone who tried v2.0.0 and took the time to report back. The three big additions are: <strong>use your own AI server</strong>, <strong>bring your own ZIM files</strong>, and <strong>one Offlined for the whole family with separate user profiles</strong>. There are also important fixes for NVIDIA GPUs and for first-run setup.</p>
+<blockquote>👉 [Download Offlined v2.0.1] Not available, visit latest release.</blockquote>
+<p>[](https://www.youtube.com/watch?v=UHPD2keAT4w)</p>
+<h4>✨ Highlights</h4>
+<h5>🔌 Use your own AI server (Ollama, LM Studio, llama-server…)</h5>
+<p>Already running a local AI server? Offlined can now chat through it instead of loading one of its own models.</p>
+<ul>
+<li>Works with any <strong>OpenAI-compatible</strong> server: <strong>Ollama</strong>, <strong>LM Studio</strong>, <strong>llama.cpp / llama-server</strong>, <strong>llamafile</strong>, <strong>LocalAI</strong>, <strong>Jan</strong>, <strong>KoboldCpp</strong>, <strong>text-generation-webui</strong>, <strong>GPT4All</strong>, <strong>vLLM</strong>, <strong>Lemonade</strong> and more.</li>
+<li><strong>Running on this computer or another machine on your local network</strong> (for example a more powerful PC at home). Only local addresses are allowed (this machine, private LAN, link-local). Offlined will <strong>never</strong> send your chats to an internet server.</li>
+<li><strong>"Search" button</strong> finds servers running on their usual ports. Nothing is scanned in the background; it only looks when you click. Servers that need an API key are listed as "needs key", and you can type the key in.</li>
+<li>Offlined reads the server's <strong>real context size</strong> and model list. The UI shows friendly model names.</li>
+<li>Everything works through it: chat, agents, Encartha's quizzes and oral exams, and answers with Wikipedia citations.</li>
+<li><strong>If the server stops responding</strong>, the chat shows a clear warning with <strong>Retry</strong> or <strong>Use Offlined's models</strong>. Offlined never switches models silently, so your RAM won't suddenly fill up.</li>
+<li>Where to find it: <strong>+ Models → "Use my own AI server · Advanced"</strong>, or <strong>Settings → AI → Main model</strong>.</li>
+<li>Parental control: off by default for children (<strong>"Allow own AI server"</strong>). It can only be changed with the parental PIN.</li>
+</ul>
+<blockquote>Tested end-to-end with the official llama-server. Ollama, LM Studio and the others use the same standard API. If something doesn't work with your setup, please open an issue.</blockquote>
+<h5>📚 Bring your own ZIM files (Kiwix)</h5>
+<p>If you already have Kiwix ZIM files, you no longer need to download them again.</p>
+<ul>
+<li><strong>"Use a ZIM I already have"</strong> in the download and update panels of <strong>Wikipedia, WikiMed, Wiktionary, Wikivoyage and Wikiquote</strong>:</li>
+<ul>
+<li><strong>Copy into Offlined</strong>: the ZIM stays inside Offlined, so it travels with it on a USB drive.</li>
+<li><strong>Link without copying</strong>: uses the file where it already is on your disk, an external drive or a network share mapped on your PC. No duplicate gigabytes. Offlined warns you that a linked file won't travel with Offlined if you move it.</li>
+</ul>
+<li>Broken links (a drive that was unplugged, a file that was moved) show a warning with <strong>Search again</strong> or <strong>Remove link</strong>.</li>
+<li>Offlined checks that the ZIM matches the section and language. <strong>Removing a link never deletes your file.</strong></li>
+</ul>
+<h5>🗂️ New "My ZIM" tab (Wikis)</h5>
+<p>For any other ZIM: Stack Exchange, Gutenberg, TED, DevDocs, your own documentation…</p>
+<ul>
+<li>Your books get their own viewer and search, and they appear in Offlined's <strong>global search</strong>.</li>
+<li><strong>Encartha</strong> can study them with you.</li>
+<li><strong>AI citations from your own books</strong>: a new <strong>"My ZIM"</strong> button in the chat lets you choose which books the AI can cite in each conversation (none by default). It works even when "Check wikis" is off.</li>
+</ul>
+<h5>👥 Multiple users: one Offlined for the whole family</h5>
+<p>Each person can now have their own profile with their own data and progress.</p>
+<ul>
+<li><strong>"Who are you?"</strong> screen at startup when there are 2 or more users. <strong>With a single user, Offlined works exactly as before.</strong></li>
+<li>Each profile has its own chats, contacts, mail, calendar, map favourites, WikiAlbum, game progress, settings, avatar and wallpaper (stored in <code>Offlined Data/Users/&lt;user&gt;/</code>).</li>
+<li><strong>PIN per user</strong>, required once there are 2 or more profiles.</li>
+<li><strong>Auto-lock when idle</strong> (5 / 15 / 30 minutes or never). It never locks while something is playing or working. <strong>User menu → Switch user.</strong></li>
+<li><strong>Forgot your PIN?</strong> You can use your own recovery code, the parental PIN, or ask the owner to reset it from Settings. As a last resort there is a reset file in <code>Offlined Data</code>, but that file method is <strong>refused for adult profiles while parental control is on</strong>, so a child can't take over an adult's profile.</li>
+<li><strong>Owner and roles</strong>: without parental control, the owner manages profiles. Ownership can be passed to another adult.</li>
+<li><strong>Deleting a profile</strong> asks you to type its name and offers to export its data to a <code>.zip</code> first.</li>
+<li><strong>Your existing data is moved automatically</strong> into the first (owner) profile when you update.</li>
+<li>Note: profiles provide <strong>privacy within the household, not security</strong>. Only <strong>The Safe</strong> is encrypted.</li>
+</ul>
+<h5>👪 Parental control, now profile-aware</h5>
+<ul>
+<li>Restrictions apply to <strong>child profiles</strong>. Adults use Offlined without limits.</li>
+<li>Families that used parental control in v2.0.0 with a single profile <strong>stay protected</strong>. Until a child profile exists, the restrictions keep applying as before.</li>
+<li>The parental manager can <strong>see and reset children's PINs</strong>. PINs are stored as an Argon2 hash plus an encrypted copy that only the parental PIN or recovery code can unlock.</li>
+<li>Children don't see any management buttons.</li>
+<li>New parental options: <strong>"Allow own AI server"</strong>. Adding, linking or removing your own ZIMs also requires the PIN.</li>
+</ul>
+<h4>🎓 Encartha improvements</h4>
+<ul>
+<li><strong>"About: [section ▾]"</strong>: Encartha now studies <strong>one section</strong> of the article at a time and suggests the one you're reading. Tests, oral exams, "Why?" and "Explain it to me" use the article intro plus that section. Answers are faster and more focused on slower PCs. History and failed questions remember the section.</li>
+<li>A clear notice, <strong>"Encartha is an AI…"</strong>, appears in the study panel and above the chat, reminding everyone to check important answers against the article.</li>
+</ul>
+<h4>🛠️ Fixes</h4>
+<ul>
+<li><strong>NVIDIA GPUs: "Failed to load shared library … llama.dll"</strong> (reported on Windows 11 + RTX 40 series). The CUDA runtime (<code>cudart</code> / <code>cuBLAS</code>) was missing from the build and is now included. If a GPU backend still can't load, Offlined <strong>falls back automatically: CUDA → Vulkan → CPU</strong> and remembers it for that GPU. Older NVIDIA drivers (below 528.33) go straight to Vulkan.</li>
+<li><strong>First run on a new install</strong>: the demo content (contacts, mail, calendar, photos, film, music, books and the world map) didn't always reach new users. It does now.</li>
+<li><strong>Port changes</strong> to avoid clashes with popular AI servers (llama-server uses 8080 by default):</li>
+<ul>
+<li>Offlined: <code>8000</code> → <strong><code>17870</code></strong></li>
+<li>Kiwix wikis: <code>8080–8085</code> → <strong><code>17880–17885</code></strong></li>
+<li>You can still change them with the environment variables <code>OFFLINED_PORT</code> / <code>KIWIX_*_PORT</code>.</li>
+</ul>
+<li>Demo content cleaned of leftover test items.</li>
+</ul>
+<h4>📦 Notes</h4>
+<ul>
+<li>The download is larger because of the bundled NVIDIA CUDA runtime (~580 MB, redistributed under the CUDA EULA; licence in <code>licenses/</code>).</li>
+<li>All new sections and settings are available in all <strong>10 languages</strong>, and <strong>Instructions</strong> now include a section on users and profiles.</li>
+<li>Still 100% offline: no accounts, no cloud, no tracking.</li>
+</ul>
+<p><strong>Feedback welcome</strong>, especially from NVIDIA users and from Ollama / LM Studio users. Please open an issue or reply on Reddit. 💙</p></div></details><details class='rel'><summary><strong>Offlined v2.0.0</strong> · 16 oct. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v2.0.0'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p>🎉 <strong>Offlined v2.0.0 is now available — 17/10/2026.</strong></p>
+<blockquote>⚠️ <strong>Important notice about Offlined v2.0.0:</strong> Since the app doesn't have a code-signing certificate yet, Windows SmartScreen will show a warning when you try to open it. You'll need to click "More info" → "Run anyway" to continue. If you have an antivirus active, you may also need to temporarily disable it for this app, since being unsigned can make it get flagged as suspicious. This is normal for an unsigned test build, for anyone who wants to try it, it's already available under these two conditions.</blockquote>
+<blockquote></blockquote>
+<blockquote>📦 <strong>Download size note:</strong> the download is approximately 1GB, since it includes some sample images, a sample video, and some sample music, plus sample contact and email data, so you have something to test right from first launch. All of it can be deleted afterwards.</blockquote>
+<blockquote></blockquote>
+<blockquote>👉 [Download Offlined v2.0.0] Not available, visit latest release.</blockquote>
+<p>[](https://www.youtube.com/watch?v=UHPD2keAT4w)</p>
+<h4>Why 2.0.0?</h4>
+<p>Until now, Offlined and <strong>[PROJECT B]</strong> were developed as two separate projects. Version 2.0.0 is the moment they become one.</p>
+<p>Bringing them together changed so much (the interface, the sections, the data layout, the AI, the games, the tools) that a list of "new features, upgrades and fixed bugs" would be endless and would hardly mean anything. So this time, instead of telling you <strong>what changed</strong>, we'd rather show you <strong>what Offlined is now</strong>: a complete offline ecosystem where knowledge, organisation, learning and AI all live on your own computer.</p>
+<h4>🌐 The Offlined ecosystem</h4>
+<h5>🤖 AI, local and private</h5>
+<ul>
+<li><strong>Local AI chat</strong> powered by llama.cpp. No API keys, no cloud, no account.</li>
+<li><strong>Built-in model catalogue</strong> (Qwen 3.5, Gemma 4, Phi-4 mini and more) that shows how much RAM each model needs and whether it fits your computer.</li>
+<li><strong>Answers with sources:</strong> before replying, the AI searches your offline wikis (Wikipedia, WikiMed, Wikivoyage, Wiktionary) and cites what it used.</li>
+<li><strong>Agents:</strong> characters with their own personality and knowledge, led by Encartha. Create your own, or delete any you don't want.</li>
+<li><strong>Image analysis:</strong> describe images, read the text in them and auto-tag your gallery, all searchable afterwards.</li>
+<li><strong>GPU acceleration</strong> (NVIDIA CUDA / Vulkan) when your computer has it, CPU otherwise.</li>
+</ul>
+<h5>📚 Wikis &amp; WikiJuegos</h5>
+<ul>
+<li><strong>Wikipedia, Wiktionary, Wikiquote, Wikivoyage and WikiMed</strong> offline, in the language you choose.</li>
+<li><strong>Wikitrees:</strong> visual study diagrams that link straight to the exact Wikipedia article.</li>
+<li><strong>My WikiAlbum:</strong> a collectible card album built from everything you discover and save.</li>
+<li><strong>WikiJuegos:</strong> all the learning games in one place: <em>Learn Geography</em>, <em>Learn Astronomy</em>, <em>WikiRace</em>, <em>Where is it?</em> and <em>3D Systems</em>, with levels, collections, challenges and spaced repetition. Fun for the whole family.</li>
+</ul>
+<h5>🌍 World</h5>
+<ul>
+<li><strong>Offline vector maps</strong> (OpenStreetMap) with favourites, your contacts and your geotagged photos right on the map.</li>
+<li><strong>Map layers:</strong> time zones, climate and biomes.</li>
+<li><strong>Sky:</strong> an interactive star map with an observation log.</li>
+</ul>
+<h5>👤 Your personal life, organised</h5>
+<ul>
+<li><strong>Contacts, Calendar and Mail:</strong> import <code>.vcf</code>, <code>.ics</code>, <code>.mbox</code> and <code>.pst</code> without duplicates, with recurring events, favourites and a quick view.</li>
+<li><strong>The Safe:</strong> an encrypted vault (AES-256 + Argon2id) for passwords, 2FA codes, security questions and personal files.</li>
+<li><strong>Privacy Report:</strong> an honest, live view of what Offlined stores and where, plus a log of every internet connection it makes and a <strong>fully offline mode</strong> that blocks them all.</li>
+<li><strong>Parental control</strong> for safe use by the youngest in the house.</li>
+</ul>
+<h5>📁 Files &amp; media</h5>
+<ul>
+<li><strong>Images, video and music:</strong> a full player with playlists, equaliser and synced lyrics, folder mosaics and smart tags.</li>
+<li><strong>Library:</strong> a native reader for EPUB, PDF, TXT and CBZ.</li>
+<li><strong>Portable Apps manager:</strong> install, detect and launch portable apps, with file-type associations and export/import. Notepad++ comes included.</li>
+<li><strong>Sync:</strong> a two-panel tool to copy data between Offlined and any folder, in the background.</li>
+</ul>
+<h5>➕ Addons</h5>
+<ul>
+<li>An extensible addon system, organised into groups. <strong>Notes, Spreadsheet, Whiteboard and Audio Notes</strong> come pre-installed, and you can add, remove or swap the rest from the Offlined website.</li>
+</ul>
+<h5>🌐 10 languages</h5>
+<p>The whole ecosystem, in full: English, Español, Français, Português, Italiano, Deutsch, 中文, हिन्दी, العربية and Русский.</p>
+<p>Everything runs <strong>100% offline</strong>: no telemetry, no account, and all your data stays in the <code>Offlined Data</code> folder next to the app, so you can carry it on a USB drive.</p></div></details><details class='rel'><summary><strong>Offlined v1.0.3</strong> · 19 sept. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v1.0.3'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p>🎉 <strong>Offlined v1.0.3 is now available — 19/09/2026.</strong></p>
+<blockquote>⚠️ <strong>Important notice about Offlined v1.0.3</strong></blockquote>
+<blockquote></blockquote>
+<blockquote>Testers have reported a few bugs that we already fixed. But for sure, more will come...</blockquote>
+<blockquote></blockquote>
+<blockquote>⚠️ <strong>Security note:</strong> since the app doesn't have a code-signing certificate yet, Windows SmartScreen will show a warning when you try to open it. You'll need to click "More info" → "Run anyway" to continue. If you have an antivirus active, you may also need to temporarily disable it for this app, since being unsigned can make it get flagged as suspicious. This is normal for an unsigned test build, for anyone who wants to try it, it's already available under these two conditions.</blockquote>
+<blockquote></blockquote>
+<blockquote>📦 <strong>Download size note:</strong> the download is approximately 1GB, since it includes some sample images, a sample video, and some sample music, plus sample contact and email data, so you have something to test right from first launch. All of it can be deleted afterwards.</blockquote>
+<blockquote></blockquote>
+<blockquote>👉 [Download Offlined v1.0.3] Not available, visit latest release.</blockquote>
+<h4>Offlined v1.0.3 release changes.</h4>
+<h5>🆕 New features</h5>
+<ul>
+<li><strong>Privacy Report</strong>: a new in-app section that gives you an honest, live snapshot of what Offlined stores and where — a checklist (network status, encryption, telemetry), your data folders with sizes (click any to open it in Explorer), locally installed AI models, downloaded third-party content (Wikipedia, maps), your personal data counts (contacts, calendar, mail, notes, conversations), installed addons (with version and author) and portable apps (with their default file-type associations), plus a "real limits, no sugarcoating" card spelling out exactly what isn't encrypted or sandboxed.</li>
+<li><strong>Search from anywhere</strong>: a new magnifying-glass icon in the header opens the same instant search you get on the Home screen, from any section of the app — no need to go back to Home first.</li>
+<li><strong>Expanded the playlist ecosystem</strong>: right-click any audio file anywhere in your Offlined Data — not just inside the Music Player — to add it straight to an existing playlist or create a new one on the spot, with a name prompt.</li>
+<li><strong>Native document reader everywhere</strong>: PDF, EPUB, TXT and CBZ files now open in Offlined's own reader from Personal Files, Office's "Offlined Files" and Exports too — previously only Library used it, everywhere else fell back to your system's default app.</li>
+<li><strong>Guided portable-apps setup</strong>: a new panel inside "Manage portable apps" walks you through installing the official PortableApps.com Portal (with the exact install path already filled in for you) and recommends Apache OpenOffice, Calibre, VLC and GIMP — Offlined detects them automatically once installed and suggests their typical file-type associations for you.</li>
+<li><strong>Windows tray menu overhaul</strong>: quick shortcuts to Personal Files, Media, Offlined Data and Portable Apps straight from the tray, a busy/idle status icon, and desktop notifications when a background download finishes (AI model, maps, nautical charts, image compression).</li>
+<li><strong>Footer network status &amp; uptime</strong>: see at a glance whether Offlined has an active outbound connection and how long the app has been running.</li>
+</ul>
+<h5>⬆️ Upgrades</h5>
+<ul>
+<li><strong>Whiteboard, Notes, Spreadsheet, Audio Notes, Personal Budget and My Recipes are now addons</strong> instead of built-in features. With the new Portable Apps Portal giving you a proper way to add third-party tools, it made sense to give you the same choice for these: keep them, remove them, or swap them out, instead of having them baked permanently into the core app. All six come pre-installed by default — nothing disappears, you just get the option now.</li>
+<li><strong>Sync can now copy in the background</strong>: sending large amounts of data from Offlined Data to any folder on your PC (or back) no longer locks up the app — it runs in the background with a progress bar and a cancel button.</li>
+<li><strong>Agents can now have multiple greetings per language</strong>: up to 12 alternate opening lines per agent, one picked at random each time, tracked separately for each of the 10 supported languages instead of a single fixed greeting.</li>
+<li><strong>Window state</strong>: Offlined now remembers whether the window was maximized and its exact position between sessions, not just its size.</li>
+<li><strong>Less restrictive AI responses</strong>: tuned the system prompt across all 10 languages so the assistant no longer over-hedges on legitimate survival, prepping and first-aid questions.</li>
+<li><strong>Wikipedia "Continue reading" cards</strong> now show a real thumbnail from the article itself when your downloaded Wikipedia file includes images.</li>
+<li><strong>Full translation pass</strong> on every feature above, across all 10 supported languages.</li>
+</ul>
+<h5>🐛 Fixed bugs</h5>
+<ul>
+<li>Fixed illegible footer text (clock, date, "running for" timer) — too light in light mode, too dark in dark mode, in both cases nearly unreadable.</li>
+<li>Fixed the same invisible-icon contrast issue on Wikipedia's "Continue reading" cards.</li>
+<li>Fixed the Privacy Report always showing 0 installed addons, no matter how many you actually had.</li>
+<li>Fixed the portable-apps count always showing 0 even with real apps detected in your Portable Apps folder.</li>
+<li>Fixed a silent crash that could break "Free up space" and the Privacy Report (an undefined internal reference).</li>
+<li>Fixed the portable-apps extension picker collapsing every open category the moment you ticked a checkbox, forcing you to reopen each one to select more than one file type.</li>
+<li>Fixed the portable-apps quick-access menu showing every app that had any file association, instead of only the ones you'd actually pinned.</li>
+<li>Fixed duplicated copy/regenerate/delete buttons appearing under chat messages.</li>
+<li>Fixed the Wikipedia file and the AI chat model being at risk of getting bundled into the installer by mistake, which would have made the download several GB larger than intended.</li>
+</ul></div></details><details class='rel'><summary><strong>Offlined v1.0.2</strong> · 30 août 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v1.0.2'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p>🎉 <strong>Offlined v1.0.2 is now available — 30th August 2026.</strong></p>
+<blockquote>⚠️ <strong>Important notice about Offlined v1.0.2</strong></blockquote>
+<blockquote></blockquote>
+<blockquote>Testers have reported a few bugs that we already fixed. But for sure, more will come...</blockquote>
+<blockquote></blockquote>
+<blockquote>⚠️ <strong>Security note:</strong> since the app doesn't have a code-signing certificate yet, Windows SmartScreen will show a warning when you try to open it. You'll need to click "More info" → "Run anyway" to continue. If you have an antivirus active, you may also need to temporarily disable it for this app, since being unsigned can make it get flagged as suspicious. This is normal for an unsigned test build, for anyone who wants to try it, it's already available under these two conditions.</blockquote>
+<blockquote></blockquote>
+<blockquote>📦 <strong>Download size note:</strong> the download is approximately 1GB, since it includes some sample images, a sample video, and some sample music, plus sample contact and email data, so you have something to test right from first launch. All of it can be deleted afterwards.</blockquote>
+<blockquote></blockquote>
+<blockquote>👉 [Download Offlined v1.0.2] Not available, visit latest release.</blockquote>
+<h4>Offlined v1.0.2 release changes.</h4>
+<h5>🖼️ Image gallery</h5>
+<ul>
+<li><strong>EXIF info panel</strong>: view a photo's camera and shot metadata directly in the viewer.</li>
+<li><strong>Editable capture date</strong>: manually fix a photo's date, with an option to reset back to EXIF/file date.</li>
+<li><strong>Favorites</strong>: mark/unmark images as favorite straight from the viewer.</li>
+<li><strong>Move or copy to another folder</strong> from a picker dialog, without leaving the viewer.</li>
+<li><strong>Delete from the viewer</strong> directly.</li>
+<li><strong>Save rotation</strong> back to the file.</li>
+<li><strong>Side-by-side compare mode</strong> to pick two images and compare them.</li>
+<li><strong>Duplicate photo finder</strong>: background scan that detects and groups likely-duplicate images by content, with per-item review and deletion.</li>
+<li><strong>Slideshow mode</strong> with progress bar and auto-advance.</li>
+<li><strong>Filmstrip hover-preview</strong> of nearby images while browsing.</li>
+<li><strong>Keyboard shortcuts help overlay</strong> inside the viewer.</li>
+<li><strong>Export selection as ZIP</strong>: download a chosen set of photos as a single zip.</li>
+<li><strong>Improved tag search</strong>: search multiple tags at once, with "match all" / "match any" modes.</li>
+</ul>
+<h5>🎨 Image editor</h5>
+<p>A full non-destructive photo editor, reachable from the gallery:</p>
+<ul>
+<li><strong>Curves tool</strong> with per-channel (R/G/B/RGB) editing.</li>
+<li><strong>Selective focus / tilt-shift</strong>: radial or linear blur area with adjustable feather, radius, width, angle and position.</li>
+<li><strong>Sharpen, grain, vignette, warmth, highlights and shadows</strong>, on top of the existing exposure/brightness/contrast/saturation controls.</li>
+<li><strong>Straighten tool</strong> with automatic crop.</li>
+<li><strong>Crop with aspect-ratio presets</strong> and a rule-of-thirds grid overlay.</li>
+<li><strong>Watermark</strong>: custom text with color, size, boldness, opacity and anchor position.</li>
+<li><strong>Style presets</strong>: built-in looks (B&amp;W, high-contrast B&amp;W, cool, dramatic, film grain, matte, sepia, vintage, vivid, warm) plus your own <strong>custom saved presets</strong>.</li>
+<li><strong>One-click auto-enhance</strong>.</li>
+<li><strong>Undo/redo history</strong> while editing.</li>
+<li><strong>Before/after compare</strong> toggle.</li>
+<li><strong>Batch apply</strong>: apply the current edit or preset to multiple selected photos at once.</li>
+</ul>
+<h5>📚 Reading corner (Library, EPUB, CBZ, PDF)</h5>
+<ul>
+<li><strong>Rewritten Library section</strong>: books and comics now share a single browser with a <strong>"Continue reading" rail</strong> at the top showing your recent reads with their progress, so you can pick up with one click.</li>
+<li><strong>Collections</strong>: group books and comics from any folder under the same tag (🏷️ on each cover), independent of where the files actually live, and filter your library by collection from a dropdown.</li>
+<li><strong>Search by real title and author</strong>: the library search now matches the book's actual title/author (read from its metadata), not just its filename.</li>
+<li><strong>Grid view for Library</strong>: covers, reading-progress bar and file format badge for every book and comic.</li>
+<li><strong>EPUB reader overhaul</strong>: reading settings panel (light/dark/sepia theme, font family, size, line height, margins, paginated or continuous scroll), full-text search inside the book with direct jump to results, table of contents, an estimate of the remaining reading time, and a text-selection menu to copy, look up on Wikipedia, or highlight in one of several colors.</li>
+<li><strong>CBZ reader overhaul</strong>: double-page spread mode, right-to-left reading direction (manga), adjustable thumbnail strip size, and manual bookmarks in addition to the automatic saved page.</li>
+<li><strong>Manual bookmarks unified across EPUB, CBZ and PDF</strong>, all sharing the same bookmark panel and UI.</li>
+<li><strong>PDF reader</strong>: added a header toolbar consistent with EPUB/CBZ (manual bookmarks); confirmed and wired up automatic page/zoom persistence between sessions.</li>
+</ul>
+<h5>🎵 Music player &amp; media organization</h5>
+<ul>
+<li><strong>Native Music Player</strong>: the former iframe-based music-player addon is now a first-class, built-in section under the Media menu (no longer listed under Addons), with its own playback interface, playlists and customizable background. Existing addon data is migrated automatically on first launch.</li>
+<li><strong>Chapters</strong>: add and jump between chapters within a track.</li>
+<li><strong>Lyrics panel</strong>: view synced or plain lyrics alongside a playing track.</li>
+<li><strong>Reordered Media menu</strong> for a more logical flow: Search, Sync, Images, Video, Music, Library, Music Player, Personal Files, Files, Trash.</li>
+<li><strong>Mixed file organization</strong>: you no longer have to be strict about where each file lives — a video saved inside an Images folder, or a photo inside Music, is now detected by its real extension and opens with the correct viewer from that same section. This fixed several related issues: Images always forced the image viewer regardless of the file's real type, Music hid every non-audio file (even legitimately mixed-in videos/photos, while still hiding typical cover-art files like <code>cover.jpg</code>/<code>folder.jpg</code>), and Library sent anything that wasn't a book straight to the OS instead of opening it with Offlined's own image/audio/video viewers.</li>
+<li><strong>Fixed a broken fallback icon</strong> in grid view: files without a generatable thumbnail (e.g. an audio file shown in a grid section) were rendering raw SVG markup as visible text instead of an icon.</li>
+</ul>
+<h5>💬 Chat &amp; Agent conversation history</h5>
+<ul>
+<li><strong>Automatic conversation history</strong>, shared by both the main AI chat and every individual agent: conversations are auto-saved and the most recent one resumes automatically, with a history sidebar to browse past chats.</li>
+<li><strong>Folders to organize conversations</strong>, kept separate per agent and separate from the main chat, with drag-and-drop and a "new conversation" shortcut.</li>
+<li><strong>Rename and pin conversations</strong>, and auto-generated titles from the first message.</li>
+<li><strong>Stop generation</strong> mid-response, and <strong>regenerate</strong> the last answer.</li>
+<li><strong>Per-message actions</strong>: copy message text, copy code blocks.</li>
+<li><strong>Labeled chat metric pills</strong>: the token-usage and generation-speed indicators now show what they mean (e.g. "⚡ Speed: X tok/s", "🧮 Context: X/Y") instead of bare numbers.</li>
+<li><strong>Removed the old HTML chat-export feature</strong>: saved-conversation exports as standalone HTML files have been discontinued in favor of the new history system.</li>
+</ul>
+<h5>🤖 Agents</h5>
+<ul>
+<li><strong>Agent export/import</strong>: export any custom agent (including its avatar) as a single JSON file, and import agents shared by others, with a rename prompt on name collisions.</li>
+</ul>
+<h5>🌍 Translations &amp; documentation</h5>
+<ul>
+<li><strong>Full translation audit</strong>: found and fixed real, user-visible gaps where features silently fell back to English or Spanish in the other languages — including the "unsupported format" disclaimers shown in Music/Video/Images/Reader/Portable Apps sections (previously Spanish-only regardless of the app's language), the search category filters, contact management buttons, several offline-map region names, and the entire advanced photo editor labels, which had never been localized beyond English/Spanish.</li>
+<li><strong>Fixed a text-encoding corruption</strong> in the Arabic in-app guide that was rendering garbled characters in a couple of places.</li>
+<li><strong>Rewritten in-app guide</strong> ("Instrucciones detalladas") for the Multimedia and Files/Apps/Sync sections, in all 10 supported languages, to accurately document everything above — including a corrected description of the <strong>Sync</strong> tool, which is a two-pane local file manager between your Offlined data and any drive on your PC, not the peer-to-peer device flow the old text incorrectly described.</li>
+</ul></div></details><details class='rel'><summary><strong>Offlined v1.0.1</strong> · 17 août 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v1.0.1'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p><strong>🎉 Offlined v1.0.1 is now available — 17th August 2026.</strong></p>
+<blockquote>⚠️ <strong>Important notice about Offlined v1.0.1</strong></blockquote>
+<blockquote></blockquote>
+<blockquote>Testers have reported a few bugs that we already fixed. But for sure, more will come...</blockquote>
+<blockquote></blockquote>
+<blockquote>⚠️ <strong>Security note:</strong> since the app doesn't have a code-signing certificate yet, Windows SmartScreen will show a warning when you try to open it. You'll need to click "More info" → "Run anyway" to continue. If you have an antivirus active, you may also need to temporarily disable it for this app, since being unsigned can make it get flagged as suspicious. This is normal for an unsigned test build, for anyone who wants to try it, it's already available under these two conditions.</blockquote>
+<blockquote></blockquote>
+<blockquote>📦 <strong>Download size note:</strong> the download is approximately 1GB, since it includes some sample images, a sample video, and some sample music, plus sample contact and email data, so you have something to test right from first launch. All of it can be deleted afterwards.</blockquote>
+<blockquote></blockquote>
+<blockquote>👉 [Download Offlined v1.0.1] Not available, visit latest release.</blockquote>
+<h4>Offlined v1.0.1 release changes.</h4>
+<h5>🚀 App startup</h5>
+<ul>
+<li><strong>Distinguished ".NET Framework missing" from "antivirus blocking"</strong>: previously both cases showed the same confusing error. The app now checks the Windows registry and, if .NET is actually installed, specifically warns that an antivirus is blocking an internal component (instead of claiming .NET is missing).</li>
+<li><strong>Detection of known antivirus/EDR software</strong> (Bitdefender, Microsoft Defender, Avast, and others) so the error message can name the likely culprit instead of just saying "an antivirus."</li>
+<li><strong>Automatic unblocking of internal files</strong> (pythonnet/webview) flagged by Windows as "downloaded from the internet" (Zone.Identifier) — a common cause of the .NET CLR refusing to load them even when the framework is correctly installed.</li>
+<li><strong>Detection of a server that started but is unreachable</strong>: if the backend starts but can't be reached on <code>localhost</code> after 30 seconds, the app now warns that a firewall/antivirus with network inspection is likely blocking the local connection.</li>
+<li><strong>More robust single-instance lock</strong>: now tolerates the lock file being momentarily locked by another process (antivirus scanning it, folder sync, etc.) instead of failing outright.</li>
+<li><strong>Error messages translated</strong> into the 15+ languages the app supports, with a direct link to Microsoft's official page to download/repair .NET Framework when relevant.</li>
+</ul>
+<h5>🖼️ Image gallery</h5>
+<ul>
+<li><strong>Grid view</strong>: in addition to list view, the gallery can now be displayed as real thumbnails in a grid. The preference is remembered between sessions.</li>
+<li><strong>Sort by date taken (EXIF)</strong>: new sort option using the photo's actual capture date, falling back to the file date when there's no EXIF data.</li>
+<li><strong>Manual date editing</strong>: fix the capture date for photos from cameras with a misconfigured clock, with an option to reset back to the EXIF/file date.</li>
+<li><strong>Tags visible in the file explorer</strong>: each image row now shows its tags (user, AI, location, people) directly in the list, without opening the photo.</li>
+<li><strong>Image count per folder</strong>: folders inside the Images section now show how many photos they contain (recursive), without needing to open them.</li>
+<li><strong>Duplicate finder</strong>: new tool to detect duplicate images by content (hash), not just by filename.</li>
+<li><strong>Image comparison</strong>: new side-by-side view to compare two photos.</li>
+<li><strong>Move/copy image to another folder</strong> directly from the viewer.</li>
+<li><strong>Save rotation</strong> from the image viewer.</li>
+<li><strong>Favorites</strong> in the image viewer.</li>
+<li><strong>Keyboard shortcuts panel</strong> inside the viewer.</li>
+<li><strong>Improved tag search</strong>: search multiple tags at once separated by commas, with "match all" or "match any" mode.</li>
+<li><strong>Fixed map loading gray</strong>: map assets (styles, sprites, fonts) were being packaged into a path that wasn't properly migrated on fresh installs, leaving the map without styling.</li>
+</ul>
+<h5>🔧 Performance and stability</h5>
+<ul>
+<li>Added <code>busy_timeout</code> to the tags SQLite connections to prevent "database is locked" errors under concurrent use.</li>
+<li>Automatic background tag reconciliation on startup: if a photo is renamed or moved outside the app, its tags/geolocation/people are re-linked by content fingerprint instead of being lost.</li>
+</ul></div></details><details class='rel'><summary><strong>Offlined v1.0.0</strong> · 18 juil. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v1.0.0'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p><strong>🎉 Offlined v1.0.0 is now available — 10th August 2026.</strong></p>
+<blockquote>⚠️ <strong>Important notice about Offlined v1.0.0</strong></blockquote>
+<blockquote></blockquote>
+<blockquote>Testers have reported a few bugs that we're currently fixing. That said, if you'd like to give it a try, the download is still available for testing, any feedback is greatly appreciated.</blockquote>
+<blockquote></blockquote>
+<blockquote>⚠️ <strong>Security note:</strong> since the app doesn't have a code-signing certificate yet, Windows SmartScreen will show a warning when you try to open it. You'll need to click "More info" → "Run anyway" to continue. If you have an antivirus active, you may also need to temporarily disable it for this app, since being unsigned can make it get flagged as suspicious. This is normal for an unsigned test build, for anyone who wants to try it, it's already available under these two conditions.</blockquote>
+<blockquote></blockquote>
+<blockquote>📦 <strong>Download size note:</strong> the download is approximately 1GB, since it includes some sample images, a sample video, and some sample music, plus sample contact and email data, so you have something to test right from first launch. All of it can be deleted afterwards.</blockquote>
+<blockquote></blockquote>
+<blockquote>👉 [Download Offlined v1.0.0] Not available, visit latest release.</blockquote>
+<p><strong>🚀 Offlined v1.0.0 — Your Offline Digital Hub</strong></p>
+<p>Offlined v1.0.0 is the first public release.</p>
+<p>What started as an offline AI chat has grown into a complete self-contained digital environment: knowledge, communication, productivity, exploration and resilience tools, all running locally, with zero internet dependency once set up.</p>
+<p><strong>🧠 Offline AI — Local LLMs</strong></p>
+<ul>
+<li>100% offline AI chat, powered by local GGUF models (llama.cpp).</li>
+<li>No external APIs, no tracking, no cloud dependency.</li>
+<li>Optimized for low-end and mid-range hardware.</li>
+<li>Automatic context handling and safe continuation to avoid cut responses.</li>
+<li>Multi-language interface: EN / ES / FR / PT / IT / DE / ZH / HI / AR / RU.</li>
+<li>Clean, minimal UI with light &amp; dark modes.</li>
+</ul>
+<p><strong>🧑‍🚀 Specialized AI Agents</strong></p>
+<ul>
+<li>Select from dozens of predefined expert agents (medic, engineer, survivalist, historian, etc.).</li>
+<li>Each agent has its own profession, personality and behavioral instructions.</li>
+<li>Smart agent referral system: agents can recommend other experts when relevant.</li>
+<li>Separate conversation memory per agent.</li>
+</ul>
+<p><strong>🖼️ Offline Image Analysis &amp; 🎙️ Voice Tools</strong></p>
+<ul>
+<li>Local vision model for image description, document/diagram understanding and batch photo tagging (no image <em>generation</em> — removed to keep the app lean and fully offline-safe).</li>
+<li>Offline text-to-speech and voice cloning, running entirely on-device.</li>
+</ul>
+<p><strong>📚 Offline Wikipedia &amp; Knowledge Trees</strong></p>
+<ul>
+<li>Integrated offline Wikipedia (and Wikimed) via Kiwix.</li>
+<li><strong>Wiki-Tree Diagrams</strong> — explore entire knowledge taxonomies as interactive Sankey-style tree diagrams, with search, lineage highlighting, favorites, progress tracking and a built-in minimap.</li>
+<li><strong>Wikipedia Map</strong> — browse geolocated Wikipedia articles (places, monuments, mountains, rivers...) directly on the offline map.</li>
+<li><strong>New: Mi WikiLibro (My WikiBook)</strong> — a dedicated annotations section for Wikipedia: capture and save excerpts from any article (from the article menu or directly from the map), stored locally in your own personal wiki notebook for later review.</li>
+<li>Favorites, recent articles, achievements and progress tracking.</li>
+<li>Wikipedia content opens inside the app (no browser needed).</li>
+<li>More reliable offline browsing: missing-article (404) pages inside the Kiwix proxy are now handled gracefully with Offlined's own fallback page instead of a raw error.</li>
+</ul>
+<p><strong>🌍 Offline Maps (PMTiles + MapLibre)</strong></p>
+<ul>
+<li>Fully offline world maps with latitude/longitude search.</li>
+<li>Save locations as favorites, organize into folders with emojis.</li>
+<li><strong>Photo geotagging</strong> — tag photos with a place and see them as clustered bubbles on the map.</li>
+<li><strong>New: Automatic geotagging from EXIF</strong> — GPS coordinates embedded in your photos are now detected automatically and matched to the nearest city (offline, no external service), pre-filling the geo-tag for you.</li>
+<li><strong>Contact locations</strong> — assign a place or coordinates to a contact, fully offline (no external geocoding service used).</li>
+<li><strong>"Explore this place"</strong> — a single map location now surfaces related photos, notes and Wikipedia articles in one view.</li>
+<li>Dark &amp; light themed maps.</li>
+</ul>
+<p><strong>⚓ Offline Nautical Charts</strong></p>
+<ul>
+<li>Seamarks and nautical data rendered as vector tiles from a local spatial database — fast, low-memory rendering even over hundreds of thousands of features.</li>
+</ul>
+<p><strong>🌌 Offline Sky Map (Astronomy)</strong></p>
+<ul>
+<li>Interactive offline star map. Click stars, planets and objects, identify constellations, and open related Wikipedia articles offline.</li>
+</ul>
+<p><strong>📂 Local Library &amp; Media Center</strong></p>
+<ul>
+<li>File-based library system (like an offline FTP), with thumbnails for fast browsing of large photo/video collections.</li>
+<li>Redesigned native media player: modern glassmorphism UI, mini-player with Media Session (OS media keys) support, Picture-in-Picture, resume playback, audio visualizer, and full keyboard shortcuts.</li>
+<li><strong>New: Image compression tool ("Reduce size")</strong> — shrink photos in place straight from the viewer or a folder's right-click menu, preserving EXIF data and original dimensions, to reclaim disk space without losing your originals.</li>
+<li>Trash system with restore &amp; permanent delete.</li>
+<li>Sync system to exchange content between Offlined instances.</li>
+</ul>
+<p><strong>✉️ Offline Mail</strong></p>
+<ul>
+<li>Built-in mailbox: import and browse <code>.mbox</code>, <code>.eml</code> and <code>.pst</code> files completely offline.</li>
+<li>Threaded conversations, labels, search, attachments, and automatic contact recognition for senders.</li>
+<li><strong>New: Mail rules</strong> — set up simple automatic rules (e.g. by sender or label) to keep your imported mail organized without manual sorting.</li>
+</ul>
+<p><strong>👤 Contacts</strong></p>
+<ul>
+<li><strong>New: Contact tags</strong> — organize and filter your offline contact book with custom tags.</li>
+</ul>
+<p><strong>💰 Budget Manager</strong></p>
+<ul>
+<li>Personal finance tool: accounts, categories, transactions, monthly budgets and recurring payments — 100% manual entry, 100% local, no bank connections.</li>
+</ul>
+<p><strong>🛠️ Built-in Offline Tools</strong></p>
+<ul>
+<li>🗒️ Notes (cross-linked with calendar events, contacts and map locations)</li>
+<li>🎙️ Audio notes</li>
+<li>✏️ Whiteboard / drawings</li>
+<li>📄 Text documents</li>
+<li>📊 Spreadsheet editor</li>
+<li>📅 Calendar</li>
+</ul>
+<p><strong>🧩 Addon System</strong></p>
+<ul>
+<li>Addon manager: install, enable/disable and remove community addons from <code>.zip</code> packages.</li>
+<li>Full Addon SDK documentation built into the app for developers who want to extend Offlined.</li>
+</ul>
+<p><strong>🧭 Guided In-App Tour</strong></p>
+<ul>
+<li>Interactive guided tour covering every major section of the app, available in 10 languages — no video tutorial needed.</li>
+<li><strong>New:</strong> tour coverage extended to the WikiLibro (WikiBook) annotations section.</li>
+</ul>
+<p><strong>🗂️ Data Portability</strong></p>
+<ul>
+<li><strong>New: Separated user data folder ("Offlined Data")</strong> — your database, media, maps, wikis, AI models and trash now live in a dedicated sibling folder next to the app instead of being buried inside it, with automatic migration for existing installs. Makes backups, moves and reinstalls far simpler and safer.</li>
+</ul>
+<p><strong>🔋 System Awareness</strong></p>
+<ul>
+<li>Battery status indicator, CPU/RAM/temperature meters, disk usage monitoring.</li>
+<li>Designed for laptops, old hardware and emergency scenarios.</li>
+</ul>
+<p><strong>⚙️ Stability &amp; Launch Improvements</strong></p>
+<ul>
+<li>Native startup splash screen for a smoother cold start.</li>
+<li>Single-instance handling: relaunching the app now brings the existing window to the front instead of opening a duplicate.</li>
+<li>Automatic port-conflict detection with a clear warning if port 8000 is already in use.</li>
+<li>Hardened local server: CSRF protection on local requests, safer file serving, stricter upload handling.</li>
+<li><strong>New:</strong> fixed a maximized-window bug where the borderless app window could overlap the Windows taskbar.</li>
+<li><strong>New: Performance pass</strong> — faster Calendar, Notes and WikiBook loading, quicker Wiki-Tree rendering, a snappier Kiwix proxy, and EXIF reading sped up roughly 113x, alongside faster image compression across the app.</li>
+</ul>
+<p><strong>🔒 Privacy &amp; Philosophy</strong></p>
+<ul>
+<li>No telemetry. No accounts. No cloud.</li>
+<li>Everything runs locally; internet is only ever used for optional, user-initiated downloads (models, addons, Wikipedia ZIMs, maps).</li>
+</ul>
+<p>Offlined is designed for:</p>
+<ul>
+<li>Preppers &amp; resilience communities</li>
+<li>Remote environments</li>
+<li>Education without connectivity</li>
+<li>Long-term knowledge preservation</li>
+<li>Digital sovereignty</li>
+</ul>
+<p><strong>📦 Tech Stack</strong></p>
+<ul>
+<li>Backend: Python + FastAPI</li>
+<li>LLM: llama.cpp (GGUF)</li>
+<li>Frontend: HTML + CSS + Vanilla JS</li>
+<li>Maps: MapLibre + PMTiles, vector tiles for nautical charts</li>
+<li>Sky: D3-Celestial</li>
+<li>Packaging: Portable, offline-first Windows distribution (PyInstaller)</li>
+</ul>
+<p><strong>⚠️ Notes</strong></p>
+<ul>
+<li>First model load may take time depending on hardware.</li>
+<li>Antivirus software may slow down model loading (whitelisting recommended).</li>
+<li>Some UI translations are still partial in a few languages (falls back to English automatically) — full coverage planned for v1.1.</li>
+<li>This is a living project — more modules and agents will be added.</li>
+</ul>
+<p><strong>🌐 Links</strong></p>
+<p>Website: https://www.offlined.org/ GitHub: https://github.com/Aruvaro-Chulvi/OFFLINED</p>
+<p><strong>Offlined v1.0.0 is not just software. It is an idea: your knowledge, your tools, your AI — always available, even when the network is gone.</strong></p></div></details><details class='rel'><summary><strong>Offlined v0.4.0</strong> · 31 janv. 2026</summary><p class='note'><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/V.0.4.0'>Voir sur GitHub et télécharger</a></p><div class='notes' lang='en' dir='ltr'><p>No download links, NEW VERSION AVAILABLE.</p>
+<p><strong>🚀 Offlined v0.4.0 — Your Offline Digital Hub</strong></p>
+<p>Offlined v0.4.0 is the most complete and ambitious release to date.</p>
+<p>It is not just an offline AI chat. It is a self-contained digital environment designed to work without internet, focused on knowledge preservation, productivity, exploration and resilience.</p>
+<p>Everything runs locally on your machine.</p>
+<p><strong>🧠 Offline AI — Local LLMs</strong></p>
+<ul>
+<li>100% offline AI chat, powered by local GGUF models (llama.cpp).</li>
+<li>No external APIs, no tracking, no cloud dependency.</li>
+<li>Optimized for low-end and mid-range hardware.</li>
+<li>Automatic context handling and safe continuation to avoid cut responses.</li>
+<li>Multi-language interface: EN / ES / FR / PT.</li>
+<li>Clean, minimal UI with light &amp; dark modes.</li>
+</ul>
+<p><strong>🧑‍🚀 Specialized AI Agents</strong></p>
+<ul>
+<li>Select from dozens of predefined expert agents (medic, engineer, survivalist, historian, etc.).</li>
+<li>Each agent has:</li>
+<ul>
+<ul>
+<ul>
+<ul>
+<li>Profession</li>
+<li>Personality</li>
+<li>Behavioral instructions</li>
+</ul>
+</ul>
+</ul>
+</ul>
+<li>Smart agent referral system: agents can recommend other experts when relevant.</li>
+<li>Separate conversation memory per agent.</li>
+</ul>
+<p>This allows you to turn a single model into a multi-expert offline team.</p>
+<p><strong>📚 Offline Wikipedia &amp; Knowledge Trees</strong></p>
+<ul>
+<li>Integrated offline Wikipedia via Kiwix.</li>
+<li>Visual Wiki Trees to explore topics hierarchically.</li>
+<li>Search, navigate, and read articles without internet.</li>
+<li>Favorites, recent articles, achievements and progress tracking.</li>
+<li>Wikipedia content opens inside the app (no browser needed).</li>
+</ul>
+<p><strong>🌍 Offline Maps (PMTiles + MapLibre)</strong></p>
+<ul>
+<li>Fully offline world maps.</li>
+<li>Latitude / longitude search.</li>
+<li>Smooth camera transitions.</li>
+<li>Save locations as favorites.</li>
+<li>Organize favorites into folders with emojis.</li>
+<li>Dark &amp; light themed maps.</li>
+<li>No external tile servers, no online requests.</li>
+</ul>
+<p><strong>🌌 Offline Sky Map (Astronomy)</strong></p>
+<ul>
+<li>Interactive offline star map (Celestial / D3).</li>
+<li>Click stars, planets and objects.</li>
+<li>Identify constellations and celestial bodies.</li>
+<li>Open related Wikipedia articles offline.</li>
+<li>Works fully disconnected.</li>
+</ul>
+<p><strong>📂 Local Library &amp; Media Center</strong></p>
+<ul>
+<li>File-based library system (like an offline FTP).</li>
+<li>Browse documents, images, videos and files.</li>
+<li>Trash system with restore &amp; permanent delete.</li>
+<li>Offline-first design.</li>
+<li>Sync system to exchange content between Offlined instances.</li>
+</ul>
+<p><strong>🛠️ Built-in Offline Tools</strong></p>
+<ul>
+<li>🗒️ Notes</li>
+<li>🎙️ Audio notes</li>
+<li>✏️ Whiteboard / drawings</li>
+<li>📄 Text documents</li>
+<li>📊 Spreadsheet editor</li>
+<li>📅 Calendar</li>
+</ul>
+<p>All tools are embedded and work without internet.</p>
+<p><strong>🔋 System Awareness</strong></p>
+<ul>
+<li>Battery status indicator.</li>
+<li>CPU / RAM / temperature meters.</li>
+<li>Disk usage monitoring.</li>
+<li>Designed for laptops, old hardware and emergency scenarios.</li>
+</ul>
+<p><strong>🔒 Privacy &amp; Philosophy</strong></p>
+<ul>
+<li>No telemetry.</li>
+<li>No accounts.</li>
+<li>No cloud.</li>
+<li>No external dependencies at runtime.</li>
+</ul>
+<p>Offlined is designed for:</p>
+<ul>
+<ul>
+<ul>
+<ul>
+<ul>
+<li>Preppers &amp; resilience communities</li>
+<li>Remote environments</li>
+<li>Education without connectivity</li>
+<li>Long-term knowledge preservation</li>
+<li>Digital sovereignty</li>
+</ul>
+</ul>
+</ul>
+</ul>
+</ul>
+<p><strong>📦 Tech Stack</strong></p>
+<ul>
+<li>Backend: Python + FastAPI</li>
+<li>LLM: llama.cpp (GGUF)</li>
+<li>Frontend: HTML + CSS + Vanilla JS</li>
+<li>Maps: MapLibre + PMTiles</li>
+<li>Sky: D3-Celestial</li>
+<li>Packaging: Designed for portable &amp; offline distribution</li>
+</ul>
+<p><strong>⚠️ Notes</strong></p>
+<ul>
+<li>First model load may take time depending on hardware.</li>
+<li>Antivirus software may slow down model loading (whitelisting recommended).</li>
+<li>This is a living project — more modules and agents will be added.</li>
+</ul>
+<p><strong>🌐 Links</strong></p>
+<p>Website: https://www.offlined.org/ GitHub: https://github.com/Aruvaro-Chulvi/OFFLINED</p>
+<p><strong>Offlined v0.4.0 is not just software. It is an idea: your knowledge, your tools, your AI — always available, even when the network is gone.</strong></p></div></details>
+
+</main>
+<footer>
+  <p><a href='/fr/'>Retour à Offlined</a> · <a href='/fr/nouveautes/'>Nouveautés</a> · <a href='/feed.xml'>RSS</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined n'est affilié ni à la Wikimedia Foundation ni à Kiwix.</p>
+</footer>
+</body>
+</html>
