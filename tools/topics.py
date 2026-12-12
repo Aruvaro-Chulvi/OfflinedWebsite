@@ -170,7 +170,7 @@ def wiki_table(lang, sizes, names):
 
 
 # Tutorial videos on YouTube (channel @Offlined_org). Spanish pages show the
-# Spanish video; every other language the English one (with subtitles in 10 languages).
+# Spanish video; every other language the English one (burned-in English captions).
 VIDEOS = {
     "wikipedia":   {"es": ("Lln4NogHGKc", "Cómo tener la Wikipedia SIN INTERNET en tu PC (gratis, Windows)"),
                     "en": ("Gxw6h8I_q74", "How to get Wikipedia OFFLINE on your PC (free, Windows)"),
@@ -187,14 +187,14 @@ VIDEO_DATE = "2026-12-12"
 VIDEO_UI = {
     "es": ("Ver el vídeo (1 min)", "Se carga desde YouTube al pulsar.", "Verlo en YouTube"),
     "en": ("Watch the video (1 min)", "Loads from YouTube when you press play.", "Watch on YouTube"),
-    "fr": ("Voir la vidéo (1 min, en anglais, sous-titrée)", "Se charge depuis YouTube quand vous appuyez.", "Voir sur YouTube"),
-    "pt": ("Ver o vídeo (1 min, em inglês, com legendas)", "Carrega do YouTube quando carregar no play.", "Ver no YouTube"),
-    "de": ("Video ansehen (1 Min., Englisch mit Untertiteln)", "Wird erst beim Abspielen von YouTube geladen.", "Auf YouTube ansehen"),
-    "it": ("Guarda il video (1 min, in inglese, sottotitolato)", "Si carica da YouTube quando premi play.", "Guarda su YouTube"),
-    "zh": ("观看视频（1 分钟，英语，带字幕）", "点击播放时才会从 YouTube 加载。", "在 YouTube 上观看"),
-    "hi": ("वीडियो देखें (1 मिनट, अंग्रेज़ी, उपशीर्षक सहित)", "चलाने पर ही YouTube से लोड होता है।", "YouTube पर देखें"),
-    "ar": ("شاهد الفيديو (دقيقة واحدة، بالإنجليزية مع ترجمة)", "يُحمَّل من YouTube عند الضغط على التشغيل فقط.", "شاهده على YouTube"),
-    "ru": ("Смотреть видео (1 мин, на английском, с субтитрами)", "Загружается с YouTube только после нажатия.", "Смотреть на YouTube"),
+    "fr": ("Voir la vidéo (1 min, en anglais)", "Se charge depuis YouTube quand vous appuyez.", "Voir sur YouTube"),
+    "pt": ("Ver o vídeo (1 min, em inglês)", "Carrega do YouTube quando carregar no play.", "Ver no YouTube"),
+    "de": ("Video ansehen (1 Min., auf Englisch)", "Wird erst beim Abspielen von YouTube geladen.", "Auf YouTube ansehen"),
+    "it": ("Guarda il video (1 min, in inglese)", "Si carica da YouTube quando premi play.", "Guarda su YouTube"),
+    "zh": ("观看视频（1 分钟，英语）", "点击播放时才会从 YouTube 加载。", "在 YouTube 上观看"),
+    "hi": ("वीडियो देखें (1 मिनट, अंग्रेज़ी में)", "चलाने पर ही YouTube से लोड होता है।", "YouTube पर देखें"),
+    "ar": ("شاهد الفيديو (دقيقة واحدة، بالإنجليزية)", "يُحمَّل من YouTube عند الضغط على التشغيل فقط.", "شاهده على YouTube"),
+    "ru": ("Смотреть видео (1 мин, на английском)", "Загружается с YouTube только после нажатия.", "Смотреть на YouTube"),
 }
 
 
@@ -208,7 +208,7 @@ def video_block(topic, lang, site):
     vid, title = v[vl]
     label, note, yt = VIDEO_UI[lang]
     poster = f"/video/{v['poster']}-{vl}.jpg"
-    cc = "" if lang in ("es", "en") else f"&amp;cc_load_policy=1&amp;cc_lang_pref={lang}&amp;hl={lang}"
+    cc = "" if lang in ("es", "en") else f"&amp;hl={lang}"
     src = f"https://www.youtube-nocookie.com/embed/{vid}?autoplay=1&amp;rel=0{cc}"
     t = html.escape(title, quote=True)
     out = (f"<figure class='vid'><button type='button' class='vid-play' aria-label='{html.escape(label, quote=True)}' "
