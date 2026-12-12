@@ -60,13 +60,17 @@ def _t(lang):
     return L.get(lang, L["en"])
 
 
+IA_MIRROR = "https://archive.org/details/offlined-v4.0.0"  # permanent copy of the current release
+
+
 def facts_table(lang, latest, release_date):
     t = _t(lang)
     rows = [("Offlined", ""), (f"{latest} ({release_date})", ""), (t["portable"], ""), ("1,1 GB" if lang in ("es", "fr", "pt", "de", "it", "ru") else "1.1 GB", ""), (t["price"], ""),
             (t["langs"], ""), ("Álvaro C. Chulvi, Eric Uguet", ""),
             ("<a href='https://www.offlined.org/'>www.offlined.org</a>", "raw"),
             ("<a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>GitHub Releases</a> · "
-             "<a href='https://sourceforge.net/projects/offlined/'>SourceForge</a>", "raw"),
+             "<a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · "
+             f"<a href='{IA_MIRROR}'>Internet Archive</a>", "raw"),
             ("<a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a>", "raw")]
     trs = "".join(f"<tr><th>{html.escape(k)}</th><td>{v if raw else html.escape(v)}</td></tr>"
                   for k, (v, raw) in zip(t["facts"], rows))

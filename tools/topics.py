@@ -198,6 +198,11 @@ VIDEO_UI = {
 }
 
 
+IA_MIRROR = "https://archive.org/details/offlined-v4.0.0"
+ALSO_ON = {"es": "También en", "en": "Also on", "fr": "Aussi sur", "pt": "Também em", "de": "Auch auf",
+           "it": "Anche su", "zh": "也可从这里下载：", "hi": "यहाँ भी:", "ar": "متوفر أيضًا على", "ru": "Также на"}
+
+
 def video_block(topic, lang, site):
     """Lightweight video: a local poster that only loads YouTube (nocookie) on click.
     Returns (html, VideoObject for JSON-LD) or ("", None)."""
@@ -237,7 +242,9 @@ def render(topic, lang, meta, body, ctx):
             body = re.sub(r"(<p class='lead'>.*?</p>)", lambda m: m.group(1) + "\n\n" + vhtml, body, count=1, flags=re.S)
     body = body.replace("{{wiki_sizes}}", wiki_table(lang, ctx["wiki_sizes"], names))
     body = body.replace("{{download}}", f"<div class='cta'><a class='btn' href='{ctx['download']}'>{u['download']}</a>"
-                                        f"<div class='note'>{u['dl_note']}</div></div>")
+                                        f"<div class='note'>{u['dl_note']}<br/>{ALSO_ON[lang]} "
+                                        f"<a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · "
+                                        f"<a href='{IA_MIRROR}'>Internet Archive</a></div></div>")
     faq = []
     def faq_block(m):
         for q, a in re.findall(r"<details>\s*<summary>(.*?)</summary>(.*?)</details>", m.group(1), re.S):

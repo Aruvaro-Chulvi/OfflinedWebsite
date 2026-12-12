@@ -27,6 +27,8 @@ Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Do
 
 - [Website (English)](https://www.offlined.org/en/): features, FAQ and space calculator
 - [Download (latest release on GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest)
+- [Mirror: SourceForge](https://sourceforge.net/projects/offlined/)
+- [Permanent copy of v4.0.0 on the Internet Archive](https://archive.org/details/offlined-v4.0.0)
 - [Source and issues on GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED)
 - [Add-ons and SDK](https://github.com/Aruvaro-Chulvi/OfflinedAddons)
 - [Video: Offlined v4 in under three minutes](https://www.youtube.com/watch?v=pcQRRpMRHMI)
