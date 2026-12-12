@@ -1,0 +1,62 @@
+---
+slug: wikipedia-en-un-usb
+title: La Wikipedia en un USB: cómo llevarla a cualquier PC sin internet · Offlined
+description: Cómo copiar la Wikipedia entera a un USB o disco externo y leerla en cualquier PC con Windows sin conexión: qué tamaño de USB elegir, cómo formatearlo y paso a paso.
+nav: La Wikipedia en un USB
+---
+<h1>La Wikipedia en un USB, lista para cualquier PC</h1>
+
+<p class='lead'>Puedes llevar la Wikipedia entera en el bolsillo: en un pendrive o en un disco externo, con imágenes y en tu idioma. Lo conectas a un PC con Windows, abres Offlined desde el propio USB y lees sin conexión. No se instala nada en el ordenador.</p>
+
+<h2>Qué necesitas</h2>
+<ul>
+  <li><strong>Un USB o disco externo</strong> con espacio para la Wikipedia que elijas y unos 3 GB más para la app (mira la tabla de abajo).</li>
+  <li><strong>Formato exFAT o NTFS.</strong> Muchos pendrives vienen en FAT32, que no admite archivos de más de 4 GB, y la Wikipedia es un solo archivo grande.</li>
+  <li><strong>Un PC con Windows 10 u 11 de 64 bits</strong> donde prepararlo, con internet solo para las descargas.</li>
+</ul>
+
+<h2>¿De qué tamaño lo compro?</h2>
+<p>Depende de la Wikipedia que quieras llevar. Estos son los tamaños de cada idioma:</p>
+{{wiki_sizes}}
+<p>Una regla sencilla: elige un USB que tenga al menos un 25 % más que lo que vas a guardar. Por ejemplo, la Wikipedia en español con imágenes (38 GB) cabe bien en uno de 64 GB, y la inglesa completa (116 GB) en uno de 256 GB. Si además quieres los mapas de tu país o un modelo de IA, suma su tamaño: Offlined te lo dice antes de descargar.</p>
+<p class='note'>Ojo: un USB de 128 GB tiene en realidad unos 119 GB utilizables, por cómo se cuentan los gigas.</p>
+
+<h2>Pendrive o disco externo</h2>
+<table>
+<thead><tr><th></th><th>Pendrive normal</th><th>SSD externo USB 3</th></tr></thead>
+<tbody>
+<tr><td>Precio</td><td>Más barato</td><td>Algo más caro</td></tr>
+<tr><td>Abrir artículos y buscar</td><td>Va bien, pero se nota más lento</td><td>Casi como el disco del PC</td></tr>
+<tr><td>Usar la IA desde el USB</td><td>Tarda bastante en cargar</td><td>Carga rápido</td></tr>
+</tbody>
+</table>
+<p>Para leer la Wikipedia, cualquier pendrive USB 3 sirve. Si vas a usar también la IA o los mapas a menudo, merece la pena un SSD externo.</p>
+
+<h2>Paso a paso</h2>
+<ol class='steps'>
+  <li><strong>Formatea el USB en exFAT</strong> si viene en FAT32. En el Explorador de archivos, clic derecho sobre el USB → «Formatear» → «Sistema de archivos: exFAT» → «Iniciar». Cuidado: borra todo lo que tenga.</li>
+  <li><strong>Descarga Offlined</strong> y descomprime la carpeta directamente en el USB. No se instala: todo, la app y sus datos, queda dentro de esa carpeta.</li>
+  <li><strong>Ábrelo desde el USB</strong> con <code>offlined.exe</code>. Si Windows avisa, pulsa «Más información» y «Ejecutar de todas formas».</li>
+  <li><strong>Descarga tu Wikipedia</strong> en las descargas de la app. Se guarda dentro de la carpeta del USB. Puedes pausar y reanudar.</li>
+  <li><strong>Llévalo a donde quieras.</strong> En cualquier PC con Windows, conecta el USB, abre <code>offlined.exe</code> y lee sin conexión.</li>
+</ol>
+<p class='note'>Antes de desconectar el USB, cierra Offlined y usa «Quitar hardware de forma segura». Así no se estropea ningún archivo.</p>
+
+<h2>Y además, en el mismo USB</h2>
+<ul>
+  <li><strong>Mapas del mundo sin conexión</strong>: el planeta entero, tu país o solo la zona que dibujes. <a href='/es/mapas-sin-conexion/'>Guía de mapas</a>.</li>
+  <li><strong>Una IA que responde con la Wikipedia</strong> y te dice de dónde saca cada dato. <a href='/es/ia-local-sin-internet/'>Guía de la IA local</a>.</li>
+  <li><strong>Otros proyectos de Wikimedia</strong>: Wikcionario, Wikiviajes, Wikiquote y una Wikipedia de medicina.</li>
+  <li><strong>Tus documentos y tu biblioteca</strong>: la oficina, las fotos, la música y los libros viajan contigo.</li>
+</ul>
+
+{{faq}}
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Deja algo instalado en el PC donde lo uso?</summary><p>No. Offlined funciona desde su carpeta y guarda ahí sus datos. Lo único que necesita del PC es Windows 10 u 11 de 64 bits.</p></details>
+<details><summary>¿Puedo usar el USB en un Mac?</summary><p>Offlined es solo para Windows. Pero si formateas el USB en exFAT, el Mac puede leerlo, y el archivo de la Wikipedia (un .zim) se abre con el lector gratuito de <a href='https://kiwix.org/'>Kiwix</a>.</p></details>
+<details><summary>¿Por qué no me deja copiar la Wikipedia al USB?</summary><p>Casi siempre es porque el USB está en FAT32, que no admite archivos de más de 4 GB. Formatéalo en exFAT o NTFS y vuelve a probar.</p></details>
+<details><summary>¿Cómo la pongo al día?</summary><p>Conecta el USB a un PC con internet, abre Offlined y descarga la versión más reciente desde las descargas de la app.</p></details>
+<details><summary>¿Cuánto cuesta?</summary><p>Offlined es gratis para uso personal. Colegios, organizaciones y empresas necesitan nuestro permiso por escrito: escríbenos a offlined_os@proton.me.</p></details>
+{{/faq}}
+
+{{download}}

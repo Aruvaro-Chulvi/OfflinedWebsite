@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Kiwix, Internet-in-a-Box ou Offlined : lequel choisir pour Wikipédia hors ligne · Offlined</title>
+<meta name='description' content='Comparatif honnête de trois façons d&#x27;avoir Wikipédia et plus hors ligne : Kiwix, Internet-in-a-Box et Offlined. Pour qui est chacun et leurs différences.'/>
+<link rel='canonical' href='https://www.offlined.org/fr/kiwix-internet-in-a-box-ou-offlined/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/kiwix-internet-in-a-box-offlined/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/kiwix-vs-internet-in-a-box-vs-offlined/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/kiwix-internet-in-a-box-ou-offlined/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/kiwix-internet-in-a-box-ou-offlined/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/kiwix-internet-in-a-box-oder-offlined/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/kiwix-internet-in-a-box-o-offlined/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/kiwix-vs-internet-in-a-box-vs-offlined/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/kiwix-vs-internet-in-a-box-vs-offlined/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/kiwix-vs-internet-in-a-box-vs-offlined/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/kiwix-vs-internet-in-a-box-vs-offlined/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/kiwix-vs-internet-in-a-box-vs-offlined/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/fr/kiwix-internet-in-a-box-ou-offlined/'/>
+<meta property='og:title' content='Kiwix, Internet-in-a-Box ou Offlined : lequel choisir pour Wikipédia hors ligne · Offlined'/>
+<meta property='og:description' content='Comparatif honnête de trois façons d&#x27;avoir Wikipédia et plus hors ligne : Kiwix, Internet-in-a-Box et Offlined. Pour qui est chacun et leurs différences.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kiwix, Internet-in-a-Box ou Offlined : lequel te convient", "description": "Comparatif honnête de trois façons d'avoir Wikipédia et plus hors ligne : Kiwix, Internet-in-a-Box et Offlined. Pour qui est chacun et leurs différences.", "inLanguage": "fr", "url": "https://www.offlined.org/fr/kiwix-internet-in-a-box-ou-offlined/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/fr/"}, {"@type": "ListItem", "position": 2, "name": "Kiwix, Internet-in-a-Box ou Offlined : lequel te convient", "item": "https://www.offlined.org/fr/kiwix-internet-in-a-box-ou-offlined/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Offlined est-il une copie de Kiwix ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Non. Offlined utilise les fichiers ZIM et le serveur de Kiwix pour Wikipédia, ce dont nous lui sommes reconnaissants et que nous mentionnons dans l'application. Tout le reste (cartes, IA, bureautique, cours, contrôle parental) est à nous.</p>"}}, {"@type": "Question", "name": "Lequel est le meilleur pour une école ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Si tu veux que beaucoup d'élèves se connectent en même temps depuis leurs propres appareils, Internet-in-a-Box. Si l'école a des PC Windows et veut des cours, de l'IA et le contrôle parental sur chacun, Offlined ; dans ce cas, écris-nous, car les écoles ont besoin de notre autorisation écrite.</p>"}}, {"@type": "Question", "name": "Puis-je utiliser Offlined sur mon téléphone ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Non, il fonctionne uniquement sous Windows. Sur ton téléphone, utilise Kiwix avec les mêmes fichiers de Wikipédia.</p>"}}, {"@type": "Question", "name": "Combien coûte chacun ?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Les trois sont gratuits. Kiwix et Internet-in-a-Box sont open source ; Offlined est gratuit pour un usage personnel.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','fr')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/fr/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a>
+  <details class='langs'><summary>FR ▾</summary><ul><li><a href='/es/kiwix-internet-in-a-box-offlined/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/kiwix-vs-internet-in-a-box-vs-offlined/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/kiwix-internet-in-a-box-ou-offlined/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/kiwix-internet-in-a-box-ou-offlined/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/kiwix-internet-in-a-box-oder-offlined/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/kiwix-internet-in-a-box-o-offlined/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/kiwix-vs-internet-in-a-box-vs-offlined/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/kiwix-vs-internet-in-a-box-vs-offlined/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/kiwix-vs-internet-in-a-box-vs-offlined/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/kiwix-vs-internet-in-a-box-vs-offlined/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/fr/'>Offlined</a> / Guides</nav>
+<h1>Kiwix, Internet-in-a-Box ou Offlined : lequel te convient</h1>
+
+<p class='lead'>Il existe plusieurs façons d'avoir Wikipédia et d'autres contenus hors ligne, et elles se font moins concurrence qu'on ne le croit : elles répondent à des besoins différents. Voici un regard honnête sur ce que chacune fait de mieux, pour que tu choisisses celle qui te va. Et oui, Offlined, c'est nous.</p>
+
+<h2>En bref</h2>
+<ul>
+  <li><strong>Kiwix</strong> si tu veux lire Wikipédia hors ligne sur ton téléphone, un Mac ou Linux, ou si tu as seulement besoin d'un bon lecteur.</li>
+  <li><strong>Internet-in-a-Box</strong> si tu veux offrir des contenus hors ligne à beaucoup de personnes à la fois par Wi-Fi, dans une école, une bibliothèque ou un centre de santé.</li>
+  <li><strong>Offlined</strong> si tu utilises un PC Windows et que tu veux, en plus de Wikipédia, des cartes, une IA qui le cite, une suite bureautique et le contrôle parental dans une seule application.</li>
+</ul>
+
+<h2>Comparatif</h2>
+<table>
+<thead><tr><th></th><th>Kiwix</th><th>Internet-in-a-Box</th><th>Offlined</th></tr></thead>
+<tbody>
+<tr><td>Ce que c'est</td><td>Un lecteur de fichiers ZIM (Wikipédia et plus)</td><td>Un serveur qui partage des contenus par Wi-Fi</td><td>Une application tout-en-un pour un PC</td></tr>
+<tr><td>Où ça fonctionne</td><td>Windows, Mac, Linux, Android et iOS</td><td>Raspberry Pi ou ordinateurs sous Linux</td><td>Windows 10 et 11 (64 bits)</td></tr>
+<tr><td>Pour combien de personnes</td><td>Chacun sur son appareil</td><td>Beaucoup à la fois, depuis leur navigateur</td><td>Ceux qui utilisent ce PC (avec des profils)</td></tr>
+<tr><td>Wikipédia et projets Wikimedia</td><td>Oui, et des milliers d'autres fichiers</td><td>Oui, grâce à Kiwix</td><td>Oui, avec les fichiers de Kiwix</td></tr>
+<tr><td>Cartes hors ligne</td><td>Non</td><td>Oui</td><td>Oui, du monde entier</td></tr>
+<tr><td>Cours</td><td>Quelques-uns dans son catalogue</td><td>Oui (Kolibri et autres)</td><td>WikiAula (niveaux 1 à 12)</td></tr>
+<tr><td>IA locale</td><td>Non</td><td>Pas intégrée</td><td>Oui, elle cite Wikipédia</td></tr>
+<tr><td>Bureautique, photos, musique</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td>Contrôle parental</td><td>Non</td><td>Non</td><td>Oui, un profil par enfant</td></tr>
+<tr><td>Mise en place</td><td>Très facile</td><td>Demande des connaissances techniques</td><td>Facile : décompresser et ouvrir</td></tr>
+<tr><td>Licence</td><td>Open source et gratuit</td><td>Open source et gratuit</td><td>Gratuit pour un usage personnel ; pas open source</td></tr>
+</tbody>
+</table>
+<p class='note'>Résumé à décembre 2026. Chaque projet continue d'évoluer : consulte son site pour les détails.</p>
+
+<h2>Kiwix : le lecteur de référence</h2>
+<p><a href='https://kiwix.org/'>Kiwix</a> met en paquets Wikipédia et des milliers d'autres sites (le Wiktionnaire, Stack Exchange, les livres du Projet Gutenberg, les conférences TED…) dans des fichiers ZIM, et propose des lecteurs gratuits pour presque tous les appareils. C'est la base de tout le reste : Internet-in-a-Box comme Offlined utilisent ses fichiers. Si tu veux seulement lire, ou si tu en as besoin sur ton téléphone, c'est l'option la plus simple.</p>
+
+<h2>Internet-in-a-Box : un « internet » local pour beaucoup de monde</h2>
+<p><a href='https://internet-in-a-box.org/'>Internet-in-a-Box</a> transforme un Raspberry Pi ou un ordinateur sous Linux en petit serveur avec son propre réseau Wi-Fi. Toute personne qui s'y connecte peut ouvrir Wikipédia, des cartes, des cours et des livres depuis son navigateur, sans internet. C'est idéal pour les écoles, les bibliothèques, les dispensaires ou les communautés sans connexion, même si le mettre en place demande une certaine aisance technique.</p>
+
+<h2>Offlined : tout sur un seul PC Windows</h2>
+<p>Offlined utilise les mêmes fichiers de Kiwix pour Wikipédia et y ajoute ce dont tu as besoin au quotidien sans connexion : des cartes du monde avec des calques, une IA qui répond en citant les articles, les cours WikiAula, une suite bureautique compatible avec Office, ta bibliothèque de photos, de musique et de livres, et le contrôle parental avec un profil pour chaque enfant. Il fonctionne depuis un dossier ou une clé USB, sans rien installer. En contrepartie, il est uniquement pour Windows et n'est pas open source.</p>
+
+<h2>Et si je les combine ?</h2>
+<p>C'est le plus naturel. Les fichiers de Wikipédia que tu télécharges avec Offlined sont des fichiers ZIM ordinaires : tu peux les copier sur ton téléphone et les ouvrir avec Kiwix. Et si tu as déjà des fichiers ZIM de Kiwix, Offlined peut les utiliser.</p>
+
+
+<h2>Questions fréquentes</h2>
+<details><summary>Offlined est-il une copie de Kiwix ?</summary><p>Non. Offlined utilise les fichiers ZIM et le serveur de Kiwix pour Wikipédia, ce dont nous lui sommes reconnaissants et que nous mentionnons dans l'application. Tout le reste (cartes, IA, bureautique, cours, contrôle parental) est à nous.</p></details>
+<details><summary>Lequel est le meilleur pour une école ?</summary><p>Si tu veux que beaucoup d'élèves se connectent en même temps depuis leurs propres appareils, Internet-in-a-Box. Si l'école a des PC Windows et veut des cours, de l'IA et le contrôle parental sur chacun, Offlined ; dans ce cas, écris-nous, car les écoles ont besoin de notre autorisation écrite.</p></details>
+<details><summary>Puis-je utiliser Offlined sur mon téléphone ?</summary><p>Non, il fonctionne uniquement sous Windows. Sur ton téléphone, utilise Kiwix avec les mêmes fichiers de Wikipédia.</p></details>
+<details><summary>Combien coûte chacun ?</summary><p>Les trois sont gratuits. Kiwix et Internet-in-a-Box sont open source ; Offlined est gratuit pour un usage personnel.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Télécharger Offlined</a><div class='note'>Windows 10/11 · 64 bits · portable<br/>Aussi sur <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Autres guides</h2><ul><li><a href='/fr/wikipedia-hors-ligne/'>Wikipédia hors ligne</a></li><li><a href='/fr/ia-locale-sans-internet/'>IA locale sans internet</a></li><li><a href='/fr/cartes-hors-ligne/'>Cartes hors ligne</a></li><li><a href='/fr/ordinateur-securise-pour-enfants/'>Ordinateur sûr pour enfants</a></li><li><a href='/fr/kit-numerique-urgence/'>Kit numérique d&#x27;urgence</a></li><li><a href='/fr/survoler-le-monde-en-3d/'>Survoler le monde en 3D</a></li><li><a href='/fr/wikipedia-sur-une-cle-usb/'>Wikipédia sur une clé USB</a></li><li><a href='/fr/alternatives-a-chatgpt-sans-internet/'>Alternatives à ChatGPT sans internet</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/fr/'>Retour à Offlined</a> · <a href='/fr/nouveautes/'>Nouveautés</a> · <a href='/feed.xml'>RSS</a> · <a href='/fr/presse/'>Presse</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined n'est affilié ni à la Wikimedia Foundation ni à Kiwix.</p>
+</footer>
+</body>
+</html>

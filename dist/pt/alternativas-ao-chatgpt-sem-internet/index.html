@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang='pt'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Alternativas ao ChatGPT sem internet para Windows (gratuitas e privadas) · Offlined</title>
+<meta name='description' content='Que opções há para ter um chat de IA no teu PC sem ligação: Offlined, Ollama, LM Studio, Jan e GPT4All. Para que serve cada uma e que computador precisas.'/>
+<link rel='canonical' href='https://www.offlined.org/pt/alternativas-ao-chatgpt-sem-internet/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/alternativas-a-chatgpt-sin-internet/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/offline-chatgpt-alternatives/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/alternatives-a-chatgpt-sans-internet/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/alternativas-ao-chatgpt-sem-internet/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/chatgpt-alternativen-ohne-internet/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/alternative-a-chatgpt-senza-internet/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/offline-chatgpt-alternatives/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/offline-chatgpt-alternatives/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/offline-chatgpt-alternatives/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/offline-chatgpt-alternatives/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/offline-chatgpt-alternatives/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/pt/alternativas-ao-chatgpt-sem-internet/'/>
+<meta property='og:title' content='Alternativas ao ChatGPT sem internet para Windows (gratuitas e privadas) · Offlined'/>
+<meta property='og:description' content='Que opções há para ter um chat de IA no teu PC sem ligação: Offlined, Ollama, LM Studio, Jan e GPT4All. Para que serve cada uma e que computador precisas.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Alternativas ao ChatGPT sem internet para Windows", "description": "Que opções há para ter um chat de IA no teu PC sem ligação: Offlined, Ollama, LM Studio, Jan e GPT4All. Para que serve cada uma e que computador precisas.", "inLanguage": "pt", "url": "https://www.offlined.org/pt/alternativas-ao-chatgpt-sem-internet/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/pt/"}, {"@type": "ListItem", "position": 2, "name": "Alternativas ao ChatGPT sem internet para Windows", "item": "https://www.offlined.org/pt/alternativas-ao-chatgpt-sem-internet/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qual é a melhor alternativa ao ChatGPT sem internet?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Depende do que precisas. Se queres respostas que possas verificar na Wikipédia, com tudo numa só app, o Offlined. Se queres um servidor de modelos para outras apps, o Ollama. Se queres experimentar muitos modelos, o LM Studio. Se queres open source, o Jan ou o GPT4All.</p>"}}, {"@type": "Question", "name": "Preciso de placa gráfica?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Não. Todas funcionam só com o processador, embora uma placa gráfica as faça responder mais depressa.</p>"}}, {"@type": "Question", "name": "É tão boa como o ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Em tarefas muito complexas, os modelos que cabem num PC ficam atrás. Para explicar, resumir, escrever ou consultar a Wikipédia funcionam muito bem, e as tuas conversas são só tuas.</p>"}}, {"@type": "Question", "name": "Quanto ocupa um modelo?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Entre 2,5 e 15 GB, conforme o tamanho. Os pequenos são os que funcionam melhor num PC normal.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','pt')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/pt/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descarregar o Offlined</a>
+  <details class='langs'><summary>PT ▾</summary><ul><li><a href='/es/alternativas-a-chatgpt-sin-internet/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/offline-chatgpt-alternatives/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/alternatives-a-chatgpt-sans-internet/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/alternativas-ao-chatgpt-sem-internet/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/chatgpt-alternativen-ohne-internet/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/alternative-a-chatgpt-senza-internet/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/offline-chatgpt-alternatives/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/offline-chatgpt-alternatives/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/offline-chatgpt-alternatives/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/offline-chatgpt-alternatives/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/pt/'>Offlined</a> / Guias</nav>
+<h1>Alternativas ao ChatGPT sem internet para Windows</h1>
+
+<p class='lead'>O ChatGPT e outras IA na nuvem precisam de ligação e enviam cada pergunta para o servidor de outra pessoa. Hoje já podes ter um chat de IA que funciona dentro do teu próprio computador, de graça e sem conta. Aqui tens as opções, para quem é cada uma e que PC precisas.</p>
+
+<h2>Antes de escolher: o que esperar de uma IA local</h2>
+<ul>
+  <li><strong>Privacidade total.</strong> A conversa nunca sai do teu PC.</li>
+  <li><strong>Funciona sem internet</strong> depois de descarregares o modelo.</li>
+  <li><strong>Modelos mais pequenos.</strong> Os que cabem num PC normal não chegam aos maiores modelos da nuvem em tarefas muito complexas, mas explicam, resumem e escrevem muito bem.</li>
+  <li><strong>Precisas de RAM.</strong> Pelo menos 8 GB para os modelos pequenos e 16 GB ou mais para os grandes. Não é preciso placa gráfica, embora com uma seja mais rápido.</li>
+</ul>
+
+<h2>As opções mais conhecidas</h2>
+<table>
+<thead><tr><th>App</th><th>Para quem é</th><th>O que a distingue</th></tr></thead>
+<tbody>
+<tr><td><strong>Offlined</strong></td><td>Quem quer a IA junto com a Wikipédia, mapas e um pacote de escritório, tudo sem ligação</td><td>Responde com a Wikipédia que descarregaste e cita os artigos. Só para Windows; gratuito para uso pessoal; não é open source</td></tr>
+<tr><td><strong>Ollama</strong></td><td>Utilizadores técnicos e quem quer ligar outras apps a uma IA local</td><td>Open source, muito popular, funciona como servidor de modelos. Windows, Mac e Linux</td></tr>
+<tr><td><strong>LM Studio</strong></td><td>Quem quer experimentar muitos modelos com uma interface cómoda</td><td>Catálogo de modelos integrado e servidor local. Gratuito, mas não é open source. Windows, Mac e Linux</td></tr>
+<tr><td><strong>Jan</strong></td><td>Quem procura um chat simples e open source</td><td>Uma interface parecida com a do ChatGPT. Windows, Mac e Linux</td></tr>
+<tr><td><strong>GPT4All</strong></td><td>Quem quer conversar com os seus próprios documentos</td><td>Open source, com uma função para fazer perguntas sobre os teus ficheiros. Windows, Mac e Linux</td></tr>
+</tbody>
+</table>
+<p class='note'>Todas são gratuitas para uso pessoal. As condições e as funções mudam com o tempo: consulta o site de cada projeto.</p>
+
+<h2>O que torna o Offlined diferente</h2>
+<p>As outras apps foram feitas para conversar com um modelo: o que respondem vem do que o modelo se lembra ou dos documentos que lhe dás. O Offlined também traz o conhecimento:</p>
+<h3>Responde com a Wikipédia e diz-te de onde</h3>
+<p>A sua IA, o Michael Knowledge, pesquisa na Wikipédia que descarregaste e cita os artigos em que se apoia, para que possas verificar cada dado em vez de confiar às cegas.</p>
+<h3>Tudo junto, sem ligação</h3>
+<p>Na mesma app tens mapas do mundo, um pacote de escritório compatível com o Office, as tuas fotos e livros, e controlo parental. A IA pode usar tudo isso: pesquisar nos teus documentos, consultar o teu calendário ou calcular distâncias no mapa.</p>
+<h3>Feito para pessoas sem conhecimentos técnicos</h3>
+<p>Escolhes um modelo no gestor, o Offlined diz-te se é adequado ao teu PC e descarrega-o. Não há nada para configurar.</p>
+
+<h2>Já usas o Ollama ou o LM Studio?</h2>
+<p>Não tens de escolher. O Offlined pode usar a IA que já tens em vez de carregar a sua, para não descarregares duas vezes o mesmo modelo nem ocupares a RAM a dobrar. Funciona com qualquer servidor compatível com a OpenAI no teu computador ou na tua rede doméstica. Mais informações no <a href='/pt/ia-local-sem-internet/'>guia da IA local</a>.</p>
+
+<h2>Começar com o Offlined</h2>
+<ol class='steps'>
+  <li><strong>Descarrega o Offlined</strong> e descomprime a pasta onde quiseres. Não há nada para instalar.</li>
+  <li><strong>Escolhe um modelo</strong> no gestor de modelos. O recomendado, Qwen 3.5 4B, ocupa 2,7 GB e funciona bem com 8 GB de RAM.</li>
+  <li><strong>Descarrega a Wikipédia</strong> na tua língua para que a IA a possa citar.</li>
+  <li><strong>Desliga-te e pergunta.</strong></li>
+</ol>
+
+
+<h2>Perguntas frequentes</h2>
+<details><summary>Qual é a melhor alternativa ao ChatGPT sem internet?</summary><p>Depende do que precisas. Se queres respostas que possas verificar na Wikipédia, com tudo numa só app, o Offlined. Se queres um servidor de modelos para outras apps, o Ollama. Se queres experimentar muitos modelos, o LM Studio. Se queres open source, o Jan ou o GPT4All.</p></details>
+<details><summary>Preciso de placa gráfica?</summary><p>Não. Todas funcionam só com o processador, embora uma placa gráfica as faça responder mais depressa.</p></details>
+<details><summary>É tão boa como o ChatGPT?</summary><p>Em tarefas muito complexas, os modelos que cabem num PC ficam atrás. Para explicar, resumir, escrever ou consultar a Wikipédia funcionam muito bem, e as tuas conversas são só tuas.</p></details>
+<details><summary>Quanto ocupa um modelo?</summary><p>Entre 2,5 e 15 GB, conforme o tamanho. Os pequenos são os que funcionam melhor num PC normal.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descarregar o Offlined</a><div class='note'>Windows 10/11 · 64 bits · portátil<br/>Também em <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Outros guias</h2><ul><li><a href='/pt/wikipedia-offline/'>Wikipédia offline</a></li><li><a href='/pt/ia-local-sem-internet/'>IA local sem internet</a></li><li><a href='/pt/mapas-offline/'>Mapas offline</a></li><li><a href='/pt/computador-seguro-para-criancas/'>Computador seguro para crianças</a></li><li><a href='/pt/kit-digital-emergencia/'>Kit digital de emergência</a></li><li><a href='/pt/voar-sobre-o-mundo-em-3d/'>Voar sobre o mundo em 3D</a></li><li><a href='/pt/wikipedia-numa-pen-usb/'>A Wikipédia numa pen USB</a></li><li><a href='/pt/kiwix-internet-in-a-box-ou-offlined/'>Kiwix, Internet-in-a-Box ou Offlined</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/pt/'>Voltar ao Offlined</a> · <a href='/pt/novidades/'>Novidades</a> · <a href='/feed.xml'>RSS</a> · <a href='/pt/imprensa/'>Imprensa</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>O Offlined não é afiliado à Wikimedia Foundation nem ao Kiwix.</p>
+</footer>
+</body>
+</html>

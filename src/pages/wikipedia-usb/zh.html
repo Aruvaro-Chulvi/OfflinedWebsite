@@ -1,0 +1,62 @@
+---
+slug: wikipedia-on-a-usb-drive
+title: U 盘里的维基百科：不联网也能在任何电脑上阅读 · Offlined
+description: 如何把整个维基百科复制到 U 盘或移动硬盘，在任何 Windows 电脑上离线阅读：买多大的盘、怎么格式化、详细步骤。
+nav: U 盘里的维基百科
+---
+<h1>U 盘里的维基百科，插上任何电脑就能用</h1>
+
+<p class='lead'>你可以把整个维基百科装进口袋：存在 U 盘或移动硬盘上，带图片、用你的语言。把它插到一台 Windows 电脑上，直接从盘里打开 Offlined，就能离线阅读。电脑上不会安装任何东西。</p>
+
+<h2>你需要准备什么</h2>
+<ul>
+  <li><strong>一个 U 盘或移动硬盘</strong>，空间要装得下你选的维基百科，再加上应用本身约 3 GB（见下表）。</li>
+  <li><strong>exFAT 或 NTFS 格式。</strong>很多 U 盘出厂是 FAT32 格式，存不了超过 4 GB 的文件，而维基百科恰恰是一个很大的文件。</li>
+  <li><strong>一台 64 位 Windows 10 或 11 电脑</strong>用来准备，只在下载时需要联网。</li>
+</ul>
+
+<h2>该买多大的盘？</h2>
+<p>这取决于你想带哪种语言的维基百科。下面是各语言版本的大小：</p>
+{{wiki_sizes}}
+<p>一个简单的原则：选一个比你要存的内容至少大 25% 的盘。比如，带图片的中文维基百科（26 GB）放在 64 GB 的 U 盘上绰绰有余（32 GB 的盘实际可用只有约 29.8 GB，太紧了）；完整的英文维基百科（116 GB）则需要 256 GB 的盘。如果还想带上你所在国家的地图或一个 AI 模型，再加上它们的大小：Offlined 会在下载前告诉你。</p>
+<p class='note'>注意：由于千兆字节的计算方式不同，128 GB 的盘实际可用空间约为 119 GB。</p>
+
+<h2>U 盘还是移动硬盘？</h2>
+<table>
+<thead><tr><th></th><th>普通 U 盘</th><th>USB 3 移动固态硬盘</th></tr></thead>
+<tbody>
+<tr><td>价格</td><td>更便宜</td><td>稍贵一些</td></tr>
+<tr><td>打开条目和搜索</td><td>能用，但感觉慢一些</td><td>几乎和电脑自带的硬盘一样快</td></tr>
+<tr><td>从盘里使用 AI</td><td>加载需要一段时间</td><td>加载很快</td></tr>
+</tbody>
+</table>
+<p>如果只是读维基百科，任何 USB 3 的 U 盘都够用。如果你还经常用 AI 或地图，买一个移动固态硬盘更值得。</p>
+
+<h2>操作步骤</h2>
+<ol class='steps'>
+  <li><strong>把盘格式化为 exFAT</strong>（如果它是 FAT32 的话）。在文件资源管理器中右键点击这个盘 →“格式化”→“文件系统：exFAT”→“开始”。注意：这会清除盘上的所有内容。</li>
+  <li><strong>下载 Offlined</strong>，把文件夹直接解压到盘上。无需安装：应用和它的数据全都留在这个文件夹里。</li>
+  <li><strong>从盘上打开</strong> <code>offlined.exe</code>。如果 Windows 弹出警告，点击“更多信息”，再点击“仍要运行”。</li>
+  <li><strong>下载你的维基百科</strong>：在应用的下载页面中选择。它会保存在盘上的文件夹里。下载可以暂停和继续。</li>
+  <li><strong>带到任何地方。</strong>在任何一台 Windows 电脑上，插上盘，打开 <code>offlined.exe</code>，就能离线阅读。</li>
+</ol>
+<p class='note'>拔下盘之前，请先关闭 Offlined，并使用“安全删除硬件并弹出媒体”，以免损坏文件。</p>
+
+<h2>同一个盘里还能放</h2>
+<ul>
+  <li><strong>离线世界地图</strong>：整个地球、你的国家，或者你自己框选的一块区域。<a href='/zh/offline-maps/'>地图指南</a>。</li>
+  <li><strong>用维基百科回答问题的 AI</strong>，并告诉你每条信息的出处。<a href='/zh/offline-ai/'>本地 AI 指南</a>。</li>
+  <li><strong>其他维基媒体项目</strong>：维基词典、维基导游、维基语录和医学维基百科。</li>
+  <li><strong>你的文档和资料库</strong>：办公软件、照片、音乐和书籍都随身带着。</li>
+</ul>
+
+{{faq}}
+<h2>常见问题</h2>
+<details><summary>会在我使用的电脑上留下安装的东西吗？</summary><p>不会。Offlined 在自己的文件夹里运行，数据也保存在那里。它对电脑的唯一要求是 64 位 Windows 10 或 11。</p></details>
+<details><summary>这个盘能在 Mac 上用吗？</summary><p>Offlined 仅支持 Windows。不过如果把盘格式化为 exFAT，Mac 也能读取它，维基百科文件（.zim）可以用免费的 <a href='https://kiwix.org/'>Kiwix</a> 阅读器打开。</p></details>
+<details><summary>为什么维基百科复制不到盘上？</summary><p>几乎都是因为盘是 FAT32 格式，存不了超过 4 GB 的文件。把它格式化为 exFAT 或 NTFS 后再试一次。</p></details>
+<details><summary>怎么更新？</summary><p>把盘插到一台能上网的电脑上，打开 Offlined，在应用的下载页面中下载最新版本。</p></details>
+<details><summary>需要付费吗？</summary><p>Offlined 个人使用免费。学校、组织和公司需要我们的书面许可：请发邮件至 offlined_os@proton.me。</p></details>
+{{/faq}}
+
+{{download}}

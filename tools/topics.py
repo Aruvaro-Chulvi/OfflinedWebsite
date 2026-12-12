@@ -143,7 +143,8 @@ def load_topics(langs):
     topics = {}
     if not PAGES.exists():
         return topics
-    order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight"]
+    order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight",
+             "wikipedia-usb", "alternativas-chatgpt", "comparativa"]
     dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
                   key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for d in dirs:
@@ -386,10 +387,10 @@ def build_topics(dist, ctx):
 # en contexto: ayudan a Google a ver qué páginas importan y llevan lectores).
 SECTION_GUIDES = {
     "s-who": ["ninos", "emergencias"],
-    "s-modules": ["wikipedia", "mapas", "ia-local"],
-    "s-ai": ["ia-local"],
+    "s-modules": ["wikipedia", "mapas", "ia-local", "wikipedia-usb"],
+    "s-ai": ["ia-local", "alternativas-chatgpt"],
     "s-3d": ["wiki-flight", "mapas"],
-    "s-edu": ["wikipedia"],
+    "s-edu": ["wikipedia", "comparativa"],
     "s-parental": ["ninos"],
 }
 

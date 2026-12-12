@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>La Wikipedia en un USB: cómo llevarla a cualquier PC sin internet · Offlined</title>
+<meta name='description' content='Cómo copiar la Wikipedia entera a un USB o disco externo y leerla en cualquier PC con Windows sin conexión: qué tamaño de USB elegir, cómo formatearlo y paso a paso.'/>
+<link rel='canonical' href='https://www.offlined.org/es/wikipedia-en-un-usb/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/wikipedia-en-un-usb/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/wikipedia-on-a-usb-drive/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/wikipedia-sur-une-cle-usb/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/wikipedia-numa-pen-usb/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/wikipedia-auf-einem-usb-stick/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/wikipedia-su-una-chiavetta-usb/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/wikipedia-on-a-usb-drive/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/wikipedia-on-a-usb-drive/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/wikipedia-on-a-usb-drive/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/wikipedia-on-a-usb-drive/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/wikipedia-on-a-usb-drive/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/es/wikipedia-en-un-usb/'/>
+<meta property='og:title' content='La Wikipedia en un USB: cómo llevarla a cualquier PC sin internet · Offlined'/>
+<meta property='og:description' content='Cómo copiar la Wikipedia entera a un USB o disco externo y leerla en cualquier PC con Windows sin conexión: qué tamaño de USB elegir, cómo formatearlo y paso a paso.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "La Wikipedia en un USB, lista para cualquier PC", "description": "Cómo copiar la Wikipedia entera a un USB o disco externo y leerla en cualquier PC con Windows sin conexión: qué tamaño de USB elegir, cómo formatearlo y paso a paso.", "inLanguage": "es", "url": "https://www.offlined.org/es/wikipedia-en-un-usb/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/es/"}, {"@type": "ListItem", "position": 2, "name": "La Wikipedia en un USB, lista para cualquier PC", "item": "https://www.offlined.org/es/wikipedia-en-un-usb/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Deja algo instalado en el PC donde lo uso?", "acceptedAnswer": {"@type": "Answer", "text": "<p>No. Offlined funciona desde su carpeta y guarda ahí sus datos. Lo único que necesita del PC es Windows 10 u 11 de 64 bits.</p>"}}, {"@type": "Question", "name": "¿Puedo usar el USB en un Mac?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined es solo para Windows. Pero si formateas el USB en exFAT, el Mac puede leerlo, y el archivo de la Wikipedia (un .zim) se abre con el lector gratuito de <a href='https://kiwix.org/'>Kiwix</a>.</p>"}}, {"@type": "Question", "name": "¿Por qué no me deja copiar la Wikipedia al USB?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Casi siempre es porque el USB está en FAT32, que no admite archivos de más de 4 GB. Formatéalo en exFAT o NTFS y vuelve a probar.</p>"}}, {"@type": "Question", "name": "¿Cómo la pongo al día?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Conecta el USB a un PC con internet, abre Offlined y descarga la versión más reciente desde las descargas de la app.</p>"}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Offlined es gratis para uso personal. Colegios, organizaciones y empresas necesitan nuestro permiso por escrito: escríbenos a offlined_os@proton.me.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','es')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/es/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descargar Offlined</a>
+  <details class='langs'><summary>ES ▾</summary><ul><li><a href='/es/wikipedia-en-un-usb/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/wikipedia-on-a-usb-drive/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/wikipedia-sur-une-cle-usb/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/wikipedia-numa-pen-usb/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/wikipedia-auf-einem-usb-stick/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/wikipedia-su-una-chiavetta-usb/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/wikipedia-on-a-usb-drive/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/wikipedia-on-a-usb-drive/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/wikipedia-on-a-usb-drive/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/wikipedia-on-a-usb-drive/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/es/'>Offlined</a> / Guías</nav>
+<h1>La Wikipedia en un USB, lista para cualquier PC</h1>
+
+<p class='lead'>Puedes llevar la Wikipedia entera en el bolsillo: en un pendrive o en un disco externo, con imágenes y en tu idioma. Lo conectas a un PC con Windows, abres Offlined desde el propio USB y lees sin conexión. No se instala nada en el ordenador.</p>
+
+<h2>Qué necesitas</h2>
+<ul>
+  <li><strong>Un USB o disco externo</strong> con espacio para la Wikipedia que elijas y unos 3 GB más para la app (mira la tabla de abajo).</li>
+  <li><strong>Formato exFAT o NTFS.</strong> Muchos pendrives vienen en FAT32, que no admite archivos de más de 4 GB, y la Wikipedia es un solo archivo grande.</li>
+  <li><strong>Un PC con Windows 10 u 11 de 64 bits</strong> donde prepararlo, con internet solo para las descargas.</li>
+</ul>
+
+<h2>¿De qué tamaño lo compro?</h2>
+<p>Depende de la Wikipedia que quieras llevar. Estos son los tamaños de cada idioma:</p>
+<table><thead><tr><th>Idioma</th><th>Completa, con imágenes</th><th>Sin imágenes</th><th>Mini (resúmenes)</th></tr></thead><tbody><tr><td>English</td><td class='n'>116 GB</td><td class='n'>43 GB</td><td class='n'>14 GB</td></tr><tr class='me'><td>Español</td><td class='n'>38 GB</td><td class='n'>9 GB</td><td class='n'>3 GB</td></tr><tr><td>Français</td><td class='n'>54 GB</td><td class='n'>11 GB</td><td class='n'>4 GB</td></tr><tr><td>Português</td><td class='n'>17 GB</td><td class='n'>5 GB</td><td class='n'>2 GB</td></tr><tr><td>Italiano</td><td class='n'>28 GB</td><td class='n'>8,3 GB</td><td class='n'>2 GB</td></tr><tr><td>Deutsch</td><td class='n'>49 GB</td><td class='n'>14 GB</td><td class='n'>4 GB</td></tr><tr><td>中文</td><td class='n'>26 GB</td><td class='n'>12 GB</td><td class='n'>2 GB</td></tr><tr><td>हिन्दी</td><td class='n'>2 GB</td><td class='n'>0,79 GB</td><td class='n'>0,5 GB</td></tr><tr><td>العربية</td><td class='n'>18 GB</td><td class='n'>7,5 GB</td><td class='n'>1,5 GB</td></tr><tr><td>Русский</td><td class='n'>38 GB</td><td class='n'>14 GB</td><td class='n'>4 GB</td></tr></tbody></table>
+<p>Una regla sencilla: elige un USB que tenga al menos un 25 % más que lo que vas a guardar. Por ejemplo, la Wikipedia en español con imágenes (38 GB) cabe bien en uno de 64 GB, y la inglesa completa (116 GB) en uno de 256 GB. Si además quieres los mapas de tu país o un modelo de IA, suma su tamaño: Offlined te lo dice antes de descargar.</p>
+<p class='note'>Ojo: un USB de 128 GB tiene en realidad unos 119 GB utilizables, por cómo se cuentan los gigas.</p>
+
+<h2>Pendrive o disco externo</h2>
+<table>
+<thead><tr><th></th><th>Pendrive normal</th><th>SSD externo USB 3</th></tr></thead>
+<tbody>
+<tr><td>Precio</td><td>Más barato</td><td>Algo más caro</td></tr>
+<tr><td>Abrir artículos y buscar</td><td>Va bien, pero se nota más lento</td><td>Casi como el disco del PC</td></tr>
+<tr><td>Usar la IA desde el USB</td><td>Tarda bastante en cargar</td><td>Carga rápido</td></tr>
+</tbody>
+</table>
+<p>Para leer la Wikipedia, cualquier pendrive USB 3 sirve. Si vas a usar también la IA o los mapas a menudo, merece la pena un SSD externo.</p>
+
+<h2>Paso a paso</h2>
+<ol class='steps'>
+  <li><strong>Formatea el USB en exFAT</strong> si viene en FAT32. En el Explorador de archivos, clic derecho sobre el USB → «Formatear» → «Sistema de archivos: exFAT» → «Iniciar». Cuidado: borra todo lo que tenga.</li>
+  <li><strong>Descarga Offlined</strong> y descomprime la carpeta directamente en el USB. No se instala: todo, la app y sus datos, queda dentro de esa carpeta.</li>
+  <li><strong>Ábrelo desde el USB</strong> con <code>offlined.exe</code>. Si Windows avisa, pulsa «Más información» y «Ejecutar de todas formas».</li>
+  <li><strong>Descarga tu Wikipedia</strong> en las descargas de la app. Se guarda dentro de la carpeta del USB. Puedes pausar y reanudar.</li>
+  <li><strong>Llévalo a donde quieras.</strong> En cualquier PC con Windows, conecta el USB, abre <code>offlined.exe</code> y lee sin conexión.</li>
+</ol>
+<p class='note'>Antes de desconectar el USB, cierra Offlined y usa «Quitar hardware de forma segura». Así no se estropea ningún archivo.</p>
+
+<h2>Y además, en el mismo USB</h2>
+<ul>
+  <li><strong>Mapas del mundo sin conexión</strong>: el planeta entero, tu país o solo la zona que dibujes. <a href='/es/mapas-sin-conexion/'>Guía de mapas</a>.</li>
+  <li><strong>Una IA que responde con la Wikipedia</strong> y te dice de dónde saca cada dato. <a href='/es/ia-local-sin-internet/'>Guía de la IA local</a>.</li>
+  <li><strong>Otros proyectos de Wikimedia</strong>: Wikcionario, Wikiviajes, Wikiquote y una Wikipedia de medicina.</li>
+  <li><strong>Tus documentos y tu biblioteca</strong>: la oficina, las fotos, la música y los libros viajan contigo.</li>
+</ul>
+
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Deja algo instalado en el PC donde lo uso?</summary><p>No. Offlined funciona desde su carpeta y guarda ahí sus datos. Lo único que necesita del PC es Windows 10 u 11 de 64 bits.</p></details>
+<details><summary>¿Puedo usar el USB en un Mac?</summary><p>Offlined es solo para Windows. Pero si formateas el USB en exFAT, el Mac puede leerlo, y el archivo de la Wikipedia (un .zim) se abre con el lector gratuito de <a href='https://kiwix.org/'>Kiwix</a>.</p></details>
+<details><summary>¿Por qué no me deja copiar la Wikipedia al USB?</summary><p>Casi siempre es porque el USB está en FAT32, que no admite archivos de más de 4 GB. Formatéalo en exFAT o NTFS y vuelve a probar.</p></details>
+<details><summary>¿Cómo la pongo al día?</summary><p>Conecta el USB a un PC con internet, abre Offlined y descarga la versión más reciente desde las descargas de la app.</p></details>
+<details><summary>¿Cuánto cuesta?</summary><p>Offlined es gratis para uso personal. Colegios, organizaciones y empresas necesitan nuestro permiso por escrito: escríbenos a offlined_os@proton.me.</p></details>
+
+
+<div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descargar Offlined</a><div class='note'>Windows 10/11 · 64 bits · portable<br/>También en <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
+
+<nav class='more box'><h2 style='margin-top:0'>Otras guías</h2><ul><li><a href='/es/wikipedia-sin-conexion/'>Wikipedia sin conexión</a></li><li><a href='/es/ia-local-sin-internet/'>IA local sin internet</a></li><li><a href='/es/mapas-sin-conexion/'>Mapas sin conexión</a></li><li><a href='/es/ordenador-seguro-para-ninos/'>Ordenador seguro para niños</a></li><li><a href='/es/kit-digital-emergencias/'>Kit digital para emergencias</a></li><li><a href='/es/vuela-sobre-el-mundo-en-3d/'>Vuela sobre el mundo en 3D</a></li><li><a href='/es/alternativas-a-chatgpt-sin-internet/'>Alternativas a ChatGPT sin internet</a></li><li><a href='/es/kiwix-internet-in-a-box-offlined/'>Kiwix, Internet-in-a-Box u Offlined</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/es/'>Volver a Offlined</a> · <a href='/es/novedades/'>Novedades</a> · <a href='/feed.xml'>RSS</a> · <a href='/es/prensa/'>Prensa</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined no está afiliado a la Fundación Wikimedia ni a Kiwix.</p>
+</footer>
+</body>
+</html>

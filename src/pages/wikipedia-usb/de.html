@@ -1,0 +1,62 @@
+---
+slug: wikipedia-auf-einem-usb-stick
+title: Wikipedia auf einem USB-Stick: an jedem PC ohne Internet lesen · Offlined
+description: So kopierst du die ganze Wikipedia auf einen USB-Stick oder eine externe Festplatte und liest sie offline an jedem Windows-PC: Größe, Formatierung, Schritte.
+nav: Wikipedia auf einem USB-Stick
+---
+<h1>Wikipedia auf einem USB-Stick, bereit für jeden PC</h1>
+
+<p class='lead'>Du kannst die ganze Wikipedia in der Hosentasche tragen: auf einem USB-Stick oder einer externen Festplatte, mit Bildern und in deiner Sprache. Steck ihn an einen Windows-PC, öffne Offlined direkt vom Stick und lies offline. Auf dem Computer wird nichts installiert.</p>
+
+<h2>Was du brauchst</h2>
+<ul>
+  <li><strong>Einen USB-Stick oder eine externe Festplatte</strong> mit Platz für die Wikipedia, die du auswählst, plus etwa 3 GB für die App (siehe Tabelle unten).</li>
+  <li><strong>Dateisystem exFAT oder NTFS.</strong> Viele USB-Sticks sind mit FAT32 formatiert, und das kann keine Dateien über 4 GB speichern. Die Wikipedia ist aber eine einzige große Datei.</li>
+  <li><strong>Einen PC mit Windows 10 oder 11, 64 Bit</strong>, um alles vorzubereiten, mit Internet nur für die Downloads.</li>
+</ul>
+
+<h2>Wie groß sollte der Stick sein?</h2>
+<p>Das hängt davon ab, welche Wikipedia du mitnehmen willst. Das sind die Größen je Sprache:</p>
+{{wiki_sizes}}
+<p>Eine einfache Faustregel: Nimm ein Laufwerk mit mindestens 25 % mehr Platz als das, was du speichern willst. Die deutsche Wikipedia mit Bildern (49 GB) passt zum Beispiel gut auf einen Stick mit 128 GB; einer mit 64 GB hat nur etwa 59 GB nutzbaren Platz, das wird zu knapp. Die vollständige englische (116 GB) passt auf ein Laufwerk mit 256 GB. Wenn du auch die Karten deines Landes oder ein KI-Modell willst, rechne deren Größe dazu: Offlined zeigt sie dir vor dem Download an.</p>
+<p class='note'>Gut zu wissen: Ein Laufwerk mit 128 GB hat in Wirklichkeit nur etwa 119 GB nutzbaren Platz, weil Gigabytes unterschiedlich gezählt werden.</p>
+
+<h2>USB-Stick oder externe Festplatte?</h2>
+<table>
+<thead><tr><th></th><th>Normaler USB-Stick</th><th>Externe USB-3-SSD</th></tr></thead>
+<tbody>
+<tr><td>Preis</td><td>Günstiger</td><td>Etwas teurer</td></tr>
+<tr><td>Artikel öffnen und suchen</td><td>Klappt, fühlt sich aber langsamer an</td><td>Fast wie die Festplatte im PC</td></tr>
+<tr><td>Die KI vom Laufwerk aus nutzen</td><td>Braucht eine ganze Weile zum Laden</td><td>Lädt schnell</td></tr>
+</tbody>
+</table>
+<p>Zum Lesen der Wikipedia reicht jeder USB-3-Stick. Wenn du auch die KI oder die Karten oft nutzt, lohnt sich eine externe SSD.</p>
+
+<h2>Schritt für Schritt</h2>
+<ol class='steps'>
+  <li><strong>Formatiere das Laufwerk mit exFAT</strong>, falls es FAT32 hat. Im Datei-Explorer: Rechtsklick auf das Laufwerk → „Formatieren“ → „Dateisystem: exFAT“ → „Starten“. Vorsicht: Dabei wird alles darauf gelöscht.</li>
+  <li><strong>Lade Offlined herunter</strong> und entpacke den Ordner direkt auf das Laufwerk. Nichts zu installieren: Alles, die App und ihre Daten, bleibt in diesem Ordner.</li>
+  <li><strong>Öffne es vom Laufwerk aus</strong> mit <code>offlined.exe</code>. Wenn Windows eine Warnung zeigt, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.</li>
+  <li><strong>Lade deine Wikipedia herunter</strong> über die Downloads der App. Sie wird im Ordner auf dem Laufwerk gespeichert. Du kannst den Download pausieren und fortsetzen.</li>
+  <li><strong>Nimm es überallhin mit.</strong> Steck das Laufwerk an einen beliebigen Windows-PC, öffne <code>offlined.exe</code> und lies offline.</li>
+</ol>
+<p class='note'>Bevor du das Laufwerk abziehst, schließe Offlined und nutze „Hardware sicher entfernen“. So wird keine Datei beschädigt.</p>
+
+<h2>Und außerdem, auf demselben Laufwerk</h2>
+<ul>
+  <li><strong>Offline-Weltkarten</strong>: der ganze Planet, dein Land oder nur ein Gebiet, das du einzeichnest. <a href='/de/offline-karten/'>Anleitung zu den Karten</a>.</li>
+  <li><strong>Eine KI, die mit Wikipedia antwortet</strong> und dir zeigt, woher jede Angabe stammt. <a href='/de/lokale-ki-ohne-internet/'>Anleitung zur lokalen KI</a>.</li>
+  <li><strong>Weitere Wikimedia-Projekte</strong>: Wiktionary, Wikivoyage, Wikiquote und eine medizinische Wikipedia.</li>
+  <li><strong>Deine Dokumente und deine Sammlung</strong>: Office-Suite, Fotos, Musik und Bücher reisen mit dir.</li>
+</ul>
+
+{{faq}}
+<h2>Häufige Fragen</h2>
+<details><summary>Bleibt etwas auf dem PC installiert, an dem ich es nutze?</summary><p>Nein. Offlined läuft aus seinem Ordner und speichert seine Daten dort. Vom PC braucht es nur Windows 10 oder 11, 64 Bit.</p></details>
+<details><summary>Kann ich das Laufwerk an einem Mac nutzen?</summary><p>Offlined gibt es nur für Windows. Wenn du das Laufwerk aber mit exFAT formatierst, kann ein Mac es lesen, und die Wikipedia-Datei (eine .zim-Datei) lässt sich mit dem kostenlosen Reader von <a href='https://kiwix.org/'>Kiwix</a> öffnen.</p></details>
+<details><summary>Warum kann ich die Wikipedia nicht auf das Laufwerk kopieren?</summary><p>Fast immer, weil das Laufwerk FAT32 hat, und das kann keine Dateien über 4 GB speichern. Formatiere es mit exFAT oder NTFS und versuch es noch einmal.</p></details>
+<details><summary>Wie bringe ich sie auf den neuesten Stand?</summary><p>Steck das Laufwerk an einen PC mit Internet, öffne Offlined und lade die aktuelle Version über die Downloads der App herunter.</p></details>
+<details><summary>Was kostet es?</summary><p>Offlined ist für die private Nutzung kostenlos. Schulen, Organisationen und Unternehmen brauchen unsere schriftliche Erlaubnis: offlined_os@proton.me.</p></details>
+{{/faq}}
+
+{{download}}

@@ -1,0 +1,57 @@
+---
+slug: kiwix-vs-internet-in-a-box-vs-offlined
+title: Kiwix、Internet-in-a-Box 还是 Offlined：离线维基百科怎么选 · Offlined
+description: 坦诚比较三种离线使用维基百科等内容的方式：Kiwix、Internet-in-a-Box 和 Offlined。各自适合谁、有什么区别。
+nav: Kiwix、Internet-in-a-Box 还是 Offlined
+---
+<h1>Kiwix、Internet-in-a-Box 还是 Offlined：哪个适合你</h1>
+
+<p class='lead'>离线使用维基百科和其他内容的方式有好几种，它们之间的竞争其实没有看上去那么激烈：它们解决的是不同的问题。下面坦诚地介绍每一个最擅长什么，帮你选出最合适的。顺便说一句，Offlined 是我们做的。</p>
+
+<h2>简单来说</h2>
+<ul>
+  <li><strong>Kiwix</strong>：如果你想在手机、Mac 或 Linux 上离线阅读维基百科，或者只需要一个好用的阅读器。</li>
+  <li><strong>Internet-in-a-Box</strong>：如果你想通过 Wi-Fi 同时为很多人提供离线内容，比如在学校、图书馆或卫生中心。</li>
+  <li><strong>Offlined</strong>：如果你用的是 Windows 电脑，除了维基百科，还想在一个应用里拥有地图、会引用维基百科的 AI、办公软件和家长控制。</li>
+</ul>
+
+<h2>对比</h2>
+<table>
+<thead><tr><th></th><th>Kiwix</th><th>Internet-in-a-Box</th><th>Offlined</th></tr></thead>
+<tbody>
+<tr><td>它是什么</td><td>ZIM 文件（维基百科等）阅读器</td><td>通过 Wi-Fi 共享内容的服务器</td><td>适用于一台电脑的一体化应用</td></tr>
+<tr><td>在哪里运行</td><td>Windows、Mac、Linux、Android 和 iOS</td><td>Raspberry Pi 或 Linux 电脑</td><td>Windows 10 和 11（64 位）</td></tr>
+<tr><td>供多少人使用</td><td>每人用自己的设备</td><td>很多人同时用，通过各自的浏览器</td><td>使用这台电脑的人（支持多个用户档案）</td></tr>
+<tr><td>维基百科和维基媒体项目</td><td>有，还有成千上万的其他文件</td><td>有，通过 Kiwix</td><td>有，使用 Kiwix 的文件</td></tr>
+<tr><td>离线地图</td><td>没有</td><td>有</td><td>有，覆盖全世界</td></tr>
+<tr><td>课程</td><td>目录中有一些</td><td>有（Kolibri 等）</td><td>WikiAula（1 至 12 年级）</td></tr>
+<tr><td>本地 AI</td><td>没有</td><td>未内置</td><td>有，会引用维基百科</td></tr>
+<tr><td>办公、照片、音乐</td><td>没有</td><td>没有</td><td>有</td></tr>
+<tr><td>家长控制</td><td>没有</td><td>没有</td><td>有，每个孩子一个档案</td></tr>
+<tr><td>安装设置</td><td>非常简单</td><td>需要一定的技术知识</td><td>简单：解压后直接打开</td></tr>
+<tr><td>许可</td><td>开源且免费</td><td>开源且免费</td><td>个人使用免费；不是开源软件</td></tr>
+</tbody>
+</table>
+<p class='note'>以上为 2026 年 12 月的情况。各项目都在不断发展：详情请查看它们的官网。</p>
+
+<h2>Kiwix：标杆级阅读器</h2>
+<p><a href='https://kiwix.org/'>Kiwix</a> 把维基百科和成千上万的其他网站（维基词典、Stack Exchange、古登堡计划的图书、TED 演讲……）打包成 ZIM 文件，并为几乎所有设备提供免费阅读器。它是其他一切的基础：Internet-in-a-Box 和 Offlined 用的都是它的文件。如果你只想阅读，或者需要在手机上使用，它是最简单的选择。</p>
+
+<h2>Internet-in-a-Box：给很多人用的本地“互联网”</h2>
+<p><a href='https://internet-in-a-box.org/'>Internet-in-a-Box</a> 能把一台 Raspberry Pi 或 Linux 电脑变成一个带有自己 Wi-Fi 网络的小型服务器。任何连上来的人都可以在浏览器里打开维基百科、地图、课程和图书，无需联网。它非常适合学校、图书馆、诊所或没有网络的社区，不过搭建起来需要一定的技术底子。</p>
+
+<h2>Offlined：一切都在一台 Windows 电脑上</h2>
+<p>Offlined 的维基百科用的同样是 Kiwix 的文件，并加上了没有网络时日常需要的东西：带图层的世界地图、引用条目作答的 AI、WikiAula 课程、兼容 Office 的办公软件、你的照片、音乐和书籍库，以及为每个孩子单独设置档案的家长控制。它可以从一个文件夹或 U 盘运行，无需安装。相应地，它仅支持 Windows，也不是开源软件。</p>
+
+<h2>可以搭配使用吗？</h2>
+<p>当然可以，这也是最自然的做法。用 Offlined 下载的维基百科文件就是普通的 ZIM 文件：你可以把它们复制到手机上，用 Kiwix 打开。如果你已经有 Kiwix 的 ZIM 文件，Offlined 也可以直接使用。</p>
+
+{{faq}}
+<h2>常见问题</h2>
+<details><summary>Offlined 是 Kiwix 的复制品吗？</summary><p>不是。Offlined 使用 Kiwix 的 ZIM 文件和服务器来提供维基百科，我们对此心怀感激，并在应用中注明了出处。其他所有功能（地图、AI、办公、课程、家长控制）都是我们自己开发的。</p></details>
+<details><summary>哪个最适合学校？</summary><p>如果你希望很多学生用自己的设备同时连接，选 Internet-in-a-Box。如果学校有 Windows 电脑，想在每台电脑上使用课程、AI 和家长控制，选 Offlined；这种情况下请联系我们，因为学校需要我们的书面许可。</p></details>
+<details><summary>Offlined 能在手机上用吗？</summary><p>不能，它仅支持 Windows。在手机上，请用 Kiwix 打开同样的维基百科文件。</p></details>
+<details><summary>它们各需要多少钱？</summary><p>三个都是免费的。Kiwix 和 Internet-in-a-Box 是开源软件；Offlined 个人使用免费。</p></details>
+{{/faq}}
+
+{{download}}

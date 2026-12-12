@@ -1,0 +1,62 @@
+---
+slug: wikipedia-on-a-usb-drive
+title: Wikipedia on a USB drive: take it to any PC without internet · Offlined
+description: How to copy the whole of Wikipedia to a USB stick or external drive and read it on any Windows PC offline: which drive size to buy, how to format it, step by step.
+nav: Wikipedia on a USB drive
+---
+<h1>Wikipedia on a USB drive, ready for any PC</h1>
+
+<p class='lead'>You can carry the whole of Wikipedia in your pocket: on a USB stick or an external drive, with images and in your language. Plug it into a Windows PC, open Offlined from the drive itself and read offline. Nothing gets installed on the computer.</p>
+
+<h2>What you need</h2>
+<ul>
+  <li><strong>A USB stick or external drive</strong> with room for the Wikipedia you choose, plus about 3 GB for the app (see the table below).</li>
+  <li><strong>exFAT or NTFS format.</strong> Many USB sticks come formatted as FAT32, which can't hold files larger than 4 GB, and Wikipedia is one big file.</li>
+  <li><strong>A Windows 10 or 11 (64-bit) PC</strong> to set it up, with internet only for the downloads.</li>
+</ul>
+
+<h2>What size should I buy?</h2>
+<p>It depends on which Wikipedia you want to carry. These are the sizes for each language:</p>
+{{wiki_sizes}}
+<p>A simple rule: pick a drive with at least 25% more space than what you'll store. For example, Spanish Wikipedia with images (38 GB) fits comfortably on a 64 GB stick, and the full English one (116 GB) on a 256 GB drive. If you also want your country's maps or an AI model, add their size: Offlined tells you before downloading.</p>
+<p class='note'>Note: a 128 GB drive actually has about 119 GB of usable space, because of how gigabytes are counted.</p>
+
+<h2>USB stick or external drive?</h2>
+<table>
+<thead><tr><th></th><th>Regular USB stick</th><th>External USB 3 SSD</th></tr></thead>
+<tbody>
+<tr><td>Price</td><td>Cheaper</td><td>A bit more expensive</td></tr>
+<tr><td>Opening articles and searching</td><td>Works, but feels slower</td><td>Almost like the PC's own drive</td></tr>
+<tr><td>Using the AI from the drive</td><td>Takes a while to load</td><td>Loads quickly</td></tr>
+</tbody>
+</table>
+<p>For reading Wikipedia, any USB 3 stick will do. If you'll often use the AI or the maps too, an external SSD is worth it.</p>
+
+<h2>Step by step</h2>
+<ol class='steps'>
+  <li><strong>Format the drive as exFAT</strong> if it comes as FAT32. In File Explorer, right-click the drive → "Format" → "File system: exFAT" → "Start". Careful: this erases everything on it.</li>
+  <li><strong>Download Offlined</strong> and unzip the folder straight onto the drive. There's no installation: everything, the app and its data, stays inside that folder.</li>
+  <li><strong>Open it from the drive</strong> with <code>offlined.exe</code>. If Windows shows a warning, click "More info" and "Run anyway".</li>
+  <li><strong>Download your Wikipedia</strong> from the app's downloads. It's saved inside the folder on the drive. You can pause and resume.</li>
+  <li><strong>Take it anywhere.</strong> On any Windows PC, plug in the drive, open <code>offlined.exe</code> and read offline.</li>
+</ol>
+<p class='note'>Before unplugging the drive, close Offlined and use "Safely Remove Hardware", so no file gets damaged.</p>
+
+<h2>And on the same drive</h2>
+<ul>
+  <li><strong>Offline world maps</strong>: the whole planet, your country or just an area you draw. <a href='/en/offline-maps/'>Maps guide</a>.</li>
+  <li><strong>An AI that answers from Wikipedia</strong> and shows where each fact comes from. <a href='/en/offline-ai/'>Local AI guide</a>.</li>
+  <li><strong>Other Wikimedia projects</strong>: Wiktionary, Wikivoyage, Wikiquote and a medical Wikipedia.</li>
+  <li><strong>Your documents and your library</strong>: the office suite, photos, music and books travel with you.</li>
+</ul>
+
+{{faq}}
+<h2>Frequently asked questions</h2>
+<details><summary>Does it leave anything installed on the PC I use it on?</summary><p>No. Offlined runs from its folder and keeps its data there. All it needs from the PC is Windows 10 or 11, 64-bit.</p></details>
+<details><summary>Can I use the drive on a Mac?</summary><p>Offlined is Windows-only. But if you format the drive as exFAT, a Mac can read it, and the Wikipedia file (a .zim) opens in the free <a href='https://kiwix.org/'>Kiwix</a> reader.</p></details>
+<details><summary>Why can't I copy Wikipedia to the drive?</summary><p>Almost always because the drive is FAT32, which can't hold files over 4 GB. Format it as exFAT or NTFS and try again.</p></details>
+<details><summary>How do I update it?</summary><p>Plug the drive into a PC with internet, open Offlined and download the latest version from the app's downloads.</p></details>
+<details><summary>How much does it cost?</summary><p>Offlined is free for personal use. Schools, organisations and companies need our written permission: write to offlined_os@proton.me.</p></details>
+{{/faq}}
+
+{{download}}
