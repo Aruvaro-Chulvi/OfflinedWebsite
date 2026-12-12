@@ -8,7 +8,7 @@ Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Do
 
 - Wikipedia and other Wikimedia projects offline, read from Kiwix ZIM files (from 2 to 116 GB depending on the language, with images).
 - A local conversational AI ("Michael Knowledge") that runs on your own PC: it cites Wikipedia articles, has a "Think" mode, understands images and can use your documents. AI models take 2.5–15 GB. At least 8 GB of RAM for small models, 16 GB or more for large ones; no graphics card needed (NVIDIA or Vulkan makes it faster).
-- World maps offline (whole world about 110 GB, a single country 0.3–7 GB), sky and universe, seas and oceans.
+- World maps offline (whole world about 131 GB, a single country 0.3–7 GB), sky and universe, seas and oceans.
 - Wiki Flight (fly over the real world in 3D) and Wiki Submarine (dive to real shipwrecks).
 - WikiAula (courses for learning as a family) and WikiTrees (26 knowledge trees, more than 35,000 topics linked to Wikipedia).
 - Parental controls with one profile per child and an age-adapted AI.
