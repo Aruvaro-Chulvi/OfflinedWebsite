@@ -31,6 +31,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import topics as topics_mod  # noqa: E402
 import news as news_mod  # noqa: E402
+import press as press_mod  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "index.blogger.html"
@@ -435,6 +436,9 @@ def main():
         tctx["news_slugs"] = dict(news_mod.SLUG)
     for l in LANGS:
         topics_mod.UI[l]["news"] = news_mod.T[l]["nav"]
+    tctx["press_slugs"] = {l: m["slug"] for l, (m, b) in press_mod.load(LANGS, topics_mod.parse).items()}
+    for l, sl in tctx["press_slugs"].items():
+        topics_mod.UI[l]["press"] = press_mod.load([l], topics_mod.parse)[l][0]["nav"]
 
     print("3/5 Generando páginas por idioma...")
     if DIST.exists():
@@ -445,7 +449,8 @@ def main():
     for l in LANGS:
         (DIST / l).mkdir()
         page = build_page(l, head_top, blocks[l], rest,
-                          topics_mod.footer_links(l, tctx["topics"], (tctx.get("news_slugs") or {}).get(l)),
+                          topics_mod.footer_links(l, tctx["topics"], (tctx.get("news_slugs") or {}).get(l),
+                                                  tctx["press_slugs"].get(l)),
                           tctx["topics"])
         if "<b:" in page or "data:blog" in page:
             fail(f"quedan etiquetas de Blogger en /{l}/")
@@ -462,6 +467,10 @@ def main():
         news_mod.write_feed(DIST, releases, SITE)
         groups.append(news_mod.build_news(DIST, releases, tctx, topics_mod))
         print(f"  Novedades, feed.xml y version.json (última: {releases[0]['tag']})")
+    pg = press_mod.build_press(DIST, tctx, topics_mod, releases)
+    if pg:
+        groups.append(pg)
+        print(f"  Kit de prensa en {len(pg)} idiomas")
     print(f"  {sum(len(g) for g in groups)} páginas de guías ({len(groups)} temas)")
     (DIST / "sitemap.xml").write_text(sitemap(groups), encoding="utf-8")
     (DIST / "robots.txt").write_text(ROBOTS, encoding="utf-8")

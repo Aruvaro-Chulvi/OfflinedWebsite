@@ -1200,4 +1200,154 @@
     <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/news/'/>
     <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/news/'/>
   </url>
+  <url>
+    <loc>https://www.offlined.org/es/prensa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/en/press/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/fr/presse/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/pt/imprensa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/de/presse/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/it/stampa/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/zh/press/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/hi/press/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/ar/press/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
+  <url>
+    <loc>https://www.offlined.org/ru/press/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel='alternate' hreflang='es' href='https://www.offlined.org/es/prensa/'/>
+    <xhtml:link rel='alternate' hreflang='en' href='https://www.offlined.org/en/press/'/>
+    <xhtml:link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/presse/'/>
+    <xhtml:link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/imprensa/'/>
+    <xhtml:link rel='alternate' hreflang='de' href='https://www.offlined.org/de/presse/'/>
+    <xhtml:link rel='alternate' hreflang='it' href='https://www.offlined.org/it/stampa/'/>
+    <xhtml:link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/press/'/>
+    <xhtml:link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/press/'/>
+    <xhtml:link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/press/'/>
+    <xhtml:link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/press/'/>
+    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/press/'/>
+  </url>
 </urlset>

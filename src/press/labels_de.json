@@ -1,0 +1,35 @@
+{
+ "facts": [
+  "Name",
+  "Version",
+  "Plattform",
+  "Downloadgröße",
+  "Preis",
+  "Sprachen",
+  "Macher",
+  "Website",
+  "Download",
+  "Kontakt"
+ ],
+ "price": "Kostenlos für den privaten Gebrauch (Schulen und Unternehmen mit Genehmigung)",
+ "portable": "Windows 10 und 11 (64 Bit), portabel",
+ "langs": "10: Englisch, Spanisch, Französisch, Portugiesisch, Deutsch, Italienisch, Chinesisch, Hindi, Arabisch und Russisch",
+ "dl": "Herunterladen",
+ "zip": "Ganze Pressemappe herunterladen (ZIP)",
+ "video": "Vorstellungsvideo (YouTube, 2:47)",
+ "caps": {
+  "logo": "Logo (300 × 300 px, PNG)",
+  "icon": "Symbol (64 × 64 px, PNG)",
+  "gif": "Animiertes GIF (1200 × 800)",
+  "wiki-flight": "Wiki Flight über Madrid",
+  "home": "Startbildschirm",
+  "ai-citations": "Die KI zitiert Wikipedia-Artikel",
+  "wikipedia": "Offline-Wikipedia",
+  "wikitrees": "WikiBäume: Wikipedia nach Themen",
+  "sky": "Planetarium",
+  "wikialbum": "Mein WikiAlbum",
+  "parental-control": "Kindersicherung",
+  "office": "Tabelle in der Office-Suite",
+  "maps-photos": "Deine Fotos auf der Karte"
+ }
+}

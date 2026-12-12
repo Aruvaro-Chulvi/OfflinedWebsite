@@ -1,0 +1,35 @@
+{
+ "facts": [
+  "Nome",
+  "Versão",
+  "Plataforma",
+  "Tamanho da transferência",
+  "Preço",
+  "Línguas",
+  "Criadores",
+  "Site",
+  "Descarregar",
+  "Contacto"
+ ],
+ "price": "Gratuito para uso pessoal (escolas e empresas com autorização)",
+ "portable": "Windows 10 e 11 (64 bits), portátil",
+ "langs": "10: inglês, espanhol, francês, português, alemão, italiano, chinês, hindi, árabe e russo",
+ "dl": "Descarregar",
+ "zip": "Descarregar o kit completo (ZIP)",
+ "video": "Vídeo de apresentação (YouTube, 2:47)",
+ "caps": {
+  "logo": "Logótipo (300 × 300 px, PNG)",
+  "icon": "Ícone (64 × 64 px, PNG)",
+  "gif": "GIF animado (1200 × 800)",
+  "wiki-flight": "Wiki Flight sobre Madrid",
+  "home": "Ecrã inicial",
+  "ai-citations": "A IA cita artigos da Wikipédia",
+  "wikipedia": "Wikipédia sem ligação",
+  "wikitrees": "WikiÁrvores: a Wikipédia por temas",
+  "sky": "Planetário",
+  "wikialbum": "O meu WikiÁlbum",
+  "parental-control": "Controlo parental",
+  "office": "Folha de cálculo do Escritório",
+  "maps-photos": "As tuas fotos no mapa"
+ }
+}

@@ -228,6 +228,9 @@ def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", mo
     if lang in news:
         extra = (f" · <a href='/{lang}/{news[lang]}/'>{u['news']}</a>"
                  f" · <a href='/feed.xml'>RSS</a>")
+    press = ctx.get("press_slugs") or {}
+    if lang in press:
+        extra += f" · <a href='/{lang}/{press[lang]}/'>{html.escape(u.get('press', 'Press'))}</a>"
     rtl = " dir='rtl'" if lang == "ar" else ""
     return f"""<!DOCTYPE html>
 <html lang='{lang}'{rtl}>
@@ -276,7 +279,7 @@ def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", mo
 """
 
 
-def footer_links(lang, topics, news_slug=None):
+def footer_links(lang, topics, news_slug=None, press_slug=None):
     """Small 'Guides' + 'News · RSS · GitHub' block injected into the main page of each language."""
     items = [(v[lang][0]) for t, v in topics.items() if lang in v]
     st = "max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f"
@@ -286,7 +289,9 @@ def footer_links(lang, topics, news_slug=None):
         out += f"<nav class='ofl-guides' style='{st}'><strong style='color:#b4c0d4'>{UI[lang]['guides']}:</strong> {links}</nav>"
     if news_slug:
         out += (f"<nav class='ofl-news' style='{st};padding-top:6px'><a href='/{lang}/{news_slug}/'>{html.escape(UI[lang]['news'])}</a>"
-                f" · <a href='/feed.xml'>RSS</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a></nav>")
+                f" · <a href='/feed.xml'>RSS</a>"
+                + (f" · <a href='/{lang}/{press_slug}/'>{html.escape(UI[lang].get('press', 'Press'))}</a>" if press_slug else "")
+                + " · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a></nav>")
     return out
 
 
