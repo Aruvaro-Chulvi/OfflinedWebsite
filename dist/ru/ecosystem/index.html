@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Экосистема Offlined: приложение и его открытые проекты на GitHub</title>
+<meta name='description' content='Offlined и открытые репозитории, которые дают ему контент: дополнения, 3D-достопримечательности, экскурсии, затонувшие суда, морское дно, морские карты, курсы и ВикиДеревья. Что это, лицензии и как помочь.'/>
+<link rel='canonical' href='https://www.offlined.org/ru/ecosystem/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ecosistema/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/ecosystem/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/ecosysteme/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/ecossistema/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/oekosystem/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/ecosistema/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/ecosystem/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/ecosystem/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/ecosystem/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/ecosystem/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/ecosystem/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='website'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/ru/ecosystem/'/>
+<meta property='og:title' content='Экосистема Offlined: приложение и его открытые проекты на GitHub'/>
+<meta property='og:description' content='Offlined и открытые репозитории, которые дают ему контент: дополнения, 3D-достопримечательности, экскурсии, затонувшие суда, морское дно, морские карты, курсы и ВикиДеревья. Что это, лицензии и как помочь.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.facts th{width:34%;color:var(--muted);font-weight:600}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:16px 0}
+.gallery figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.gallery img{border-radius:8px;max-width:100%;height:auto}.gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin:18px 0}
+.repo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.repo h3{margin:0 0 .3em;font-size:1.1rem}.repo h3 a{color:var(--ink);text-decoration:none}.repo h3 a:hover{text-decoration:underline}
+.repo p{margin:.2em 0 .6em;font-size:.95rem}.repo dl{margin:0;font-size:.9rem;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.repo dt{color:var(--muted)}.repo dd{margin:0;color:var(--text)}
+.repo.off{opacity:.75}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Экосистема Offlined: приложение и его открытые проекты на GitHub", "description": "Offlined и открытые репозитории, которые дают ему контент: дополнения, 3D-достопримечательности, экскурсии, затонувшие суда, морское дно, морские карты, курсы и ВикиДеревья. Что это, лицензии и как помочь.", "inLanguage": "ru", "url": "https://www.offlined.org/ru/ecosystem/", "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/ru/"}, {"@type": "ListItem", "position": 2, "name": "Экосистема", "item": "https://www.offlined.org/ru/ecosystem/"}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','ru')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/ru/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Скачать Offlined</a>
+  <details class='langs'><summary>RU ▾</summary><ul><li><a href='/es/ecosistema/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/ecosystem/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/ecosysteme/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/ecossistema/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/oekosystem/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/ecosistema/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/ecosystem/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/ecosystem/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/ecosystem/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/ecosystem/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/ru/'>Offlined</a> / Экосистема</nav>
+<h1>Экосистема Offlined</h1>
+<p class='lead'>Offlined — настольное приложение для Windows, но многое из того, что вы видите внутри, хранится не в самом приложении: оно приходит из открытых проектов на GitHub, которые любой может просматривать, использовать и улучшать.</p>
+
+<p>Код приложения не публичный. Вокруг него — восемь родственных репозиториев, и в каждом своя часть контента: дополнения, достопримечательности и экскурсии Wiki Flight, затонувшие суда Wiki Submarine, морское дно и морские карты раздела «Моря и океаны», курсы WikiAula и ВикиДеревья. У каждого своя лицензия и свой способ участия.</p>
+
+<div class='box'><p style='margin:0'><strong>Как всё связано:</strong> каждый репозиторий публикует свои данные на GitHub (обычно на странице <em>Releases</em>). Offlined скачивает их, когда вы запрашиваете их в соответствующем разделе, сохраняет на компьютере, и дальше всё работает без интернета. Вклад сообщества перед публикацией проверяется вручную: приложение скачивает только то, что уже прошло эту проверку.</p></div>
+
+<h2>Составные части</h2>
+<div class='repos'>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>OFFLINED</a></h3>
+<p>Само приложение: Википедия, карты, локальный ИИ, офис и 3D-мир без подключения. В его репозитории — README, загрузки и сообщения об ошибках; код не публичный.</p>
+<dl>
+<dt>Для чего</dt><dd>Всё приложение</dd>
+<dt>Лицензия</dt><dd>Проприетарная (лицензионное соглашение): бесплатно для личного использования; для профессионального нужна платная лицензия. Не открытый код.</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/issues'>Сообщить об ошибке или предложить идею</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>github.com/Aruvaro-Chulvi/OFFLINED</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'>OfflinedAddons</a></h3>
+<p>Дополнения для Offlined (игры, утилиты, офисные инструменты) и SDK, чтобы создавать свои. Каждое дополнение проверяется и подписывается перед публикацией.</p>
+<dl>
+<dt>Для чего</dt><dd>Меню «Дополнения»</dd>
+<dt>Лицензия</dt><dd>MIT (инструменты, SDK и шаблон); у каждого дополнения своя открытая лицензия (у официальных — MIT); каталог: CC0</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons/blob/main/CONTRIBUTING.md'>Как участвовать</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'>github.com/Aruvaro-Chulvi/OfflinedAddons</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'>OfflinedLandmarks3D</a></h3>
+<p>Знаменитые памятники и здания в 3D, смоделированные в натуральную величину и расставленные на своих местах на карте.</p>
+<dl>
+<dt>Для чего</dt><dd>Wiki Flight</dd>
+<dt>Лицензия</dt><dd>Модели: CC BY 4.0 (или CC0); код: MIT</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D/blob/main/CONTRIBUTING.md'>Как участвовать (и список нужных памятников)</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'>github.com/Aruvaro-Chulvi/OfflinedLandmarks3D</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'>OfflinedTours</a></h3>
+<p>Экскурсии: маршруты с остановками и заметками, созданные сообществом и переведённые на 10 языков.</p>
+<dl>
+<dt>Для чего</dt><dd>Wiki Flight → «Экскурсии»</dd>
+<dt>Лицензия</dt><dd>Каждая экскурсия — CC BY 4.0 или CC0 (на выбор автора); код: MIT; индекс: CC0</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md'>Как создать экскурсию</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'>github.com/Aruvaro-Chulvi/OfflinedTours</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'>OfflinedSea3DModels</a></h3>
+<p>Затонувшие корабли, самолёты и рифы в 3D, с координатами, глубиной и курсом.</p>
+<dl>
+<dt>Для чего</dt><dd>Wiki Submarine</dd>
+<dt>Лицензия</dt><dd>Модели: CC BY 4.0 (или CC0); каталог: CC0; код: MIT</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels/blob/main/CONTRIBUTING.md'>Как участвовать</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'>github.com/Aruvaro-Chulvi/OfflinedSea3DModels</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'>OfflinedSeafloor</a></h3>
+<p>Рельеф морского дна всей планеты (сетка GEBCO) и более 5000 подводных объектов с названиями, многие из которых связаны со статьёй Википедии.</p>
+<dl>
+<dt>Для чего</dt><dd>Мир → Моря и океаны (морское дно)</dd>
+<dt>Лицензия</dt><dd>Данные: CC BY-NC-SA 4.0 (некоммерческая); скрипты: PolyForm Noncommercial 1.0.0</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new/choose'>Сообщить об ошибке в объекте</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'>github.com/Aruvaro-Chulvi/OfflinedSeafloor</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'>OfflinedSeaCharts</a></h3>
+<p>Морские знаки из OpenStreetMap (маяки, буи, знаки, гавани и опасности), по небольшому файлу на страну.</p>
+<dl>
+<dt>Для чего</dt><dd>Мир → Моря и океаны (морские карты)</dd>
+<dt>Лицензия</dt><dd>Данные: © участники OpenStreetMap, ODbL 1.0; скрипты: PolyForm Noncommercial 1.0.0</dd>
+<dt>Как помочь</dt><dd><a href='https://www.openstreetmap.org/fixthemap'>Исправить знак в OpenStreetMap</a> · <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts/issues/new/choose'>проблемы с пакетами</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'>github.com/Aruvaro-Chulvi/OfflinedSeaCharts</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'>OfflinedWikiClassroom</a></h3>
+<p>Интерактивные школьные курсы (от 6 до 18 лет), которые работают без интернета, а также курсы, написанные сообществом. На GitHub проект называется WikiClassroom.</p>
+<dl>
+<dt>Для чего</dt><dd>Вики → WikiAula</dd>
+<dt>Лицензия</dt><dd>Контент: CC BY-SA 4.0; набор для сборки: MIT</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom/blob/main/CONTRIBUTING.md'>Как написать курс</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'>github.com/Aruvaro-Chulvi/OfflinedWikiClassroom</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'>OfflinedWikiTrees</a></h3>
+<p>Темы Википедии в виде интерактивных деревьев на 10 языках, а также деревья сообщества.</p>
+<dl>
+<dt>Для чего</dt><dd>Вики → ВикиДеревья</dd>
+<dt>Лицензия</dt><dd>Деревья: CC BY-NC-SA 4.0 (некоммерческая); просмотрщик: PolyForm Noncommercial 1.0.0; деревья сообщества: CC BY 4.0 или CC0</dd>
+<dt>Как помочь</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees/blob/main/CONTRIBUTING.md'>Как создать дерево</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'>github.com/Aruvaro-Chulvi/OfflinedWikiTrees</a></dd>
+</dl>
+</article>
+</div>
+<p class='note'>OfflinedAgents, прежний репозиторий ИИ-агентов, закрыт и больше не принимает вклад.</p>
+
+<h2>Лицензии с первого взгляда</h2>
+<p>У каждой части та лицензия, которая лучше всего подходит её содержимому, поэтому в целом получается мозаика. Простыми словами:</p>
+<ul>
+<li><strong>Приложение</strong> не является открытым ПО: по его <a href='https://github.com/Aruvaro-Chulvi/OFFLINED/blob/HEAD/LICENSE.md'>лицензионному соглашению</a> оно бесплатно для личного использования; школам, компаниям и для другого профессионального использования нужна платная лицензия, а распространять его без разрешения нельзя.</li>
+<li><strong>Свободно для любого использования, в том числе коммерческого:</strong> 3D-модели памятников и затонувших судов и экскурсии (CC BY 4.0 или CC0: достаточно указать авторов), курсы WikiAula (CC BY-SA 4.0: с указанием автора и публикацией изменений под той же лицензией) и каталоги (CC0).</li>
+<li><strong>Данные OpenStreetMap:</strong> морские карты — это выборка из OpenStreetMap под лицензией ODbL. Их можно использовать для чего угодно, в том числе коммерчески, указывая OpenStreetMap и сохраняя ODbL для производных баз данных.</li>
+<li><strong>Только для некоммерческого использования:</strong> ВикиДеревья и пакеты морского дна (CC BY-NC-SA 4.0). Их можно использовать, распространять и изменять в некоммерческих целях с указанием автора; коммерческое использование остаётся за автором. Исходная сетка GEBCO находится в общественном достоянии и по-прежнему доступна на gebco.net.</li>
+<li><strong>Код</strong> (инструменты, SDK, наборы и скрипты) распространяется под MIT в OfflinedAddons, OfflinedLandmarks3D, OfflinedTours, OfflinedSea3DModels и в наборе WikiClassroom; скрипты OfflinedSeafloor и OfflinedSeaCharts и просмотрщик ВикиДеревьев используют PolyForm Noncommercial 1.0.0 (только некоммерческое использование).</li>
+<li><strong>Ваш вклад</strong> (модель, экскурсия, дерево) публикуется под лицензией, которую вы выбираете из допустимых в каждом проекте, обычно CC BY 4.0 или CC0, и ваше имя указывается как имя автора.</li>
+</ul>
+<p class='note'>Это краткое изложение для ориентира: юридическую силу имеет файл LICENSE (и NOTICE) каждого репозитория.</p>
+
+<h2>Как помочь</h2>
+<p>Почти для всего не нужно программировать: достаточно бесплатной учётной записи GitHub, а у каждого проекта есть своё руководство «Как участвовать». На главной странице по порядку собраны самые простые способы помочь: <a href='/ru/#s-collab'>Участвуйте в Offlined</a>. Или напишите нам: <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a>.</p>
+
+
+</main>
+<footer>
+  <p><a href='/ru/'>Вернуться в Offlined</a> · <a href='/ru/news/'>Новости</a> · <a href='/feed.xml'>RSS</a> · <a href='/ru/press/'>Пресса</a> · <a href='/ru/ecosystem/'>Экосистема</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined не связан с Фондом Викимедиа или Kiwix.</p>
+</footer>
+</body>
+</html>

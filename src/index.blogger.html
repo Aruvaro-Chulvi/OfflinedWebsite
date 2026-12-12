@@ -2601,7 +2601,8 @@ html:is([lang='ar'],[lang='hi'],[lang='zh']) .fin-rec-where{font-family:var(--fo
   </div>
 </section>
 
-<!-- COLABORA (v4): proyectos hermanos abiertos en GitHub (WikiTrees, WikiClassroom, Landmarks3D, Sea3DModels, Addons)
+<!-- COLABORA (v4): proyectos hermanos abiertos en GitHub (WikiTrees, WikiClassroom, Landmarks3D, Sea3DModels, Addons, Tours,
+     SeaCharts, Seafloor); la última tarjeta lleva a la página del ecosistema (build.py pone la URL de cada idioma)
      y el repo OFFLINED para issues. Los enlaces con data-href-es/en cambian con el idioma (guías .es.md). -->
 <section class='m-section fin-sec fin-col m-band' id='s-collab'>
   <div class='m-wrap'>
@@ -2664,6 +2665,24 @@ html:is([lang='ar'],[lang='hi'],[lang='zh']) .fin-rec-where{font-family:var(--fo
         <h3 data-i18n='fin_col_c9_t'>Crea un tour guiado</h3>
         <p data-i18n='fin_col_c9_d'>Elige las paradas en Wiki Flight («Tours Guiados» → «Mis tours»), escribe tus notas y Offlined las traduce a los 10 idiomas con su IA local. Después lo envías con un formulario.</p>
         <div class='fin-col-links'><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.es.md' data-href-en='https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md' data-href-es='https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.es.md' rel='noopener' target='_blank'><span data-i18n='fin_col_c9_b'>Crear un tour</span></a></div>
+      </article>
+      <article class='m-card fin-col-card m-rv'>
+        <div class='fin-col-top'><svg class='ic'><use href='#i-sea'/></svg><span class='fin-col-tag' data-i18n='fin_col_easy'>Sin programar</span></div>
+        <h3 data-i18n='fin_col_c10_t'>Corrige un faro o una boya de las cartas náuticas</h3>
+        <p data-i18n='fin_col_c10_d'>Las cartas náuticas de Mares y Océanos salen de OpenStreetMap. Si falta un faro, una boya o una baliza, o está mal puesto, corrígelo en OpenStreetMap y llegará a Offlined con la siguiente actualización.</p>
+        <div class='fin-col-links'><a href='https://www.openstreetmap.org/fixthemap' rel='noopener' target='_blank'><span data-i18n='fin_col_c10_b'>Corregir en OpenStreetMap</span></a><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts' rel='noopener' target='_blank'><span data-i18n='fin_col_c10_b2'>Ver OfflinedSeaCharts</span></a></div>
+      </article>
+      <article class='m-card fin-col-card m-rv'>
+        <div class='fin-col-top'><svg class='ic'><use href='#i-alert'/></svg><span class='fin-col-tag' data-i18n='fin_col_easy'>Sin programar</span></div>
+        <h3 data-i18n='fin_col_c11_t'>Avisa de un relieve submarino erróneo</h3>
+        <p data-i18n='fin_col_c11_d'>Fosas, dorsales y montes submarinos de Mares y Océanos: si uno tiene mal el nombre, la profundidad o su artículo de la Wikipedia, cuéntanoslo con un formulario.</p>
+        <div class='fin-col-links'><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new?template=wrong-feature.yml' rel='noopener' target='_blank'><span data-i18n='fin_col_c11_b'>Avisar</span></a></div>
+      </article>
+      <article class='m-card fin-col-card m-rv'>
+        <div class='fin-col-top'><svg class='ic'><use href='#i-apps'/></svg><span class='fin-col-tag' data-i18n='fin_col_easy'>Sin programar</span></div>
+        <h3 data-i18n='fin_col_c12_t'>Todo el ecosistema de un vistazo</h3>
+        <p data-i18n='fin_col_c12_d'>Qué repositorio alimenta cada parte de Offlined, con qué licencia y cómo puedes colaborar en cada uno.</p>
+        <div class='fin-col-links'><a href='/es/ecosistema/' data-ofl-eco='1'><span data-i18n='fin_col_c12_b'>Ver el ecosistema</span></a></div>
       </article>
     </div>
     <p class='fin-col-note m-rv'><svg class='ic'><use href='#i-shield'/></svg><span data-i18n='fin_col_note'>Todo se revisa a mano antes de llegar a Offlined: la app solo descarga lo que se ha publicado después de esa revisión. Cada proyecto tiene su guía «Cómo contribuir» en español e inglés.</span></p>
@@ -5475,6 +5494,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Crea un tour guiado",
   "fin_col_c9_d": "Elige las paradas en Wiki Flight («Tours Guiados» → «Mis tours»), escribe tus notas y Offlined las traduce a los 10 idiomas con su IA local. Después lo envías con un formulario.",
   "fin_col_c9_b": "Crear un tour",
+  "fin_col_c10_t": "Corrige un faro o una boya de las cartas náuticas",
+  "fin_col_c10_d": "Las cartas náuticas de Mares y Océanos salen de OpenStreetMap. Si falta un faro, una boya o una baliza, o está mal puesto, corrígelo en OpenStreetMap y llegará a Offlined con la siguiente actualización.",
+  "fin_col_c10_b": "Corregir en OpenStreetMap",
+  "fin_col_c10_b2": "Ver OfflinedSeaCharts",
+  "fin_col_c11_t": "Avisa de un relieve submarino erróneo",
+  "fin_col_c11_d": "Fosas, dorsales y montes submarinos de Mares y Océanos: si uno tiene mal el nombre, la profundidad o su artículo de la Wikipedia, cuéntanoslo con un formulario.",
+  "fin_col_c11_b": "Avisar",
+  "fin_col_c12_t": "Todo el ecosistema de un vistazo",
+  "fin_col_c12_d": "Qué repositorio alimenta cada parte de Offlined, con qué licencia y cómo puedes colaborar en cada uno.",
+  "fin_col_c12_b": "Ver el ecosistema",
   "adn_file_converter_name": "Conversor de archivos",
   "adn_file_converter_desc": "Convierte imágenes, audio, vídeo, documentos, hojas de cálculo y PDF a otros formatos, comprime o separa PDF, o une varios PDF e imágenes en uno solo. Todo ocurre en tu ordenador; los resultados van a Offlined Exports.",
   "adn_lan_share_name": "Compartir en la red local",
@@ -5938,6 +5967,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Create a guided tour",
   "fin_col_c9_d": "Pick the stops in Wiki Flight («Guided Tours» → «My tours»), write your notes and Offlined translates them into the 10 languages with its local AI. Then send it with a form.",
   "fin_col_c9_b": "Create a tour",
+  "fin_col_c10_t": "Fix a lighthouse or buoy on the nautical charts",
+  "fin_col_c10_d": "The nautical charts in Seas & Oceans come from OpenStreetMap. If a lighthouse, buoy or beacon is missing or in the wrong place, fix it in OpenStreetMap and it will reach Offlined with the next update.",
+  "fin_col_c10_b": "Fix it in OpenStreetMap",
+  "fin_col_c10_b2": "See OfflinedSeaCharts",
+  "fin_col_c11_t": "Report a wrong undersea feature",
+  "fin_col_c11_d": "Trenches, ridges and seamounts in Seas & Oceans: if one has the wrong name, depth or Wikipedia article, tell us with a form.",
+  "fin_col_c11_b": "Report it",
+  "fin_col_c12_t": "The whole ecosystem at a glance",
+  "fin_col_c12_d": "Which repository feeds each part of Offlined, under which licence, and how you can help with each one.",
+  "fin_col_c12_b": "See the ecosystem",
   "adn_file_converter_name": "File converter",
   "adn_file_converter_desc": "Convert images, audio, video, documents, spreadsheets and PDFs to other formats, compress or split PDFs, or join several PDFs and images into one PDF. Everything happens on your computer; the results go to Offlined Exports.",
   "adn_lan_share_name": "Share on the local network",
@@ -6401,6 +6440,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Crée un circuit guidé",
   "fin_col_c9_d": "Choisis les étapes dans Wiki Flight (« Circuits guidés » → « Mes circuits »), écris tes notes et Offlined les traduit dans les 10 langues avec son IA locale. Ensuite, envoie-le avec un formulaire.",
   "fin_col_c9_b": "Créer un circuit",
+  "fin_col_c10_t": "Corrige un phare ou une bouée des cartes marines",
+  "fin_col_c10_d": "Les cartes marines de Mers et Océans viennent d'OpenStreetMap. S'il manque un phare, une bouée ou une balise, ou s'il est mal placé, corrige-le dans OpenStreetMap : la correction arrivera dans Offlined avec la prochaine mise à jour.",
+  "fin_col_c10_b": "Corriger dans OpenStreetMap",
+  "fin_col_c10_b2": "Voir OfflinedSeaCharts",
+  "fin_col_c11_t": "Signale un relief sous-marin erroné",
+  "fin_col_c11_d": "Fosses, dorsales et monts sous-marins de Mers et Océans : si l'un d'eux a un mauvais nom, une mauvaise profondeur ou le mauvais article Wikipédia, dis-le-nous avec un formulaire.",
+  "fin_col_c11_b": "Signaler",
+  "fin_col_c12_t": "Tout l'écosystème d'un coup d'œil",
+  "fin_col_c12_d": "Quel dépôt alimente chaque partie d'Offlined, sous quelle licence, et comment tu peux contribuer à chacun.",
+  "fin_col_c12_b": "Voir l'écosystème",
   "adn_file_converter_name": "Convertisseur de fichiers",
   "adn_file_converter_desc": "Convertit images, audio, vidéo, documents, feuilles de calcul et PDF vers d'autres formats, compresse ou sépare des PDF, ou réunit plusieurs PDF et images en un seul. Tout se passe sur votre ordinateur ; les résultats vont dans Offlined Exports.",
   "adn_lan_share_name": "Partager sur le réseau local",
@@ -6864,6 +6913,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Cria um circuito guiado",
   "fin_col_c9_d": "Escolhe as paragens no Wiki Flight («Circuitos guiados» → «Os meus circuitos»), escreve as tuas notas e o Offlined traduz para as 10 línguas com a sua IA local. Depois envias com um formulário.",
   "fin_col_c9_b": "Criar um circuito",
+  "fin_col_c10_t": "Corrige um farol ou uma boia das cartas náuticas",
+  "fin_col_c10_d": "As cartas náuticas de Mares e Oceanos vêm do OpenStreetMap. Se faltar um farol, uma boia ou uma baliza, ou se estiver no sítio errado, corrige-o no OpenStreetMap e chegará ao Offlined com a próxima atualização.",
+  "fin_col_c10_b": "Corrigir no OpenStreetMap",
+  "fin_col_c10_b2": "Ver o OfflinedSeaCharts",
+  "fin_col_c11_t": "Avisa de um relevo submarino errado",
+  "fin_col_c11_d": "Fossas, dorsais e montes submarinos de Mares e Oceanos: se algum tiver o nome, a profundidade ou o artigo da Wikipédia errado, diz-nos com um formulário.",
+  "fin_col_c11_b": "Avisar",
+  "fin_col_c12_t": "Todo o ecossistema num relance",
+  "fin_col_c12_d": "Que repositório alimenta cada parte do Offlined, com que licença e como podes colaborar em cada um.",
+  "fin_col_c12_b": "Ver o ecossistema",
   "adn_file_converter_name": "Conversor de ficheiros",
   "adn_file_converter_desc": "Converte imagens, áudio, vídeo, documentos, folhas de cálculo e PDF para outros formatos, comprime ou separa PDF, ou junta vários PDF e imagens num só. Tudo acontece no seu computador; os resultados vão para Offlined Exports.",
   "adn_lan_share_name": "Partilhar na rede local",
@@ -7327,6 +7386,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Erstelle eine geführte Tour",
   "fin_col_c9_d": "Wähle die Stationen in Wiki Flight („Geführte Touren“ → „Meine Touren“), schreib deine Notizen, und Offlined übersetzt sie mit seiner lokalen KI in die 10 Sprachen. Dann schickst du sie über ein Formular.",
   "fin_col_c9_b": "Tour erstellen",
+  "fin_col_c10_t": "Korrigiere einen Leuchtturm oder eine Boje in den Seekarten",
+  "fin_col_c10_d": "Die Seekarten in Meere & Ozeane stammen aus OpenStreetMap. Fehlt ein Leuchtturm, eine Boje oder eine Bake oder steht sie an der falschen Stelle, korrigiere sie in OpenStreetMap – mit dem nächsten Update kommt die Korrektur in Offlined an.",
+  "fin_col_c10_b": "In OpenStreetMap korrigieren",
+  "fin_col_c10_b2": "OfflinedSeaCharts ansehen",
+  "fin_col_c11_t": "Melde einen Fehler im Meeresboden",
+  "fin_col_c11_d": "Tiefseegräben, Rücken und Seeberge in Meere & Ozeane: Hat einer den falschen Namen, die falsche Tiefe oder den falschen Wikipedia-Artikel, sag es uns über ein Formular.",
+  "fin_col_c11_b": "Melden",
+  "fin_col_c12_t": "Das ganze Ökosystem auf einen Blick",
+  "fin_col_c12_d": "Welches Repository welchen Teil von Offlined mit Inhalten versorgt, unter welcher Lizenz und wie du bei jedem mithelfen kannst.",
+  "fin_col_c12_b": "Zum Ökosystem",
   "adn_file_converter_name": "Dateikonverter",
   "adn_file_converter_desc": "Wandelt Bilder, Audio, Video, Dokumente, Tabellen und PDFs in andere Formate um, komprimiert oder teilt PDFs oder fügt mehrere PDFs und Bilder zu einem PDF zusammen. Alles geschieht auf deinem Computer; die Ergebnisse landen in Offlined Exports.",
   "adn_lan_share_name": "Im lokalen Netzwerk teilen",
@@ -7790,6 +7859,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Crea un tour guidato",
   "fin_col_c9_d": "Scegli le tappe in Wiki Flight («Tour guidati» → «I miei tour»), scrivi le tue note e Offlined le traduce nelle 10 lingue con la sua IA locale. Poi lo invii con un modulo.",
   "fin_col_c9_b": "Crea un tour",
+  "fin_col_c10_t": "Correggi un faro o una boa delle carte nautiche",
+  "fin_col_c10_d": "Le carte nautiche di Mari e Oceani provengono da OpenStreetMap. Se manca un faro, una boa o un segnale, o è nel posto sbagliato, correggilo su OpenStreetMap: arriverà in Offlined con il prossimo aggiornamento.",
+  "fin_col_c10_b": "Correggi su OpenStreetMap",
+  "fin_col_c10_b2": "Vedi OfflinedSeaCharts",
+  "fin_col_c11_t": "Segnala un rilievo sottomarino errato",
+  "fin_col_c11_d": "Fosse, dorsali e montagne sottomarine di Mari e Oceani: se uno ha il nome, la profondità o l'articolo di Wikipedia sbagliato, diccelo con un modulo.",
+  "fin_col_c11_b": "Segnala",
+  "fin_col_c12_t": "Tutto l'ecosistema in un colpo d'occhio",
+  "fin_col_c12_d": "Quale repository alimenta ogni parte di Offlined, con quale licenza e come puoi contribuire a ciascuno.",
+  "fin_col_c12_b": "Vedi l'ecosistema",
   "adn_file_converter_name": "Convertitore di file",
   "adn_file_converter_desc": "Converte immagini, audio, video, documenti, fogli di calcolo e PDF in altri formati, comprime o divide i PDF, o unisce più PDF e immagini in uno solo. Tutto avviene sul tuo computer; i risultati vanno in Offlined Exports.",
   "adn_lan_share_name": "Condividi sulla rete locale",
@@ -8253,6 +8332,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "创建导览路线",
   "fin_col_c9_d": "在 Wiki Flight 中（“导览游”→“我的导览”）选择各站点，写下你的备注，Offlined 会用本地 AI 把它们翻译成 10 种语言。然后通过表单提交。",
   "fin_col_c9_b": "创建路线",
+  "fin_col_c10_t": "修正航海图上的灯塔或浮标",
+  "fin_col_c10_d": "“海洋”中的航海图来自 OpenStreetMap。如果缺少某座灯塔、某个浮标或航标，或者位置不对，请在 OpenStreetMap 中修正，下次更新时就会进入 Offlined。",
+  "fin_col_c10_b": "在 OpenStreetMap 中修正",
+  "fin_col_c10_b2": "查看 OfflinedSeaCharts",
+  "fin_col_c11_t": "报告错误的海底地形",
+  "fin_col_c11_d": "“海洋”中的海沟、海岭和海山：如果某处的名称、深度或维基百科条目有误，请通过表单告诉我们。",
+  "fin_col_c11_b": "报告",
+  "fin_col_c12_t": "一览整个生态系统",
+  "fin_col_c12_d": "哪个仓库为 Offlined 的哪个部分提供内容、采用什么许可证，以及你可以怎样参与每一个项目。",
+  "fin_col_c12_b": "查看生态系统",
   "adn_file_converter_name": "文件转换器",
   "adn_file_converter_desc": "把图片、音频、视频、文档、电子表格和 PDF 转换成其他格式，压缩或拆分 PDF，或把多个 PDF 和图片合并成一个 PDF。一切都在你的电脑上完成，结果保存在 Offlined Exports。",
   "adn_lan_share_name": "在局域网共享",
@@ -8716,6 +8805,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "एक गाइडेड टूर बनाएँ",
   "fin_col_c9_d": "Wiki Flight में पड़ाव चुनें («निर्देशित टूर» → «मेरे टूर»), अपने नोट्स लिखें और Offlined अपने लोकल AI से उन्हें 10 भाषाओं में अनुवाद कर देता है। फिर उसे एक फ़ॉर्म से भेजें।",
   "fin_col_c9_b": "टूर बनाएँ",
+  "fin_col_c10_t": "समुद्री चार्ट में किसी लाइटहाउस या बोया को ठीक करें",
+  "fin_col_c10_d": "समुद्र और महासागर के समुद्री चार्ट OpenStreetMap से आते हैं। अगर कोई लाइटहाउस, बोया या बीकन गायब है या गलत जगह पर है, तो उसे OpenStreetMap में ठीक करें — अगले अपडेट के साथ सुधार Offlined में आ जाएगा।",
+  "fin_col_c10_b": "OpenStreetMap में ठीक करें",
+  "fin_col_c10_b2": "OfflinedSeaCharts देखें",
+  "fin_col_c11_t": "समुद्र तल की किसी गलत आकृति की सूचना दें",
+  "fin_col_c11_d": "समुद्र और महासागर की खाइयाँ, कटक और समुद्री पर्वत: अगर किसी का नाम, गहराई या विकिपीडिया लेख गलत है, तो एक फ़ॉर्म से हमें बताएँ।",
+  "fin_col_c11_b": "सूचना दें",
+  "fin_col_c12_t": "पूरा इकोसिस्टम एक नज़र में",
+  "fin_col_c12_d": "Offlined के किस हिस्से को कौन-सा रिपॉज़िटरी सामग्री देता है, किस लाइसेंस के तहत, और आप हर एक में कैसे योगदान दे सकते हैं।",
+  "fin_col_c12_b": "इकोसिस्टम देखें",
   "adn_file_converter_name": "फ़ाइल कन्वर्टर",
   "adn_file_converter_desc": "चित्र, ऑडियो, वीडियो, दस्तावेज़, स्प्रेडशीट और PDF को दूसरे फ़ॉर्मैट में बदलें, PDF को संपीड़ित करें या बाँटें, या कई PDF और चित्रों को एक PDF में जोड़ें। सब कुछ आपके कंप्यूटर पर होता है; परिणाम Offlined Exports में जाते हैं।",
   "adn_lan_share_name": "लोकल नेटवर्क पर साझा करें",
@@ -9179,6 +9278,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "أنشئ جولة إرشادية",
   "fin_col_c9_d": "اختر المحطات في Wiki Flight («جولات مُرشدة» ← «جولاتي»)، واكتب ملاحظاتك، ويترجمها <span dir='ltr'>Offlined</span> إلى اللغات العشر بذكائه الاصطناعي المحلي. ثم أرسلها عبر نموذج.",
   "fin_col_c9_b": "أنشئ جولة",
+  "fin_col_c10_t": "صحّح منارة أو عوّامة في الخرائط البحرية",
+  "fin_col_c10_d": "تأتي الخرائط البحرية في «البحار والمحيطات» من OpenStreetMap. إذا كانت منارة أو عوّامة أو علامة ملاحية ناقصة أو في غير مكانها، فصحّحها في OpenStreetMap وسيصل التصحيح إلى Offlined مع التحديث التالي.",
+  "fin_col_c10_b": "صحّحها في OpenStreetMap",
+  "fin_col_c10_b2": "اطّلع على OfflinedSeaCharts",
+  "fin_col_c11_t": "أبلغ عن تضريس بحري خاطئ",
+  "fin_col_c11_d": "الخنادق والحيود والجبال البحرية في «البحار والمحيطات»: إذا كان لأحدها اسم أو عمق أو مقالة ويكيبيديا خاطئة، فأخبرنا عبر نموذج.",
+  "fin_col_c11_b": "أبلغ",
+  "fin_col_c12_t": "المنظومة كلها في لمحة",
+  "fin_col_c12_d": "أي مستودع يغذّي كل جزء من Offlined، وبأي ترخيص، وكيف يمكنك المساهمة في كل منها.",
+  "fin_col_c12_b": "اطّلع على المنظومة",
   "adn_file_converter_name": "محوّل الملفات",
   "adn_file_converter_desc": "حوّل الصور والصوت والفيديو والمستندات والجداول وملفات PDF إلى صيغ أخرى، واضغط ملفات PDF أو قسّمها، أو ادمج عدة ملفات PDF وصور في ملف واحد. يحدث كل شيء على حاسوبك، وتُحفظ النتائج في Offlined Exports.",
   "adn_lan_share_name": "المشاركة على الشبكة المحلية",
@@ -9642,6 +9751,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Создайте экскурсию",
   "fin_col_c9_d": "Выберите остановки в Wiki Flight («Экскурсии» → «Мои экскурсии»), напишите заметки, и Offlined переведёт их на 10 языков своим локальным ИИ. Затем отправьте экскурсию через форму.",
   "fin_col_c9_b": "Создать экскурсию",
+  "fin_col_c10_t": "Исправьте маяк или буй на морских картах",
+  "fin_col_c10_d": "Морские карты в разделе «Моря и океаны» берутся из OpenStreetMap. Если маяка, буя или знака не хватает или он стоит не на месте, исправьте его в OpenStreetMap — правка попадёт в Offlined со следующим обновлением.",
+  "fin_col_c10_b": "Исправить в OpenStreetMap",
+  "fin_col_c10_b2": "Открыть OfflinedSeaCharts",
+  "fin_col_c11_t": "Сообщите об ошибке в рельефе дна",
+  "fin_col_c11_d": "Желоба, хребты и подводные горы в «Морях и океанах»: если у объекта неверное название, глубина или статья Википедии, сообщите нам через форму.",
+  "fin_col_c11_b": "Сообщить",
+  "fin_col_c12_t": "Вся экосистема с первого взгляда",
+  "fin_col_c12_d": "Какой репозиторий питает каждую часть Offlined, под какой лицензией и как можно помочь каждому из них.",
+  "fin_col_c12_b": "Открыть экосистему",
   "adn_file_converter_name": "Конвертер файлов",
   "adn_file_converter_desc": "Конвертирует изображения, аудио, видео, документы, таблицы и PDF в другие форматы, сжимает и разделяет PDF или объединяет несколько PDF и изображений в один. Всё происходит на вашем компьютере; результаты сохраняются в Offlined Exports.",
   "adn_lan_share_name": "Поделиться в локальной сети",

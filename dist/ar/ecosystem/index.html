@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='ar' dir='rtl'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>منظومة Offlined: التطبيق ومشاريعه المفتوحة على GitHub</title>
+<meta name='description' content='Offlined والمستودعات المفتوحة التي تزوّده بالمحتوى: الإضافات، والمعالم ثلاثية الأبعاد، والجولات، والحطام، وقاع البحر، والخرائط البحرية، والدورات، وأشجار الويكي. ما هو كل منها وترخيصه وكيف تساهم.'/>
+<link rel='canonical' href='https://www.offlined.org/ar/ecosystem/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ecosistema/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/ecosystem/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/ecosysteme/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/ecossistema/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/oekosystem/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/ecosistema/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/ecosystem/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/ecosystem/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/ecosystem/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/ecosystem/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/ecosystem/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='website'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/ar/ecosystem/'/>
+<meta property='og:title' content='منظومة Offlined: التطبيق ومشاريعه المفتوحة على GitHub'/>
+<meta property='og:description' content='Offlined والمستودعات المفتوحة التي تزوّده بالمحتوى: الإضافات، والمعالم ثلاثية الأبعاد، والجولات، والحطام، وقاع البحر، والخرائط البحرية، والدورات، وأشجار الويكي. ما هو كل منها وترخيصه وكيف تساهم.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.facts th{width:34%;color:var(--muted);font-weight:600}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:16px 0}
+.gallery figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.gallery img{border-radius:8px;max-width:100%;height:auto}.gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin:18px 0}
+.repo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.repo h3{margin:0 0 .3em;font-size:1.1rem}.repo h3 a{color:var(--ink);text-decoration:none}.repo h3 a:hover{text-decoration:underline}
+.repo p{margin:.2em 0 .6em;font-size:.95rem}.repo dl{margin:0;font-size:.9rem;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.repo dt{color:var(--muted)}.repo dd{margin:0;color:var(--text)}
+.repo.off{opacity:.75}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "منظومة Offlined: التطبيق ومشاريعه المفتوحة على GitHub", "description": "Offlined والمستودعات المفتوحة التي تزوّده بالمحتوى: الإضافات، والمعالم ثلاثية الأبعاد، والجولات، والحطام، وقاع البحر، والخرائط البحرية، والدورات، وأشجار الويكي. ما هو كل منها وترخيصه وكيف تساهم.", "inLanguage": "ar", "url": "https://www.offlined.org/ar/ecosystem/", "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/ar/"}, {"@type": "ListItem", "position": 2, "name": "المنظومة", "item": "https://www.offlined.org/ar/ecosystem/"}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','ar')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/ar/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>تنزيل Offlined</a>
+  <details class='langs'><summary>AR ▾</summary><ul><li><a href='/es/ecosistema/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/ecosystem/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/ecosysteme/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/ecossistema/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/oekosystem/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/ecosistema/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/ecosystem/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/ecosystem/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/ecosystem/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/ecosystem/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/ar/'>Offlined</a> / المنظومة</nav>
+<h1>منظومة Offlined</h1>
+<p class='lead'>Offlined تطبيق مكتبي لنظام Windows، لكن جزءًا كبيرًا مما تراه داخله لا يعيش في التطبيق نفسه: بل يأتي من مشاريع مفتوحة على GitHub يمكن لأي شخص تصفّحها وإعادة استخدامها وتحسينها.</p>
+
+<p>شيفرة التطبيق ليست عامة. وحوله ثمانية مستودعات شقيقة، يحمل كلٌّ منها جزءًا من المحتوى: الإضافات، ومعالم Wiki Flight وجولاتها، وحطام Wiki Submarine، وقاع البحر والخرائط البحرية في «البحار والمحيطات»، ودورات WikiAula، وأشجار الويكي. لكلٍّ منها ترخيصه وطريقته الخاصة في المساهمة.</p>
+
+<div class='box'><p style='margin:0'><strong>كيف تتكامل:</strong> ينشر كل مستودع بياناته على GitHub (عادةً في صفحة <em>Releases</em>). يُنزّلها Offlined عندما تطلبها من القسم المناسب، ويحفظها على حاسوبك، ومن ثمّ تعمل دون إنترنت. تُراجَع مساهمات المجتمع يدويًا قبل نشرها: لا يُنزّل التطبيق إلا ما اجتاز تلك المراجعة.</p></div>
+
+<h2>المكوّنات</h2>
+<div class='repos'>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>OFFLINED</a></h3>
+<p>التطبيق: ويكيبيديا والخرائط والذكاء الاصطناعي المحلي والمكتب وعالم ثلاثي الأبعاد، كلها دون اتصال. يضم مستودعه ملف README والتنزيلات وبلاغات الأخطاء؛ أما الشيفرة فليست عامة.</p>
+<dl>
+<dt>يغذّي</dt><dd>التطبيق كله</dd>
+<dt>الترخيص</dt><dd>ملكية خاصة (اتفاقية ترخيص): مجاني للاستخدام الشخصي؛ ويتطلب الاستخدام المهني ترخيصًا مدفوعًا. ليس مفتوح المصدر.</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/issues'>أبلغ عن خطأ أو اقترح فكرة</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>github.com/Aruvaro-Chulvi/OFFLINED</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'>OfflinedAddons</a></h3>
+<p>إضافات لـ Offlined (ألعاب وأدوات مساعدة وأدوات مكتبية) وحزمة SDK لبناء إضافاتك. تُراجَع كل إضافة وتُوقَّع قبل نشرها.</p>
+<dl>
+<dt>يغذّي</dt><dd>قائمة الإضافات</dd>
+<dt>الترخيص</dt><dd>MIT (الأدوات وSDK والقالب)؛ لكل إضافة ترخيصها المفتوح (الرسمية: MIT)؛ الفهرس: CC0</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons/blob/main/CONTRIBUTING.md'>كيف تساهم</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'>github.com/Aruvaro-Chulvi/OfflinedAddons</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'>OfflinedLandmarks3D</a></h3>
+<p>معالم ومبانٍ شهيرة بثلاثة أبعاد، مصمّمة بحجمها الحقيقي وموضوعة في مكانها على الخريطة.</p>
+<dl>
+<dt>يغذّي</dt><dd>Wiki Flight</dd>
+<dt>الترخيص</dt><dd>النماذج: CC BY 4.0 (أو CC0)؛ الشيفرة: MIT</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D/blob/main/CONTRIBUTING.md'>كيف تساهم (والمعالم المطلوبة)</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'>github.com/Aruvaro-Chulvi/OfflinedLandmarks3D</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'>OfflinedTours</a></h3>
+<p>جولات إرشادية: مسارات بمحطات وملاحظات، يصنعها المجتمع وتُترجم إلى اللغات العشر.</p>
+<dl>
+<dt>يغذّي</dt><dd>Wiki Flight ← جولات مُرشدة</dd>
+<dt>الترخيص</dt><dd>كل جولة CC BY 4.0 أو CC0 (يختار مؤلفها)؛ الشيفرة: MIT؛ الفهرس: CC0</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md'>كيف تنشئ جولة</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'>github.com/Aruvaro-Chulvi/OfflinedTours</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'>OfflinedSea3DModels</a></h3>
+<p>حطام سفن وطائرات غارقة وشعاب بثلاثة أبعاد، مع موقعها وعمقها واتجاهها.</p>
+<dl>
+<dt>يغذّي</dt><dd>Wiki Submarine</dd>
+<dt>الترخيص</dt><dd>النماذج: CC BY 4.0 (أو CC0)؛ الفهرس: CC0؛ الشيفرة: MIT</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels/blob/main/CONTRIBUTING.md'>كيف تساهم</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'>github.com/Aruvaro-Chulvi/OfflinedSea3DModels</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'>OfflinedSeafloor</a></h3>
+<p>تضاريس قاع البحر للكوكب كله (شبكة GEBCO) وأكثر من 5000 تضريس بحري مسمّى، كثير منها مرتبط بمقالته في ويكيبيديا.</p>
+<dl>
+<dt>يغذّي</dt><dd>العالم ← البحار والمحيطات (قاع البحر)</dd>
+<dt>الترخيص</dt><dd>البيانات: CC BY-NC-SA 4.0 (غير تجاري)؛ النصوص البرمجية: PolyForm Noncommercial 1.0.0</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new/choose'>أبلغ عن تضريس خاطئ</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'>github.com/Aruvaro-Chulvi/OfflinedSeafloor</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'>OfflinedSeaCharts</a></h3>
+<p>العلامات البحرية في OpenStreetMap (المنارات والعوّامات والعلامات الملاحية والموانئ والمخاطر)، في ملف صغير لكل دولة.</p>
+<dl>
+<dt>يغذّي</dt><dd>العالم ← البحار والمحيطات (الخرائط البحرية)</dd>
+<dt>الترخيص</dt><dd>البيانات: © المساهمون في OpenStreetMap، ODbL 1.0؛ النصوص البرمجية: PolyForm Noncommercial 1.0.0</dd>
+<dt>المساهمة</dt><dd><a href='https://www.openstreetmap.org/fixthemap'>صحّح علامة في OpenStreetMap</a> · <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts/issues/new/choose'>مشكلات الحزم</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'>github.com/Aruvaro-Chulvi/OfflinedSeaCharts</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'>OfflinedWikiClassroom</a></h3>
+<p>دورات مدرسية تفاعلية (من 6 إلى 18 سنة) تعمل دون إنترنت، إضافةً إلى دورات يكتبها المجتمع. اسمه على GitHub هو WikiClassroom.</p>
+<dl>
+<dt>يغذّي</dt><dd>الويكي ← WikiAula</dd>
+<dt>الترخيص</dt><dd>المحتوى: CC BY-SA 4.0؛ عدّة البناء: MIT</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom/blob/main/CONTRIBUTING.md'>كيف تكتب دورة</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'>github.com/Aruvaro-Chulvi/OfflinedWikiClassroom</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'>OfflinedWikiTrees</a></h3>
+<p>مواضيع ويكيبيديا على شكل أشجار تفاعلية، بعشر لغات، إضافةً إلى أشجار المجتمع.</p>
+<dl>
+<dt>يغذّي</dt><dd>الويكي ← أشجار الويكي</dd>
+<dt>الترخيص</dt><dd>الأشجار: CC BY-NC-SA 4.0 (غير تجاري)؛ العارض: PolyForm Noncommercial 1.0.0؛ أشجار المجتمع: CC BY 4.0 أو CC0</dd>
+<dt>المساهمة</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees/blob/main/CONTRIBUTING.md'>كيف تنشئ شجرة</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'>github.com/Aruvaro-Chulvi/OfflinedWikiTrees</a></dd>
+</dl>
+</article>
+</div>
+<p class='note'>OfflinedAgents، المستودع السابق لوكلاء الذكاء الاصطناعي، متوقف ولم يعد يستقبل مساهمات.</p>
+
+<h2>التراخيص في لمحة</h2>
+<p>لكل مكوّن الترخيص الأنسب لمحتواه، لذا فالمجموع أشبه بفسيفساء. بكلمات بسيطة:</p>
+<ul>
+<li><strong>التطبيق</strong> ليس مفتوح المصدر: هو مجاني للاستخدام الشخصي وفق <a href='https://github.com/Aruvaro-Chulvi/OFFLINED/blob/HEAD/LICENSE.md'>اتفاقية الترخيص</a> الخاصة به؛ وتحتاج المدارس والشركات وسائر الاستخدامات المهنية إلى ترخيص مدفوع، ولا يجوز إعادة توزيعه دون إذن.</li>
+<li><strong>حرّة لأي استخدام، بما فيه التجاري:</strong> النماذج ثلاثية الأبعاد للمعالم والحطام والجولات (CC BY 4.0 أو CC0: يكفي ذكر مؤلفيها)، ودورات WikiAula (CC BY-SA 4.0: مع ذكر المؤلف ومشاركة تعديلاتك بالترخيص نفسه)، والفهارس (CC0).</li>
+<li><strong>بيانات OpenStreetMap:</strong> الخرائط البحرية مقتطف من OpenStreetMap بترخيص ODbL. يمكنك استخدامها لأي غرض، بما فيه التجاري، مع ذكر OpenStreetMap والإبقاء على ترخيص ODbL لأي قاعدة بيانات تشتقها منها.</li>
+<li><strong>للاستخدام غير التجاري فقط:</strong> أشجار الويكي وحزم قاع البحر (CC BY-NC-SA 4.0). يمكنك استخدامها ومشاركتها وتعديلها لأغراض غير تجارية مع ذكر المؤلف؛ أما الاستخدام التجاري فمحفوظ للمؤلف. شبكة GEBCO الأصلية في الملك العام وما زالت متاحة على gebco.net.</li>
+<li><strong>الشيفرة</strong> (الأدوات وSDK والعُدد والنصوص البرمجية) بترخيص MIT في OfflinedAddons وOfflinedLandmarks3D وOfflinedTours وOfflinedSea3DModels وعدّة WikiClassroom؛ أما النصوص البرمجية في OfflinedSeafloor وOfflinedSeaCharts وعارض أشجار الويكي فتستخدم PolyForm Noncommercial 1.0.0 (للاستخدام غير التجاري فقط).</li>
+<li><strong>ما تساهم به</strong> (نموذج أو جولة أو شجرة) يحمل الترخيص الذي تختاره من بين ما يقبله كل مشروع، وهو عادةً CC BY 4.0 أو CC0، ويظهر اسمك بصفتك المؤلف.</li>
+</ul>
+<p class='note'>هذا الملخص للاسترشاد فقط: المرجع هو ملف LICENSE (وNOTICE) في كل مستودع.</p>
+
+<h2>كيف تساهم</h2>
+<p>لا تحتاج إلى البرمجة في أغلب الأمور: يكفي حساب مجاني على GitHub، ولكل مشروع دليله «كيف تساهم». تجد في الصفحة الرئيسية أسهل طرق المساعدة واحدة تلو الأخرى: <a href='/ar/#s-collab'>ساهم في Offlined</a>. أو راسلنا: <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a>.</p>
+
+
+</main>
+<footer>
+  <p><a href='/ar/'>العودة إلى Offlined</a> · <a href='/ar/news/'>المستجدات</a> · <a href='/feed.xml'>RSS</a> · <a href='/ar/press/'>الصحافة</a> · <a href='/ar/ecosystem/'>المنظومة</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>لا يرتبط Offlined بمؤسسة ويكيميديا ولا بـ Kiwix.</p>
+</footer>
+</body>
+</html>

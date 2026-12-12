@@ -2363,7 +2363,8 @@ html:is([lang='ar'],[lang='hi'],[lang='zh']) .fin-rec-where{font-family:var(--fo
   </div>
 </section>
 
-<!-- COLABORA (v4): proyectos hermanos abiertos en GitHub (WikiTrees, WikiClassroom, Landmarks3D, Sea3DModels, Addons)
+<!-- COLABORA (v4): proyectos hermanos abiertos en GitHub (WikiTrees, WikiClassroom, Landmarks3D, Sea3DModels, Addons, Tours,
+     SeaCharts, Seafloor); la última tarjeta lleva a la página del ecosistema (build.py pone la URL de cada idioma)
      y el repo OFFLINED para issues. Los enlaces con data-href-es/en cambian con el idioma (guías .es.md). -->
 <section class="m-section fin-sec fin-col m-band" id="s-collab">
   <div class="m-wrap">
@@ -2426,6 +2427,24 @@ html:is([lang='ar'],[lang='hi'],[lang='zh']) .fin-rec-where{font-family:var(--fo
         <h3 data-i18n="fin_col_c9_t">أنشئ جولة إرشادية</h3>
         <p data-i18n="fin_col_c9_d">اختر المحطات في Wiki Flight («جولات مُرشدة» ← «جولاتي»)، واكتب ملاحظاتك، ويترجمها <span dir="ltr">Offlined</span> إلى اللغات العشر بذكائه الاصطناعي المحلي. ثم أرسلها عبر نموذج.</p>
         <div class="fin-col-links"><a href="https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.es.md" data-href-en="https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md" data-href-es="https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.es.md" rel="noopener" target="_blank"><span data-i18n="fin_col_c9_b">أنشئ جولة</span></a></div>
+      </article>
+      <article class="m-card fin-col-card m-rv">
+        <div class="fin-col-top"><svg class="ic"><use href="#i-sea"></use></svg><span class="fin-col-tag" data-i18n="fin_col_easy">دون برمجة</span></div>
+        <h3 data-i18n="fin_col_c10_t">صحّح منارة أو عوّامة في الخرائط البحرية</h3>
+        <p data-i18n="fin_col_c10_d">تأتي الخرائط البحرية في «البحار والمحيطات» من OpenStreetMap. إذا كانت منارة أو عوّامة أو علامة ملاحية ناقصة أو في غير مكانها، فصحّحها في OpenStreetMap وسيصل التصحيح إلى Offlined مع التحديث التالي.</p>
+        <div class="fin-col-links"><a href="https://www.openstreetmap.org/fixthemap" rel="noopener" target="_blank"><span data-i18n="fin_col_c10_b">صحّحها في OpenStreetMap</span></a><a href="https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts" rel="noopener" target="_blank"><span data-i18n="fin_col_c10_b2">اطّلع على OfflinedSeaCharts</span></a></div>
+      </article>
+      <article class="m-card fin-col-card m-rv">
+        <div class="fin-col-top"><svg class="ic"><use href="#i-alert"></use></svg><span class="fin-col-tag" data-i18n="fin_col_easy">دون برمجة</span></div>
+        <h3 data-i18n="fin_col_c11_t">أبلغ عن تضريس بحري خاطئ</h3>
+        <p data-i18n="fin_col_c11_d">الخنادق والحيود والجبال البحرية في «البحار والمحيطات»: إذا كان لأحدها اسم أو عمق أو مقالة ويكيبيديا خاطئة، فأخبرنا عبر نموذج.</p>
+        <div class="fin-col-links"><a href="https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new?template=wrong-feature.yml" rel="noopener" target="_blank"><span data-i18n="fin_col_c11_b">أبلغ</span></a></div>
+      </article>
+      <article class="m-card fin-col-card m-rv">
+        <div class="fin-col-top"><svg class="ic"><use href="#i-apps"></use></svg><span class="fin-col-tag" data-i18n="fin_col_easy">دون برمجة</span></div>
+        <h3 data-i18n="fin_col_c12_t">المنظومة كلها في لمحة</h3>
+        <p data-i18n="fin_col_c12_d">أي مستودع يغذّي كل جزء من Offlined، وبأي ترخيص، وكيف يمكنك المساهمة في كل منها.</p>
+        <div class="fin-col-links"><a href="/ar/ecosystem/"><span data-i18n="fin_col_c12_b">اطّلع على المنظومة</span></a></div>
       </article>
     </div>
     <p class="fin-col-note m-rv"><svg class="ic"><use href="#i-shield"></use></svg><span data-i18n="fin_col_note">يُراجَع كل شيء يدويًا قبل أن يصل إلى Offlined: لا يُنزّل التطبيق إلا ما نُشر بعد تلك المراجعة. لكل مشروع دليل «كيف تساهم» بالإنجليزية والإسبانية.</span></p>
@@ -2496,7 +2515,7 @@ html:is([lang='ar'],[lang='hi'],[lang='zh']) .fin-rec-where{font-family:var(--fo
 </main>
 
 
-<nav class="ofl-guides" style="max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f"><strong style="color:#b4c0d4">أدلة:</strong> <a href="/ar/offline-wikipedia/">ويكيبيديا دون اتصال</a> · <a href="/ar/offline-ai/">ذكاء اصطناعي دون إنترنت</a> · <a href="/ar/offline-maps/">خرائط دون اتصال</a> · <a href="/ar/safe-computer-for-kids/">حاسوب آمن للأطفال</a> · <a href="/ar/emergency-digital-kit/">حقيبة الطوارئ الرقمية</a> · <a href="/ar/fly-over-the-world-in-3d/">حلّق فوق العالم ثلاثي الأبعاد</a> · <a href="/ar/wikipedia-on-a-usb-drive/">ويكيبيديا على ذاكرة USB</a> · <a href="/ar/offline-chatgpt-alternatives/">بدائل ChatGPT دون إنترنت</a> · <a href="/ar/kiwix-vs-internet-in-a-box-vs-offlined/">Kiwix أم Internet-in-a-Box أم Offlined</a></nav><nav class="ofl-news" style="max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f;padding-top:6px"><a href="/ar/news/">المستجدات</a> · <a href="/feed.xml">RSS</a> · <a href="/ar/press/">الصحافة</a> · <a href="https://github.com/Aruvaro-Chulvi/OFFLINED">GitHub</a></nav>
+<nav class="ofl-guides" style="max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f"><strong style="color:#b4c0d4">أدلة:</strong> <a href="/ar/offline-wikipedia/">ويكيبيديا دون اتصال</a> · <a href="/ar/offline-ai/">ذكاء اصطناعي دون إنترنت</a> · <a href="/ar/offline-maps/">خرائط دون اتصال</a> · <a href="/ar/safe-computer-for-kids/">حاسوب آمن للأطفال</a> · <a href="/ar/emergency-digital-kit/">حقيبة الطوارئ الرقمية</a> · <a href="/ar/fly-over-the-world-in-3d/">حلّق فوق العالم ثلاثي الأبعاد</a> · <a href="/ar/wikipedia-on-a-usb-drive/">ويكيبيديا على ذاكرة USB</a> · <a href="/ar/offline-chatgpt-alternatives/">بدائل ChatGPT دون إنترنت</a> · <a href="/ar/kiwix-vs-internet-in-a-box-vs-offlined/">Kiwix أم Internet-in-a-Box أم Offlined</a></nav><nav class="ofl-news" style="max-width:1100px;margin:0 auto;padding:18px 20px 0;text-align:center;font-size:.85rem;color:#7a879f;padding-top:6px"><a href="/ar/news/">المستجدات</a> · <a href="/feed.xml">RSS</a> · <a href="/ar/press/">الصحافة</a> · <a href="/ar/ecosystem/">المنظومة</a> · <a href="https://github.com/Aruvaro-Chulvi/OFFLINED">GitHub</a></nav>
 <footer class="footer">
   <div class="container row">
     <div style="display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap"><img alt="" height="20" src="/img/offlined_favicon_01.png" style="border-radius:4px" width="20"><strong>Offlined</strong> · <span>https://www.offlined.org</span> · © <span id="y"></span> · <button class="footer-terms" data-i18n="footer_terms" id="footerTermsBtn" type="button">شروط وأحكام التطبيق</button> · <button class="footer-terms" id="footerCookiesBtn" type="button">Cookies</button> · <a aria-label="X (Twitter)" href="https://x.com/Offlined_org" rel="noopener" style="display:inline-flex;align-items:center" target="_blank"><svg fill="currentColor" height="14" viewBox="0 0 24 24" width="14"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a> <a aria-label="Reddit" href="https://www.reddit.com/r/Offlined/" rel="noopener" style="display:inline-flex;align-items:center" target="_blank"><svg fill="currentColor" height="16" viewBox="0 0 24 24" width="16"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm5.5 10.5c0 .3-.02.55-.06.8a1.4 1.4 0 0 1 .81 1.27c0 .8-.65 1.4-1.4 1.4-.35 0-.66-.13-.9-.34-1 .68-2.4 1.1-3.95 1.15v-2.9l1.63-.36a1 1 0 1 0-.16-.6l-1.87.4a.28.28 0 0 0-.22.27v2.19c-1.5-.06-2.86-.48-3.86-1.15a1.34 1.34 0 0 1-.9.34c-.75 0-1.4-.6-1.4-1.4 0-.55.31-1.03.79-1.27a3.3 3.3 0 0 1-.06-.8c0-2.5 2.6-4.53 5.8-4.53s5.8 2.03 5.8 4.53zm-8.3.75a.9.9 0 1 0 1.8 0 .9.9 0 0 0-1.8 0zm3.9.9c.5 0 .93-.4.93-.9a.93.93 0 1 0-1.86 0c0 .5.42.9.93.9zm.15 1.1a.25.25 0 0 1 .35.35c-.4.4-1.1.62-1.9.62s-1.5-.22-1.9-.62a.25.25 0 0 1 .35-.35c.3.3.9.47 1.55.47s1.25-.17 1.55-.47z"></path></svg></a> <a aria-label="YouTube" href="https://www.youtube.com/@Offlined_org" rel="noopener" style="display:inline-flex;align-items:center" target="_blank"><svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path><path d="m10 15 5-3-5-3z"></path></svg></a></div>
@@ -5240,6 +5259,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "أنشئ جولة إرشادية",
   "fin_col_c9_d": "اختر المحطات في Wiki Flight («جولات مُرشدة» ← «جولاتي»)، واكتب ملاحظاتك، ويترجمها <span dir='ltr'>Offlined</span> إلى اللغات العشر بذكائه الاصطناعي المحلي. ثم أرسلها عبر نموذج.",
   "fin_col_c9_b": "أنشئ جولة",
+  "fin_col_c10_t": "صحّح منارة أو عوّامة في الخرائط البحرية",
+  "fin_col_c10_d": "تأتي الخرائط البحرية في «البحار والمحيطات» من OpenStreetMap. إذا كانت منارة أو عوّامة أو علامة ملاحية ناقصة أو في غير مكانها، فصحّحها في OpenStreetMap وسيصل التصحيح إلى Offlined مع التحديث التالي.",
+  "fin_col_c10_b": "صحّحها في OpenStreetMap",
+  "fin_col_c10_b2": "اطّلع على OfflinedSeaCharts",
+  "fin_col_c11_t": "أبلغ عن تضريس بحري خاطئ",
+  "fin_col_c11_d": "الخنادق والحيود والجبال البحرية في «البحار والمحيطات»: إذا كان لأحدها اسم أو عمق أو مقالة ويكيبيديا خاطئة، فأخبرنا عبر نموذج.",
+  "fin_col_c11_b": "أبلغ",
+  "fin_col_c12_t": "المنظومة كلها في لمحة",
+  "fin_col_c12_d": "أي مستودع يغذّي كل جزء من Offlined، وبأي ترخيص، وكيف يمكنك المساهمة في كل منها.",
+  "fin_col_c12_b": "اطّلع على المنظومة",
   "adn_file_converter_name": "محوّل الملفات",
   "adn_file_converter_desc": "حوّل الصور والصوت والفيديو والمستندات والجداول وملفات PDF إلى صيغ أخرى، واضغط ملفات PDF أو قسّمها، أو ادمج عدة ملفات PDF وصور في ملف واحد. يحدث كل شيء على حاسوبك، وتُحفظ النتائج في Offlined Exports.",
   "adn_lan_share_name": "المشاركة على الشبكة المحلية",
@@ -5703,6 +5732,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Create a guided tour",
   "fin_col_c9_d": "Pick the stops in Wiki Flight («Guided Tours» → «My tours»), write your notes and Offlined translates them into the 10 languages with its local AI. Then send it with a form.",
   "fin_col_c9_b": "Create a tour",
+  "fin_col_c10_t": "Fix a lighthouse or buoy on the nautical charts",
+  "fin_col_c10_d": "The nautical charts in Seas & Oceans come from OpenStreetMap. If a lighthouse, buoy or beacon is missing or in the wrong place, fix it in OpenStreetMap and it will reach Offlined with the next update.",
+  "fin_col_c10_b": "Fix it in OpenStreetMap",
+  "fin_col_c10_b2": "See OfflinedSeaCharts",
+  "fin_col_c11_t": "Report a wrong undersea feature",
+  "fin_col_c11_d": "Trenches, ridges and seamounts in Seas & Oceans: if one has the wrong name, depth or Wikipedia article, tell us with a form.",
+  "fin_col_c11_b": "Report it",
+  "fin_col_c12_t": "The whole ecosystem at a glance",
+  "fin_col_c12_d": "Which repository feeds each part of Offlined, under which licence, and how you can help with each one.",
+  "fin_col_c12_b": "See the ecosystem",
   "adn_file_converter_name": "File converter",
   "adn_file_converter_desc": "Convert images, audio, video, documents, spreadsheets and PDFs to other formats, compress or split PDFs, or join several PDFs and images into one PDF. Everything happens on your computer; the results go to Offlined Exports.",
   "adn_lan_share_name": "Share on the local network",
@@ -6166,6 +6205,16 @@ window.OFFL_COPY = {
   "fin_col_c9_t": "Crea un tour guiado",
   "fin_col_c9_d": "Elige las paradas en Wiki Flight («Tours Guiados» → «Mis tours»), escribe tus notas y Offlined las traduce a los 10 idiomas con su IA local. Después lo envías con un formulario.",
   "fin_col_c9_b": "Crear un tour",
+  "fin_col_c10_t": "Corrige un faro o una boya de las cartas náuticas",
+  "fin_col_c10_d": "Las cartas náuticas de Mares y Océanos salen de OpenStreetMap. Si falta un faro, una boya o una baliza, o está mal puesto, corrígelo en OpenStreetMap y llegará a Offlined con la siguiente actualización.",
+  "fin_col_c10_b": "Corregir en OpenStreetMap",
+  "fin_col_c10_b2": "Ver OfflinedSeaCharts",
+  "fin_col_c11_t": "Avisa de un relieve submarino erróneo",
+  "fin_col_c11_d": "Fosas, dorsales y montes submarinos de Mares y Océanos: si uno tiene mal el nombre, la profundidad o su artículo de la Wikipedia, cuéntanoslo con un formulario.",
+  "fin_col_c11_b": "Avisar",
+  "fin_col_c12_t": "Todo el ecosistema de un vistazo",
+  "fin_col_c12_d": "Qué repositorio alimenta cada parte de Offlined, con qué licencia y cómo puedes colaborar en cada uno.",
+  "fin_col_c12_b": "Ver el ecosistema",
   "adn_file_converter_name": "Conversor de archivos",
   "adn_file_converter_desc": "Convierte imágenes, audio, vídeo, documentos, hojas de cálculo y PDF a otros formatos, comprime o separa PDF, o une varios PDF e imágenes en uno solo. Todo ocurre en tu ordenador; los resultados van a Offlined Exports.",
   "adn_lan_share_name": "Compartir en la red local",

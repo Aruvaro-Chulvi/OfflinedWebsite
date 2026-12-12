@@ -32,6 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import topics as topics_mod  # noqa: E402
 import news as news_mod  # noqa: E402
 import press as press_mod  # noqa: E402
+import ecosystem as eco_mod  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "index.blogger.html"
@@ -210,8 +211,12 @@ def only_own_language(rest, lang):
     return rest[:start] + json.dumps(keep, ensure_ascii=False, indent=1) + rest[end:]
 
 
-def build_page(lang, head_top, head_block, rest, guides="", topics=None):
+def build_page(lang, head_top, head_block, rest, guides="", topics=None, eco_slug=None):
     page = head_top + head_block + "\n" + hreflang_links() + only_own_language(rest, lang)
+    # Card «Todo el ecosistema» of the Collaborate section: link to this language's page
+    if eco_slug:
+        page = must_sub(r"href='/es/ecosistema/' data-ofl-eco='1'", f"href='/{lang}/{eco_slug}/'", page,
+                        "el enlace al ecosistema en Colabora", count=1)
     if guides:
         page = must_sub(r"(<footer class='footer'>)", guides + "\n\\1", page, "el pie de la web", count=1)
     if topics:
@@ -439,6 +444,10 @@ def main():
     tctx["press_slugs"] = {l: m["slug"] for l, (m, b) in press_mod.load(LANGS, topics_mod.parse).items()}
     for l, sl in tctx["press_slugs"].items():
         topics_mod.UI[l]["press"] = press_mod.load([l], topics_mod.parse)[l][0]["nav"]
+    eco_pages = eco_mod.load(LANGS, topics_mod.parse)
+    tctx["eco_slugs"] = {l: m["slug"] for l, (m, b) in eco_pages.items()}
+    for l, (m, b) in eco_pages.items():
+        topics_mod.UI[l]["eco"] = m["nav"]
 
     print("3/5 Generando páginas por idioma...")
     if DIST.exists():
@@ -450,8 +459,8 @@ def main():
         (DIST / l).mkdir()
         page = build_page(l, head_top, blocks[l], rest,
                           topics_mod.footer_links(l, tctx["topics"], (tctx.get("news_slugs") or {}).get(l),
-                                                  tctx["press_slugs"].get(l)),
-                          tctx["topics"])
+                                                  tctx["press_slugs"].get(l), tctx["eco_slugs"].get(l)),
+                          tctx["topics"], tctx["eco_slugs"].get(l))
         if "<b:" in page or "data:blog" in page:
             fail(f"quedan etiquetas de Blogger en /{l}/")
         (DIST / l / "index.html").write_text(page, encoding="utf-8", newline="")
@@ -471,6 +480,10 @@ def main():
     if pg:
         groups.append(pg)
         print(f"  Kit de prensa en {len(pg)} idiomas")
+    eg = eco_mod.build_ecosystem(DIST, tctx, topics_mod)
+    if eg:
+        groups.append(eg)
+        print(f"  Ecosistema en {len(eg)} idiomas")
     print(f"  {sum(len(g) for g in groups)} páginas de guías ({len(groups)} temas)")
     (DIST / "sitemap.xml").write_text(sitemap(groups), encoding="utf-8")
     (DIST / "robots.txt").write_text(ROBOTS, encoding="utf-8")

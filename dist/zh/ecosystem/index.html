@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='zh'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Offlined 生态系统：应用及其在 GitHub 上的开放项目</title>
+<meta name='description' content='Offlined 以及为它提供内容的开放仓库：插件、3D 地标、导览路线、沉船、海底地形、航海图、课程和维基树。每个项目是什么、采用什么许可证、如何参与。'/>
+<link rel='canonical' href='https://www.offlined.org/zh/ecosystem/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/ecosistema/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/ecosystem/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/ecosysteme/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/ecossistema/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/oekosystem/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/ecosistema/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/ecosystem/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/ecosystem/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/ecosystem/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/ecosystem/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/ecosystem/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='website'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/zh/ecosystem/'/>
+<meta property='og:title' content='Offlined 生态系统：应用及其在 GitHub 上的开放项目'/>
+<meta property='og:description' content='Offlined 以及为它提供内容的开放仓库：插件、3D 地标、导览路线、沉船、海底地形、航海图、课程和维基树。每个项目是什么、采用什么许可证、如何参与。'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.facts th{width:34%;color:var(--muted);font-weight:600}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:16px 0}
+.gallery figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.gallery img{border-radius:8px;max-width:100%;height:auto}.gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin:18px 0}
+.repo{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.repo h3{margin:0 0 .3em;font-size:1.1rem}.repo h3 a{color:var(--ink);text-decoration:none}.repo h3 a:hover{text-decoration:underline}
+.repo p{margin:.2em 0 .6em;font-size:.95rem}.repo dl{margin:0;font-size:.9rem;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.repo dt{color:var(--muted)}.repo dd{margin:0;color:var(--text)}
+.repo.off{opacity:.75}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Offlined 生态系统：应用及其在 GitHub 上的开放项目", "description": "Offlined 以及为它提供内容的开放仓库：插件、3D 地标、导览路线、沉船、海底地形、航海图、课程和维基树。每个项目是什么、采用什么许可证、如何参与。", "inLanguage": "zh", "url": "https://www.offlined.org/zh/ecosystem/", "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "生态系统", "item": "https://www.offlined.org/zh/ecosystem/"}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','zh')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/zh/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a>
+  <details class='langs'><summary>ZH ▾</summary><ul><li><a href='/es/ecosistema/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/ecosystem/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/ecosysteme/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/ecossistema/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/oekosystem/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/ecosistema/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/ecosystem/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/ecosystem/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/ecosystem/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/ecosystem/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/zh/'>Offlined</a> / 生态系统</nav>
+<h1>Offlined 生态系统</h1>
+<p class='lead'>Offlined 是一款 Windows 桌面应用，但你在里面看到的很多内容并不存放在应用本身：它们来自 GitHub 上的开放项目，任何人都可以查看、复用和改进。</p>
+
+<p>应用本身的代码不公开。围绕它有八个姊妹仓库，每个负责一部分内容：插件、Wiki Flight 的地标和导览路线、Wiki Submarine 的沉船、“海洋”中的海底地形和航海图、WikiAula 的课程以及维基树。每个仓库都有自己的许可证和参与方式。</p>
+
+<div class='box'><p style='margin:0'><strong>它们如何配合：</strong>每个仓库都在 GitHub 上发布数据（通常在其 <em>Releases</em> 页面）。当你在应用的相应板块中请求时，Offlined 会下载这些数据并保存到你的电脑上，之后无需联网即可使用。社区贡献在发布前都会经过人工审核：应用只下载已经通过审核的内容。</p></div>
+
+<h2>各个组成部分</h2>
+<div class='repos'>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>OFFLINED</a></h3>
+<p>应用本体：离线使用的维基百科、地图、本地 AI、办公套件和 3D 世界。它的仓库存放 README、下载文件和错误报告；代码不公开。</p>
+<dl>
+<dt>用于</dt><dd>整个应用</dd>
+<dt>许可证</dt><dd>专有软件（许可协议）：个人使用免费；职业用途需要付费许可证。不是开源软件。</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OFFLINED/issues'>报告错误或提出建议</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>github.com/Aruvaro-Chulvi/OFFLINED</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'>OfflinedAddons</a></h3>
+<p>Offlined 的插件（游戏、实用工具、办公工具）以及用来自己开发插件的 SDK。每个插件发布前都会经过审核和签名。</p>
+<dl>
+<dt>用于</dt><dd>“插件”菜单</dd>
+<dt>许可证</dt><dd>MIT（工具、SDK 和模板）；每个插件有自己的开放许可证（官方插件为 MIT）；目录：CC0</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons/blob/main/CONTRIBUTING.md'>如何贡献</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedAddons'>github.com/Aruvaro-Chulvi/OfflinedAddons</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'>OfflinedLandmarks3D</a></h3>
+<p>著名地标和建筑的 3D 模型，按真实尺寸建模，并放在地图上的实际位置。</p>
+<dl>
+<dt>用于</dt><dd>Wiki Flight</dd>
+<dt>许可证</dt><dd>模型：CC BY 4.0（或 CC0）；代码：MIT</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D/blob/main/CONTRIBUTING.md'>如何贡献（以及征集中的地标）</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D'>github.com/Aruvaro-Chulvi/OfflinedLandmarks3D</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'>OfflinedTours</a></h3>
+<p>导览路线：包含站点和备注的路线，由社区创建，并翻译成 10 种语言。</p>
+<dl>
+<dt>用于</dt><dd>Wiki Flight →“导览游”</dd>
+<dt>许可证</dt><dd>每条路线为 CC BY 4.0 或 CC0（由作者选择）；代码：MIT；索引：CC0</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours/blob/main/CONTRIBUTING.md'>如何创建路线</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedTours'>github.com/Aruvaro-Chulvi/OfflinedTours</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'>OfflinedSea3DModels</a></h3>
+<p>沉船、沉没的飞机和礁石的 3D 模型，附有位置、深度和航向。</p>
+<dl>
+<dt>用于</dt><dd>Wiki Submarine</dd>
+<dt>许可证</dt><dd>模型：CC BY 4.0（或 CC0）；目录：CC0；代码：MIT</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels/blob/main/CONTRIBUTING.md'>如何贡献</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels'>github.com/Aruvaro-Chulvi/OfflinedSea3DModels</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'>OfflinedSeafloor</a></h3>
+<p>全球海底地形（GEBCO 网格）以及 5000 多个有名称的海底地形，其中许多链接到对应的维基百科条目。</p>
+<dl>
+<dt>用于</dt><dd>世界 → 海洋（海底地形）</dd>
+<dt>许可证</dt><dd>数据：CC BY-NC-SA 4.0（非商业）；脚本：PolyForm Noncommercial 1.0.0</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor/issues/new/choose'>报告错误的海底地形</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeafloor'>github.com/Aruvaro-Chulvi/OfflinedSeafloor</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'>OfflinedSeaCharts</a></h3>
+<p>OpenStreetMap 中的航海标志（灯塔、浮标、航标、港口和危险物），每个国家一个小文件。</p>
+<dl>
+<dt>用于</dt><dd>世界 → 海洋（航海图）</dd>
+<dt>许可证</dt><dd>数据：© OpenStreetMap 贡献者，ODbL 1.0；脚本：PolyForm Noncommercial 1.0.0</dd>
+<dt>参与</dt><dd><a href='https://www.openstreetmap.org/fixthemap'>在 OpenStreetMap 中修正航标</a> · <a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts/issues/new/choose'>数据包问题</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts'>github.com/Aruvaro-Chulvi/OfflinedSeaCharts</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'>OfflinedWikiClassroom</a></h3>
+<p>无需联网的互动学校课程（6 到 18 岁），以及社区编写的课程。它在 GitHub 上叫 WikiClassroom。</p>
+<dl>
+<dt>用于</dt><dd>维基 → WikiAula</dd>
+<dt>许可证</dt><dd>内容：CC BY-SA 4.0；构建工具包：MIT</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom/blob/main/CONTRIBUTING.md'>如何编写课程</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom'>github.com/Aruvaro-Chulvi/OfflinedWikiClassroom</a></dd>
+</dl>
+</article>
+<article class='repo'>
+<h3><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'>OfflinedWikiTrees</a></h3>
+<p>以互动树形式呈现的维基百科主题，共 10 种语言，另有社区创建的树。</p>
+<dl>
+<dt>用于</dt><dd>维基 → 维基树</dd>
+<dt>许可证</dt><dd>树：CC BY-NC-SA 4.0（非商业）；查看器：PolyForm Noncommercial 1.0.0；社区树：CC BY 4.0 或 CC0</dd>
+<dt>参与</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees/blob/main/CONTRIBUTING.md'>如何创建一棵树</a></dd>
+<dt>GitHub</dt><dd><a href='https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees'>github.com/Aruvaro-Chulvi/OfflinedWikiTrees</a></dd>
+</dl>
+</article>
+</div>
+<p class='note'>OfflinedAgents 是以前存放 AI 智能体的仓库，现已停用，不再接受贡献。</p>
+
+<h2>许可证一览</h2>
+<p>每个部分都采用最适合其内容的许可证，所以整体就像一幅拼图。简单来说：</p>
+<ul>
+<li><strong>应用</strong>不是开源软件：根据其<a href='https://github.com/Aruvaro-Chulvi/OFFLINED/blob/HEAD/LICENSE.md'>许可协议</a>，个人使用免费；学校、企业和其他职业用途需要付费许可证，未经许可不得再分发。</li>
+<li><strong>可自由用于任何用途，包括商业用途：</strong>地标和沉船的 3D 模型以及导览路线（CC BY 4.0 或 CC0：注明作者即可）、WikiAula 课程（CC BY-SA 4.0：注明作者，并以相同许可证分享你的修改）以及各类目录（CC0）。</li>
+<li><strong>OpenStreetMap 数据：</strong>航海图是 OpenStreetMap 的摘录，采用 ODbL 许可证。你可以将其用于任何用途，包括商业用途，但需注明 OpenStreetMap，并让由此衍生的数据库继续采用 ODbL。</li>
+<li><strong>仅限非商业用途：</strong>维基树和海底地形数据包（CC BY-NC-SA 4.0）。你可以在非商业用途下使用、分享和改编它们，并注明作者；商业用途由作者保留。原始的 GEBCO 网格属于公有领域，仍可从 gebco.net 获取。</li>
+<li><strong>代码</strong>（工具、SDK、工具包和脚本）：OfflinedAddons、OfflinedLandmarks3D、OfflinedTours、OfflinedSea3DModels 以及 WikiClassroom 的工具包采用 MIT；OfflinedSeafloor 和 OfflinedSeaCharts 的脚本以及维基树查看器采用 PolyForm Noncommercial 1.0.0（仅限非商业用途）。</li>
+<li><strong>你贡献的内容</strong>（模型、路线、树）采用你从各项目接受的许可证中选择的那一个，通常是 CC BY 4.0 或 CC0，并署上你的名字。</li>
+</ul>
+<p class='note'>本摘要仅供参考：以各仓库的 LICENSE（及 NOTICE）文件为准。</p>
+
+<h2>如何参与</h2>
+<p>几乎所有事情都不需要会编程：只要一个免费的 GitHub 账号就够了，每个项目都有自己的“如何贡献”指南。首页逐一列出了最简单的参与方式：<a href='/zh/#s-collab'>参与 Offlined</a>。也可以给我们写信：<a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a>。</p>
+
+
+</main>
+<footer>
+  <p><a href='/zh/'>返回 Offlined</a> · <a href='/zh/news/'>更新动态</a> · <a href='/feed.xml'>RSS</a> · <a href='/zh/press/'>媒体</a> · <a href='/zh/ecosystem/'>生态系统</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined 与维基媒体基金会及 Kiwix 无任何关联。</p>
+</footer>
+</body>
+</html>
