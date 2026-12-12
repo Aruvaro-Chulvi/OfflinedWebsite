@@ -94,6 +94,11 @@ h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
 h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
 .lead{font-size:1.2rem;color:var(--ink);opacity:.9}
 .hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
 .side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
 @media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
 h2{clear:both}
@@ -164,12 +169,72 @@ def wiki_table(lang, sizes, names):
             f"<tbody>{''.join(rows)}</tbody></table>")
 
 
+# Tutorial videos on YouTube (channel @Offlined_org). Spanish pages show the
+# Spanish video; every other language the English one (with subtitles in 10 languages).
+VIDEOS = {
+    "wikipedia":   {"es": ("Lln4NogHGKc", "Cómo tener la Wikipedia SIN INTERNET en tu PC (gratis, Windows)"),
+                    "en": ("Gxw6h8I_q74", "How to get Wikipedia OFFLINE on your PC (free, Windows)"),
+                    "poster": "wikipedia", "dur": "PT1M5S"},
+    "ia-local":    {"es": ("OfReyVqwYVc", "IA en tu PC SIN INTERNET: un chat privado que cita la Wikipedia (gratis)"),
+                    "en": ("Q4fBGrDkRx0", "AI on your PC WITHOUT INTERNET: a private chat that cites Wikipedia (free)"),
+                    "poster": "ia-local", "dur": "PT1M"},
+    "mapas":       {"es": ("rSZ40mTmT1A", "Mapas del mundo SIN INTERNET en tu PC… y vuela sobre ellos en 3D"),
+                    "en": ("_7SuM6dBkdg", "World maps WITHOUT INTERNET on your PC… and fly over them in 3D"),
+                    "poster": "mapas", "dur": "PT47S"},
+}
+VIDEOS["wiki-flight"] = VIDEOS["mapas"]
+VIDEO_DATE = "2026-12-12"
+VIDEO_UI = {
+    "es": ("Ver el vídeo (1 min)", "Se carga desde YouTube al pulsar.", "Verlo en YouTube"),
+    "en": ("Watch the video (1 min)", "Loads from YouTube when you press play.", "Watch on YouTube"),
+    "fr": ("Voir la vidéo (1 min, en anglais, sous-titrée)", "Se charge depuis YouTube quand vous appuyez.", "Voir sur YouTube"),
+    "pt": ("Ver o vídeo (1 min, em inglês, com legendas)", "Carrega do YouTube quando carregar no play.", "Ver no YouTube"),
+    "de": ("Video ansehen (1 Min., Englisch mit Untertiteln)", "Wird erst beim Abspielen von YouTube geladen.", "Auf YouTube ansehen"),
+    "it": ("Guarda il video (1 min, in inglese, sottotitolato)", "Si carica da YouTube quando premi play.", "Guarda su YouTube"),
+    "zh": ("观看视频（1 分钟，英语，带字幕）", "点击播放时才会从 YouTube 加载。", "在 YouTube 上观看"),
+    "hi": ("वीडियो देखें (1 मिनट, अंग्रेज़ी, उपशीर्षक सहित)", "चलाने पर ही YouTube से लोड होता है।", "YouTube पर देखें"),
+    "ar": ("شاهد الفيديو (دقيقة واحدة، بالإنجليزية مع ترجمة)", "يُحمَّل من YouTube عند الضغط على التشغيل فقط.", "شاهده على YouTube"),
+    "ru": ("Смотреть видео (1 мин, на английском, с субтитрами)", "Загружается с YouTube только после нажатия.", "Смотреть на YouTube"),
+}
+
+
+def video_block(topic, lang, site):
+    """Lightweight video: a local poster that only loads YouTube (nocookie) on click.
+    Returns (html, VideoObject for JSON-LD) or ("", None)."""
+    v = VIDEOS.get(topic)
+    if not v:
+        return "", None
+    vl = "es" if lang == "es" else "en"
+    vid, title = v[vl]
+    label, note, yt = VIDEO_UI[lang]
+    poster = f"/video/{v['poster']}-{vl}.jpg"
+    cc = "" if lang in ("es", "en") else f"&amp;cc_load_policy=1&amp;cc_lang_pref={lang}&amp;hl={lang}"
+    src = f"https://www.youtube-nocookie.com/embed/{vid}?autoplay=1&amp;rel=0{cc}"
+    t = html.escape(title, quote=True)
+    out = (f"<figure class='vid'><button type='button' class='vid-play' aria-label='{html.escape(label, quote=True)}' "
+           f"onclick=\"this.outerHTML='&lt;iframe src=&quot;{src}&quot; title=&quot;{t}&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture; fullscreen&quot; allowfullscreen&gt;&lt;/iframe&gt;'\">"
+           f"<img src='{poster}' alt='{t}' width='960' height='540' loading='lazy'/><span class='vid-btn' aria-hidden='true'>▶</span></button>"
+           f"<figcaption><strong>{html.escape(label)}</strong> · {html.escape(note)} "
+           f"<a href='https://www.youtube.com/watch?v={vid}' rel='noopener'>{html.escape(yt)}</a></figcaption></figure>")
+    ld = {"@type": "VideoObject", "name": title, "description": title, "inLanguage": vl,
+          "thumbnailUrl": f"{site}{poster}", "uploadDate": VIDEO_DATE, "duration": v["dur"],
+          "embedUrl": f"https://www.youtube-nocookie.com/embed/{vid}",
+          "url": f"https://www.youtube.com/watch?v={vid}", "publisher": {"@id": f"{site}/#org"}}
+    return out, ld
+
+
 def render(topic, lang, meta, body, ctx):
     u = UI[lang]
     site, langs, names = ctx["site"], ctx["langs"], ctx["names"]
     versions = ctx["topics"][topic]
     url = f"{site}/{lang}/{meta['slug']}/"
 
+    vhtml, vld = video_block(topic, lang, site)
+    if vhtml:
+        if re.search(r"<img class='hero'[^>]*/>", body):
+            body = re.sub(r"<img class='hero'[^>]*/>", lambda m: vhtml, body, count=1)
+        else:
+            body = re.sub(r"(<p class='lead'>.*?</p>)", lambda m: m.group(1) + "\n\n" + vhtml, body, count=1, flags=re.S)
     body = body.replace("{{wiki_sizes}}", wiki_table(lang, ctx["wiki_sizes"], names))
     body = body.replace("{{download}}", f"<div class='cta'><a class='btn' href='{ctx['download']}'>{u['download']}</a>"
                                         f"<div class='note'>{u['dl_note']}</div></div>")
@@ -206,6 +271,8 @@ def render(topic, lang, meta, body, ctx):
     ]}
     if faq:
         ld["@graph"].append({"@type": "FAQPage", "mainEntity": faq})
+    if vld:
+        ld["@graph"].append(vld)
 
     slugs = {l: versions[l][0]["slug"] for l in langs if l in versions}
     return page_shell(lang, meta["title"], meta["description"], url, slugs, body, ld, ctx,
