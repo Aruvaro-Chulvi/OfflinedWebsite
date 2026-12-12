@@ -47,6 +47,30 @@ LANG_NAMES = {"es": "Español", "en": "English", "fr": "Français", "pt": "Portu
               "ar": "العربية", "ru": "Русский"}
 DOWNLOAD_URL = "https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest"
 
+# ---------------------------------------------------------------- structured data (schema.org)
+# Official profiles of Offlined: Google and AI assistants join them into one entity.
+# Add the Wikidata item (https://www.wikidata.org/wiki/Q...) and the AlternativeTo page
+# (https://alternativeto.net/software/offlined/about/) here once they exist and are approved.
+ORG_SAME_AS = [
+    "https://x.com/Offlined_org",
+    "https://www.youtube.com/@Offlined_org",
+    "https://www.reddit.com/r/Offlined/",
+    "https://github.com/Aruvaro-Chulvi/OFFLINED",
+    "https://sourceforge.net/projects/offlined/",
+    "https://archive.org/details/offlined-v4.0.0",
+]
+APP_SAME_AS = [
+    "https://github.com/Aruvaro-Chulvi/OFFLINED",
+    "https://sourceforge.net/projects/offlined/",
+    "https://archive.org/details/offlined-v4.0.0",
+]
+LOGO_URL = f"{SITE}/press/offlined-logo-300.png"
+PEOPLE = [
+    {"@type": "Person", "@id": f"{SITE}/#alvaro", "name": "Álvaro C. Chulvi",
+     "sameAs": ["https://github.com/Aruvaro-Chulvi", "https://alternativeto.net/user/alvaro-c-chulvi/"]},
+    {"@type": "Person", "@id": f"{SITE}/#eric", "name": "Eric Uguet"},
+]
+
 
 def page_url(lang):
     return f"{SITE}/{lang}/"
@@ -211,6 +235,42 @@ def only_own_language(rest, lang):
     return rest[:start] + json.dumps(keep, ensure_ascii=False, indent=1) + rest[end:]
 
 
+LD_RE = re.compile(r"(<script type=['\"]application/ld\+json['\"]>)(.*?)(</script>)", re.S)
+
+
+def enrich_structured_data(page):
+    """Completes the home page's Organization and SoftwareApplication nodes: every official
+    profile in sameAs, the logo, and the creators as Person nodes linked by @id."""
+    found = set()
+
+    def fix(m):
+        try:
+            data = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        graph = data.get("@graph", [data])
+        for node in graph:
+            t = node.get("@type")
+            if t == "Organization" and node.get("@id") == f"{SITE}/#org":
+                node["sameAs"] = list(dict.fromkeys(node.get("sameAs", []) + ORG_SAME_AS))
+                node["logo"] = {"@type": "ImageObject", "url": LOGO_URL, "width": 300, "height": 300}
+                node["founder"] = [{"@id": p["@id"]} for p in PEOPLE]
+                found.add("org")
+            elif t == "SoftwareApplication" and node.get("@id") == f"{SITE}/#app":
+                node["sameAs"] = list(dict.fromkeys(node.get("sameAs", []) + APP_SAME_AS))
+                node["author"] = [{"@id": p["@id"]} for p in PEOPLE]
+                found.add("app")
+        if "org" in found and "people" not in found and "@graph" in data:
+            data["@graph"].extend(PEOPLE)
+            found.add("people")
+        return m.group(1) + json.dumps(data, ensure_ascii=False) + m.group(3)
+
+    page = LD_RE.sub(fix, page)
+    if found != {"org", "app", "people"}:
+        fail(f"datos estructurados incompletos en la portada: {sorted(found)}")
+    return page
+
+
 def build_page(lang, head_top, head_block, rest, guides="", topics=None, eco_slug=None):
     page = head_top + head_block + "\n" + hreflang_links() + only_own_language(rest, lang)
     # Card «Todo el ecosistema» of the Collaborate section: link to this language's page
@@ -231,6 +291,7 @@ def build_page(lang, head_top, head_block, rest, guides="", topics=None, eco_slu
                     page, "<html>", count=1)
     # Social cards and structured data need absolute image URLs
     page = page.replace("content='/img/", f"content='{SITE}/img/").replace('": "/img/', f'": "{SITE}/img/')
+    page = enrich_structured_data(page)
     page = must_sub(r"<head>\s*", "<head>\n" + PAGE_LANG_SCRIPT.format(l=lang), page, "<head>", count=1)
     return page
 
