@@ -280,7 +280,8 @@ def build_page(lang, head_top, head_block, rest, guides="", topics=None, eco_slu
     page = must_sub(r"(<link href='/fonts/base\.css' rel='stylesheet'/>)", lambda m: m.group(1) + topics_mod.script_font(lang),
                     page, "la hoja de fuentes", count=1)
     if guides:
-        page = must_sub(r"(<footer class='footer'>)", guides + "\n\\1", page, "el pie de la web", count=1)
+        # Dentro de <main>: el pie es fijo y tapa lo que quede después (main ya deja sitio con su padding)
+        page = must_sub(r"(</main>\s*<footer class='footer'>)", lambda m: guides + "\n" + m.group(1), page, "el pie de la web", count=1)
     if topics:
         page = topics_mod.inject_section_links(page, lang, topics)
     page = page.replace(f"{SITE}/?lang={lang}", page_url(lang))

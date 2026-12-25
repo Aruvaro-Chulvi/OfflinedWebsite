@@ -146,7 +146,7 @@ def load_topics(langs):
     if not PAGES.exists():
         return topics
     order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight",
-             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos"]
+             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos", "datos-dinero"]
     dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
                   key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for d in dirs:
