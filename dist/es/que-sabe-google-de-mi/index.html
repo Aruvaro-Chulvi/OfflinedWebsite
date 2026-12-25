@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Qué sabe Google de mí: cómo verlo, descargarlo y borrarlo · Offlined</title>
+<meta name='description' content='Qué datos guarda Google de ti, para qué los usa y cómo verlos, descargarlos, limitarlos o borrarlos paso a paso. Con enlaces directos y fuentes oficiales.'/>
+<link rel='canonical' href='https://www.offlined.org/es/que-sabe-google-de-mi/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/que-sabe-google-de-mi/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/es/que-sabe-google-de-mi/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/es/que-sabe-google-de-mi/'/>
+<meta property='og:title' content='Qué sabe Google de mí: cómo verlo, descargarlo y borrarlo · Offlined'/>
+<meta property='og:description' content='Qué datos guarda Google de ti, para qué los usa y cómo verlos, descargarlos, limitarlos o borrarlos paso a paso. Con enlaces directos y fuentes oficiales.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Qué sabe Google de ti y cómo borrarlo", "description": "Qué datos guarda Google de ti, para qué los usa y cómo verlos, descargarlos, limitarlos o borrarlos paso a paso. Con enlaces directos y fuentes oficiales.", "inLanguage": "es", "url": "https://www.offlined.org/es/que-sabe-google-de-mi/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/es/"}, {"@type": "ListItem", "position": 2, "name": "Qué sabe Google de ti y cómo borrarlo", "item": "https://www.offlined.org/es/que-sabe-google-de-mi/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo puedo ver todo lo que Google sabe de mí?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Entra en myactivity.google.com para ver tu historial y en myadcenter.google.com para ver qué se usa en tus anuncios. Para tener una copia de los datos de tu cuenta, usa takeout.google.com.</p>"}}, {"@type": "Question", "name": "¿El modo incógnito evita que Google me vea?", "acceptedAnswer": {"@type": "Answer", "text": "<p>No del todo. El modo incógnito evita que el historial se quede guardado en tu navegador, pero las webs que visitas, tu proveedor de internet y los servicios en los que inicies sesión pueden seguir viendo tu actividad.</p>"}}, {"@type": "Question", "name": "Si borro mi historial, ¿desaparece al momento?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Deja de verse en tu cuenta, pero el borrado completo suele tardar unos dos meses, y las copias de seguridad pueden conservarlo hasta seis meses, según Google.</p>"}}, {"@type": "Question", "name": "¿Qué pierdo si elimino mi cuenta de Google?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Los correos, archivos, calendarios, fotos y compras de esa cuenta, además del acceso a Gmail, Drive y Google Play. Descarga antes tus datos con Takeout y cambia el correo en las webs donde lo uses para entrar.</p>"}}, {"@type": "Question", "name": "¿Google sabe cosas de mí aunque no tenga cuenta?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Puede recoger datos asociados a tu navegador o a tu dispositivo, por ejemplo mediante cookies, también en webs que usan sus anuncios o su analítica.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','es')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/es/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descargar Offlined</a>
+  <details class='langs'><summary>ES ▾</summary><ul><li><a href='/es/que-sabe-google-de-mi/' hreflang='es' lang='es'>Español</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/es/'>Offlined</a> / Guías</nav>
+<h1>Qué sabe Google de ti y cómo borrarlo</h1>
+
+<p class='lead'>Si usas el buscador, YouTube, Maps, Gmail o un móvil Android, Google guarda datos sobre lo que haces. La buena noticia es que puedes verlos casi todos, descargarlos y borrarlos. Aquí tienes qué guarda, para qué lo usa y qué puedes cambiar hoy mismo.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>Si solo tienes cinco minutos</h2>
+<ol class='steps'>
+  <li><strong>Mira tu historial</strong> en <a href='https://myactivity.google.com/' rel='noopener'>myactivity.google.com</a>. Es la mejor forma de hacerte una idea.</li>
+  <li><strong>Activa la eliminación automática</strong> para que lo antiguo se borre solo.</li>
+  <li><strong>Desactiva los anuncios personalizados</strong> en <a href='https://myadcenter.google.com/' rel='noopener'>myadcenter.google.com</a>.</li>
+</ol>
+</div>
+
+<h2>Qué datos recoge Google</h2>
+<p>Esto es lo que dice su propia <a href='https://policies.google.com/privacy?hl=es' rel='noopener'>política de privacidad</a>. Lo que tenga de ti depende de qué servicios uses y de cómo tengas los ajustes.</p>
+<table>
+<thead><tr><th>Tipo de dato</th><th>Ejemplos</th></tr></thead>
+<tbody>
+<tr><td><strong>Lo que haces</strong></td><td>Búsquedas, vídeos que ves, compras, personas con las que te comunicas y el historial de Chrome si lo sincronizas con tu cuenta</td></tr>
+<tr><td><strong>Lo que creas o recibes</strong></td><td>Correos, fotos, vídeos, documentos y comentarios</td></tr>
+<tr><td><strong>Dónde estás</strong></td><td>GPS, dirección IP, redes wifi y antenas cercanas, y los sitios que marcas como casa o trabajo</td></tr>
+<tr><td><strong>Tus aparatos</strong></td><td>Modelo, sistema, navegador, identificadores y red móvil</td></tr>
+<tr><td><strong>Llamadas y mensajes</strong></td><td>Números, fechas y duración, si usas sus servicios para llamar o escribir</td></tr>
+</tbody>
+</table>
+<p>También puede recibir datos de otras webs y aplicaciones que usan sus anuncios o Google Analytics, aunque en ese momento no estés en una página de Google.</p>
+
+<h2>Para qué los usa</h2>
+<p>Para que sus servicios funcionen, para mejorarlos, para protegerlos y para personalizar lo que ves, incluidos los anuncios. La publicidad es su gran negocio: en el último trimestre de 2025 ingresó por ella 82.300 millones de dólares, <strong>unos 72 de cada 100 dólares</strong> de los 113.800 millones que ingresó Alphabet, su empresa matriz.</p>
+
+<h3>¿Google vende mis datos?</h3>
+<p>Google afirma que <a href='https://safety.google/intl/es/privacy/ads-and-data/' rel='noopener'>nunca vende tu información personal</a>. Su negocio es otro: los anunciantes pagan por mostrar anuncios al público que les interesa, y Google usa lo que sabe para decidir a quién se los enseña. El anunciante no recibe tu nombre ni tu correo, salvo que tú lo pidas.</p>
+
+<h3>¿Lee mi Gmail para ponerme anuncios?</h3>
+<p>Según su política, no usa el contenido de Gmail, Drive ni Google Fotos para personalizar anuncios, a menos que tú permitas que otros servicios de Google usen esos datos. Tampoco usa categorías sensibles, como la salud, la religión o la orientación sexual.</p>
+
+<h2>Cómo ver lo que sabe de ti</h2>
+<ul>
+  <li><strong><a href='https://myactivity.google.com/' rel='noopener'>Mi Actividad</a>:</strong> tus búsquedas, los vídeos que has visto y las aplicaciones que has usado, día a día.</li>
+  <li><strong><a href='https://myadcenter.google.com/' rel='noopener'>Mi centro de anuncios</a>:</strong> qué se usa para elegir los anuncios que ves.</li>
+  <li><strong><a href='https://myaccount.google.com/data-and-privacy' rel='noopener'>Datos y privacidad</a>:</strong> el resto de ajustes de tu cuenta, todos juntos.</li>
+  <li><strong>Cronología de Maps:</strong> los sitios donde has estado. Viene desactivada y hoy se guarda en tu móvil, así que se mira desde la aplicación de Maps y no desde el ordenador.</li>
+</ul>
+
+<h2>Cómo descargar todos tus datos</h2>
+<p>Hazlo antes de borrar nada. La herramienta oficial se llama Google Takeout.</p>
+<ol class='steps'>
+  <li>Entra en <a href='https://takeout.google.com/' rel='noopener'>takeout.google.com</a> y marca lo que quieras guardar.</li>
+  <li>Pulsa <strong>Siguiente paso</strong> y elige cómo recibirlo. Lo más sencillo es un enlace por correo y archivos .zip.</li>
+  <li>Pulsa <strong>Crear exportación</strong> y espera el aviso. Puede tardar desde unos minutos hasta varios días.</li>
+  <li>Descárgalo pronto: el archivo caduca en unos siete días.</li>
+</ol>
+<p class='note'>Descargar tus datos no los borra de Google. Son dos pasos distintos.</p>
+
+<h2>Cómo borrar tu historial</h2>
+<h3>Borrar lo que ya hay</h3>
+<p>En <a href='https://myactivity.google.com/' rel='noopener'>Mi Actividad</a>, pulsa <strong>Eliminar</strong>, elige <strong>Desde siempre</strong> y confirma. También puedes borrar solo unas fechas o un producto concreto.</p>
+<h3>Que se borre solo</h3>
+<p>En <a href='https://myaccount.google.com/data-and-privacy' rel='noopener'>Datos y privacidad</a>, busca <strong>Configuración del historial</strong>, entra en cada tipo de actividad y elige <strong>Eliminación automática</strong>.</p>
+<h3>Que deje de guardarse</h3>
+<p>En la misma página puedes desactivar <strong>Actividad en la Web y en Aplicaciones</strong>. Al hacerlo, fíjate en las dos opciones: <strong>Desactivar</strong> conserva lo antiguo y permite seguir usándolo; <strong>Desactivar y eliminar actividad</strong> también lo borra. A cambio, perderás parte de las sugerencias y resultados a tu medida.</p>
+<h3>Cuánto tarda en desaparecer</h3>
+<p>Google explica que el borrado completo <a href='https://policies.google.com/technologies/retention?hl=es' rel='noopener'>suele tardar unos dos meses</a>, y que sus copias de seguridad pueden conservar los datos hasta seis.</p>
+
+<h2>Cómo desactivar los anuncios personalizados</h2>
+<ol class='steps'>
+  <li>Entra en <a href='https://myadcenter.google.com/' rel='noopener'>Mi centro de anuncios</a>.</li>
+  <li>Junto a <strong>Anuncios personalizados</strong>, elige <strong>Desactivar</strong> y confirma.</li>
+  <li>Haz lo mismo con las webs ajenas a Google en <a href='https://adssettings.google.com/partnerads' rel='noopener'>los ajustes de partners</a>.</li>
+</ol>
+<p>Seguirás viendo anuncios, pero no elegidos a partir de tus datos.</p>
+
+<h2>¿Y lo que le cuento a Gemini?</h2>
+<p>Las conversaciones con su IA tienen <a href='https://support.google.com/gemini/answer/13594961?hl=es' rel='noopener'>reglas propias</a>:</p>
+<ul>
+  <li>Se guardan 18 meses si no cambias nada. Puedes bajarlo a 3 meses.</li>
+  <li>Personas contratadas por Google revisan algunas. Esas se conservan hasta tres años, separadas de tu cuenta, <strong>aunque borres tu historial</strong>.</li>
+  <li>Con el historial desactivado, las nuevas se guardan unos dos meses.</li>
+</ul>
+<p>La regla práctica: no le cuentes a una IA en la nube nada que no quieras que lea otra persona.</p>
+
+<h2>Dos casos que conviene conocer</h2>
+<ul>
+  <li><strong>Francia, septiembre de 2025.</strong> La autoridad de protección de datos <a href='https://www.cnil.fr/en/closure-injunction-google' rel='noopener'>multó a Google con 325 millones de euros</a> y le ordenó cambiar dos cosas: los anuncios que aparecían entre los correos de Gmail sin consentimiento y la información sobre cookies al crear una cuenta. Google hizo los cambios, y ese requerimiento se cerró en septiembre de 2026.</li>
+  <li><strong>Estados Unidos, septiembre de 2025.</strong> Un jurado <a href='https://www.cbsnews.com/news/google-ordered-pay-425-million-privacy-tracking-case' rel='noopener'>la condenó a pagar 425,7 millones de dólares</a> por seguir recogiendo datos de aplicaciones de personas que habían desactivado ese seguimiento. Google anunció que recurriría y sostiene que se malinterpretó cómo funcionan sus productos.</li>
+</ul>
+
+<h2>Cómo depender menos de Google</h2>
+<p>No hace falta dejarlo todo de golpe. Empieza por lo que menos te cueste:</p>
+<ul>
+  <li><strong>Usa otro buscador</strong> para el día a día y deja Google para cuando no encuentres algo.</li>
+  <li><strong>No inicies sesión</strong> en el navegador si no lo necesitas.</li>
+  <li><strong>Revisa los permisos de ubicación</strong> de tu móvil, aplicación por aplicación.</li>
+  <li><strong>Guarda en casa lo importante.</strong> Lo que está en tu ordenador no pasa por los servidores de nadie.</li>
+</ul>
+<p>Para esto último hicimos <a href='/es/'>Offlined</a>, una aplicación gratuita para Windows que funciona sin internet y sin cuentas. Puede abrir los archivos de Google Takeout y colocar tu correo, contactos, calendario, fotos y notas en tu propio PC. También trae <a href='/es/ia-local-sin-internet/'>una IA que funciona dentro de tu ordenador</a> y <a href='/es/mapas-sin-conexion/'>mapas sin conexión</a>.</p>
+
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo puedo ver todo lo que Google sabe de mí?</summary><p>Entra en myactivity.google.com para ver tu historial y en myadcenter.google.com para ver qué se usa en tus anuncios. Para tener una copia de los datos de tu cuenta, usa takeout.google.com.</p></details>
+<details><summary>¿El modo incógnito evita que Google me vea?</summary><p>No del todo. El modo incógnito evita que el historial se quede guardado en tu navegador, pero las webs que visitas, tu proveedor de internet y los servicios en los que inicies sesión pueden seguir viendo tu actividad.</p></details>
+<details><summary>Si borro mi historial, ¿desaparece al momento?</summary><p>Deja de verse en tu cuenta, pero el borrado completo suele tardar unos dos meses, y las copias de seguridad pueden conservarlo hasta seis meses, según Google.</p></details>
+<details><summary>¿Qué pierdo si elimino mi cuenta de Google?</summary><p>Los correos, archivos, calendarios, fotos y compras de esa cuenta, además del acceso a Gmail, Drive y Google Play. Descarga antes tus datos con Takeout y cambia el correo en las webs donde lo uses para entrar.</p></details>
+<details><summary>¿Google sabe cosas de mí aunque no tenga cuenta?</summary><p>Puede recoger datos asociados a tu navegador o a tu dispositivo, por ejemplo mediante cookies, también en webs que usan sus anuncios o su analítica.</p></details>
+
+
+<div class='box'>
+<p style='margin:0'><strong>¿Y esta página?</strong> No usa cookies, ni analítica, ni nada de Google. No sabemos que has estado aquí. Solo GitHub, donde está alojada, recibe tu dirección IP para poder enviártela.</p>
+</div>
+
+<h2>Fuentes</h2>
+<ul class='note'>
+  <li>Google: <a href='https://policies.google.com/privacy?hl=es' rel='noopener'>política de privacidad</a> (versión del 10 de diciembre de 2026), <a href='https://policies.google.com/technologies/retention?hl=es' rel='noopener'>conservación de datos</a>, <a href='https://support.google.com/accounts/answer/3024190?hl=es' rel='noopener'>Takeout</a>, <a href='https://support.google.com/accounts/answer/465?hl=es' rel='noopener'>borrar la actividad</a>, <a href='https://support.google.com/accounts/answer/54068?hl=es' rel='noopener'>Actividad en la Web y en Aplicaciones</a>, <a href='https://support.google.com/maps/answer/6258979?hl=es' rel='noopener'>cronología de Maps</a>, <a href='https://support.google.com/My-Ad-Center-Help/answer/12155656?hl=es' rel='noopener'>anuncios personalizados</a> y <a href='https://support.google.com/accounts/answer/32046?hl=es' rel='noopener'>eliminar la cuenta</a>.</li>
+  <li>Alphabet: <a href='https://s206.q4cdn.com/479360582/files/doc_financials/2025/q4/2025q4-alphabet-earnings-release.pdf' rel='noopener'>resultados del cuarto trimestre de 2025</a>.</li>
+</ul>
+<p class='note'>Revisado el 26 de diciembre de 2026. Google cambia sus menús a menudo: si algo no coincide, busca el nombre del ajuste en tu cuenta. Offlined no está afiliado a Google.</p>
+
+<nav class='more box'><h2 style='margin-top:0'>Otras guías</h2><ul><li><a href='/es/wikipedia-sin-conexion/'>Wikipedia sin conexión</a></li><li><a href='/es/ia-local-sin-internet/'>IA local sin internet</a></li><li><a href='/es/mapas-sin-conexion/'>Mapas sin conexión</a></li><li><a href='/es/ordenador-seguro-para-ninos/'>Ordenador seguro para niños</a></li><li><a href='/es/kit-digital-emergencias/'>Kit digital para emergencias</a></li><li><a href='/es/vuela-sobre-el-mundo-en-3d/'>Vuela sobre el mundo en 3D</a></li><li><a href='/es/wikipedia-en-un-usb/'>La Wikipedia en un USB</a></li><li><a href='/es/alternativas-a-chatgpt-sin-internet/'>Alternativas a ChatGPT sin internet</a></li><li><a href='/es/kiwix-internet-in-a-box-offlined/'>Kiwix, Internet-in-a-Box u Offlined</a></li><li><a href='/es/que-ia-cabe-en-mi-pc/'>¿Qué IA cabe en mi PC?</a></li><li><a href='/es/cuanto-ocupa-wikipedia/'>¿Cuánto ocupa la Wikipedia?</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/es/'>Volver a Offlined</a> · <a href='/es/novedades/'>Novedades</a> · <a href='/feed.xml'>RSS</a> · <a href='/es/prensa/'>Prensa</a> · <a href='/es/ecosistema/'>Ecosistema</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined no está afiliado a la Fundación Wikimedia ni a Kiwix.</p>
+</footer>
+</body>
+</html>

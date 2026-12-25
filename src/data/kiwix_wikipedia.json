@@ -3,12 +3,12 @@
 "flavours": {
 "maxi": {
 "articles": 8590,
-"bytes": 51712000,
+"bytes": 51711705,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8590,
-"bytes": 17439744,
+"bytes": 17439698,
 "date": "2026-10"
 }
 },
@@ -19,12 +19,12 @@
 "flavours": {
 "maxi": {
 "articles": 15012,
-"bytes": 40536064,
+"bytes": 40535671,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 15012,
-"bytes": 14308352,
+"bytes": 14307882,
 "date": "2026-10"
 }
 },
@@ -35,12 +35,12 @@
 "flavours": {
 "maxi": {
 "articles": 1261,
-"bytes": 10597376,
+"bytes": 10597119,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1261,
-"bytes": 3151872,
+"bytes": 3151264,
 "date": "2026-11"
 }
 },
@@ -51,12 +51,12 @@
 "flavours": {
 "maxi": {
 "articles": 163636,
-"bytes": 1745415168,
+"bytes": 1745414341,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 163636,
-"bytes": 478510080,
+"bytes": 478509329,
 "date": "2026-10"
 }
 },
@@ -67,12 +67,12 @@
 "flavours": {
 "maxi": {
 "articles": 1343,
-"bytes": 25728000,
+"bytes": 25727235,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1343,
-"bytes": 10457088,
+"bytes": 10456784,
 "date": "2026-10"
 }
 },
@@ -83,12 +83,12 @@
 "flavours": {
 "maxi": {
 "articles": 23195,
-"bytes": 119288832,
+"bytes": 119287895,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 23195,
-"bytes": 33553408,
+"bytes": 33552523,
 "date": "2026-10"
 }
 },
@@ -99,12 +99,12 @@
 "flavours": {
 "maxi": {
 "articles": 2012,
-"bytes": 17441792,
+"bytes": 17441048,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2012,
-"bytes": 6983680,
+"bytes": 6983286,
 "date": "2026-10"
 }
 },
@@ -115,12 +115,12 @@
 "flavours": {
 "maxi": {
 "articles": 134157,
-"bytes": 1017257984,
+"bytes": 1017257270,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 134157,
-"bytes": 232403968,
+"bytes": 232403107,
 "date": "2026-10"
 }
 },
@@ -131,12 +131,12 @@
 "flavours": {
 "maxi": {
 "articles": 10520,
-"bytes": 73090048,
+"bytes": 73089156,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 10520,
-"bytes": 12115968,
+"bytes": 12115063,
 "date": "2026-10"
 }
 },
@@ -147,12 +147,12 @@
 "flavours": {
 "maxi": {
 "articles": 3563,
-"bytes": 24188928,
+"bytes": 24188021,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3563,
-"bytes": 6910976,
+"bytes": 6910392,
 "date": "2026-10"
 }
 },
@@ -163,17 +163,17 @@
 "flavours": {
 "maxi": {
 "articles": 2417392,
-"bytes": 19095710720,
+"bytes": 19095710684,
 "date": "2026-05"
 },
 "mini": {
 "articles": 3518910,
-"bytes": 5501335552,
+"bytes": 5501334620,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 2443369,
-"bytes": 9035386880,
+"bytes": 9035386038,
 "date": "2026-08"
 }
 },
@@ -184,12 +184,12 @@
 "flavours": {
 "maxi": {
 "articles": 3783,
-"bytes": 15898624,
+"bytes": 15897602,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3783,
-"bytes": 2744320,
+"bytes": 2743505,
 "date": "2026-10"
 }
 },
@@ -200,17 +200,17 @@
 "flavours": {
 "maxi": {
 "articles": 41536,
-"bytes": 185638912,
+"bytes": 185638461,
 "date": "2026-10"
 },
 "mini": {
 "articles": 41500,
-"bytes": 37871616,
+"bytes": 37870876,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 41536,
-"bytes": 67324928,
+"bytes": 67324301,
 "date": "2026-10"
 }
 },
@@ -221,12 +221,12 @@
 "flavours": {
 "maxi": {
 "articles": 1663736,
-"bytes": 11875558400,
+"bytes": 11875557652,
 "date": "2026-08"
 },
 "nopic": {
 "articles": 1663727,
-"bytes": 2992273408,
+"bytes": 2992273133,
 "date": "2026-08"
 }
 },
@@ -237,12 +237,12 @@
 "flavours": {
 "maxi": {
 "articles": 48673,
-"bytes": 537128960,
+"bytes": 537128739,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 48673,
-"bytes": 222849024,
+"bytes": 222848420,
 "date": "2026-10"
 }
 },
@@ -253,12 +253,12 @@
 "flavours": {
 "maxi": {
 "articles": 169182,
-"bytes": 2821780480,
+"bytes": 2821780279,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 169182,
-"bytes": 799201280,
+"bytes": 799201159,
 "date": "2026-10"
 }
 },
@@ -269,12 +269,12 @@
 "flavours": {
 "maxi": {
 "articles": 2290,
-"bytes": 20147200,
+"bytes": 20146716,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2290,
-"bytes": 2875392,
+"bytes": 2874799,
 "date": "2026-10"
 }
 },
@@ -285,12 +285,12 @@
 "flavours": {
 "maxi": {
 "articles": 6149,
-"bytes": 44239872,
+"bytes": 44239798,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6149,
-"bytes": 18603008,
+"bytes": 18602298,
 "date": "2026-10"
 }
 },
@@ -301,12 +301,12 @@
 "flavours": {
 "maxi": {
 "articles": 30386,
-"bytes": 422587392,
+"bytes": 422586888,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 30386,
-"bytes": 137503744,
+"bytes": 137503135,
 "date": "2026-10"
 }
 },
@@ -317,12 +317,12 @@
 "flavours": {
 "maxi": {
 "articles": 4501,
-"bytes": 28056576,
+"bytes": 28056270,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4501,
-"bytes": 10510336,
+"bytes": 10510130,
 "date": "2026-10"
 }
 },
@@ -333,12 +333,12 @@
 "flavours": {
 "maxi": {
 "articles": 6044,
-"bytes": 46290944,
+"bytes": 46290678,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6044,
-"bytes": 8488960,
+"bytes": 8488675,
 "date": "2026-10"
 }
 },
@@ -348,19 +348,19 @@
 "az": {
 "flavours": {
 "maxi": {
-"articles": 342004,
-"bytes": 3329041408,
-"date": "2026-03"
+"articles": 507497,
+"bytes": 3159986882,
+"date": "2026-12"
 },
 "mini": {
-"articles": 342005,
-"bytes": 371569664,
-"date": "2026-03"
+"articles": 506954,
+"bytes": 633144055,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 342001,
-"bytes": 991679488,
-"date": "2026-03"
+"articles": 507496,
+"bytes": 1355001235,
+"date": "2026-12"
 }
 },
 "lang3": "aze",
@@ -370,17 +370,17 @@
 "flavours": {
 "maxi": {
 "articles": 274928,
-"bytes": 2252448768,
+"bytes": 2252448562,
 "date": "2026-10"
 },
 "mini": {
 "articles": 274924,
-"bytes": 325983232,
+"bytes": 325982814,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 274926,
-"bytes": 631531520,
+"bytes": 631531422,
 "date": "2026-10"
 }
 },
@@ -391,12 +391,12 @@
 "flavours": {
 "maxi": {
 "articles": 86116,
-"bytes": 954071040,
+"bytes": 954070612,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 86116,
-"bytes": 359880704,
+"bytes": 359880482,
 "date": "2026-10"
 }
 },
@@ -407,12 +407,12 @@
 "flavours": {
 "maxi": {
 "articles": 42553,
-"bytes": 337434624,
+"bytes": 337433841,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 42553,
-"bytes": 141911040,
+"bytes": 141910973,
 "date": "2026-10"
 }
 },
@@ -423,12 +423,12 @@
 "flavours": {
 "maxi": {
 "articles": 44313,
-"bytes": 406661120,
+"bytes": 406660373,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 44314,
-"bytes": 89945088,
+"bytes": 89944831,
 "date": "2026-10"
 }
 },
@@ -439,12 +439,12 @@
 "flavours": {
 "maxi": {
 "articles": 30933,
-"bytes": 358325248,
+"bytes": 358324606,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 30933,
-"bytes": 93962240,
+"bytes": 93962016,
 "date": "2026-10"
 }
 },
@@ -455,17 +455,17 @@
 "flavours": {
 "maxi": {
 "articles": 548330,
-"bytes": 4021102592,
+"bytes": 4021101916,
 "date": "2026-09"
 },
 "mini": {
 "articles": 547333,
-"bytes": 756900864,
+"bytes": 756900261,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 548329,
-"bytes": 1544454144,
+"bytes": 1544453297,
 "date": "2026-09"
 }
 },
@@ -476,12 +476,12 @@
 "flavours": {
 "maxi": {
 "articles": 132982,
-"bytes": 1152567296,
+"bytes": 1152566929,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 132982,
-"bytes": 462380032,
+"bytes": 462379724,
 "date": "2026-10"
 }
 },
@@ -492,17 +492,17 @@
 "flavours": {
 "maxi": {
 "articles": 454897,
-"bytes": 4601853952,
+"bytes": 4601852940,
 "date": "2026-10"
 },
 "mini": {
 "articles": 453983,
-"bytes": 561518592,
+"bytes": 561518203,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 454897,
-"bytes": 1580284928,
+"bytes": 1580284912,
 "date": "2026-10"
 }
 },
@@ -513,12 +513,12 @@
 "flavours": {
 "maxi": {
 "articles": 16255,
-"bytes": 100052992,
+"bytes": 100052412,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16255,
-"bytes": 32470016,
+"bytes": 32469682,
 "date": "2026-10"
 }
 },
@@ -529,12 +529,12 @@
 "flavours": {
 "maxi": {
 "articles": 1924,
-"bytes": 14807040,
+"bytes": 14806884,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1924,
-"bytes": 1646592,
+"bytes": 1646092,
 "date": "2026-10"
 }
 },
@@ -545,12 +545,12 @@
 "flavours": {
 "maxi": {
 "articles": 13906,
-"bytes": 89560064,
+"bytes": 89559339,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 13906,
-"bytes": 25116672,
+"bytes": 25116518,
 "date": "2026-10"
 }
 },
@@ -561,12 +561,12 @@
 "flavours": {
 "maxi": {
 "articles": 3978,
-"bytes": 45292544,
+"bytes": 45291862,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3978,
-"bytes": 24584192,
+"bytes": 24583998,
 "date": "2026-10"
 }
 },
@@ -577,12 +577,12 @@
 "flavours": {
 "maxi": {
 "articles": 1541,
-"bytes": 14667776,
+"bytes": 14666783,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1541,
-"bytes": 1900544,
+"bytes": 1899668,
 "date": "2026-10"
 }
 },
@@ -593,12 +593,12 @@
 "flavours": {
 "maxi": {
 "articles": 445320,
-"bytes": 3711346688,
+"bytes": 3711345884,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 445320,
-"bytes": 1608117248,
+"bytes": 1608116575,
 "date": "2026-10"
 }
 },
@@ -609,12 +609,12 @@
 "flavours": {
 "maxi": {
 "articles": 17880,
-"bytes": 89987072,
+"bytes": 89986768,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 17880,
-"bytes": 40859648,
+"bytes": 40858673,
 "date": "2026-10"
 }
 },
@@ -625,12 +625,12 @@
 "flavours": {
 "maxi": {
 "articles": 25961,
-"bytes": 171394048,
+"bytes": 171393234,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 25961,
-"bytes": 64784384,
+"bytes": 64783938,
 "date": "2026-10"
 }
 },
@@ -641,12 +641,12 @@
 "flavours": {
 "maxi": {
 "articles": 117787,
-"bytes": 1176252416,
+"bytes": 1176251612,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 117787,
-"bytes": 236921856,
+"bytes": 236921443,
 "date": "2026-10"
 }
 },
@@ -657,12 +657,12 @@
 "flavours": {
 "maxi": {
 "articles": 215164,
-"bytes": 1547611136,
+"bytes": 1547610979,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 215164,
-"bytes": 676764672,
+"bytes": 676764412,
 "date": "2026-10"
 }
 },
@@ -673,12 +673,12 @@
 "flavours": {
 "maxi": {
 "articles": 16388,
-"bytes": 117829632,
+"bytes": 117829185,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16388,
-"bytes": 93287424,
+"bytes": 93286539,
 "date": "2026-10"
 }
 },
@@ -689,12 +689,12 @@
 "flavours": {
 "maxi": {
 "articles": 4412,
-"bytes": 47763456,
+"bytes": 47763205,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4412,
-"bytes": 12895232,
+"bytes": 12895072,
 "date": "2026-10"
 }
 },
@@ -705,17 +705,17 @@
 "flavours": {
 "maxi": {
 "articles": 1314588,
-"bytes": 16391361536,
+"bytes": 16391361135,
 "date": "2026-08"
 },
 "mini": {
 "articles": 1314574,
-"bytes": 1305046016,
+"bytes": 1305045962,
 "date": "2026-08"
 },
 "nopic": {
 "articles": 1314584,
-"bytes": 4274300928,
+"bytes": 4274300168,
 "date": "2026-08"
 }
 },
@@ -726,12 +726,12 @@
 "flavours": {
 "maxi": {
 "articles": 4380,
-"bytes": 42921984,
+"bytes": 42921749,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4380,
-"bytes": 8935424,
+"bytes": 8934690,
 "date": "2026-10"
 }
 },
@@ -742,12 +742,12 @@
 "flavours": {
 "maxi": {
 "articles": 19243,
-"bytes": 108009472,
+"bytes": 108009452,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 19243,
-"bytes": 24762368,
+"bytes": 24762208,
 "date": "2026-10"
 }
 },
@@ -758,17 +758,17 @@
 "flavours": {
 "maxi": {
 "articles": 921126,
-"bytes": 6406238208,
+"bytes": 6406237891,
 "date": "2026-08"
 },
 "mini": {
 "articles": 921125,
-"bytes": 1137606656,
+"bytes": 1137606428,
 "date": "2026-08"
 },
 "nopic": {
 "articles": 921125,
-"bytes": 3262343168,
+"bytes": 3262342409,
 "date": "2026-08"
 }
 },
@@ -779,17 +779,17 @@
 "flavours": {
 "maxi": {
 "articles": 10113076,
-"bytes": 17850529792,
+"bytes": 17850529600,
 "date": "2026-10"
 },
 "mini": {
 "articles": 10112758,
-"bytes": 9986372608,
+"bytes": 9986371760,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 10112867,
-"bytes": 13014215680,
+"bytes": 13014215101,
 "date": "2026-09"
 }
 },
@@ -800,12 +800,12 @@
 "flavours": {
 "maxi": {
 "articles": 826,
-"bytes": 6064128,
+"bytes": 6063547,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 826,
-"bytes": 1418240,
+"bytes": 1417869,
 "date": "2026-11"
 }
 },
@@ -816,12 +816,12 @@
 "flavours": {
 "maxi": {
 "articles": 1953,
-"bytes": 14661632,
+"bytes": 14661493,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1953,
-"bytes": 1883136,
+"bytes": 1882121,
 "date": "2026-10"
 }
 },
@@ -832,12 +832,12 @@
 "flavours": {
 "maxi": {
 "articles": 1075,
-"bytes": 12641280,
+"bytes": 12640629,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1075,
-"bytes": 1548288,
+"bytes": 1547531,
 "date": "2026-10"
 }
 },
@@ -848,12 +848,12 @@
 "flavours": {
 "maxi": {
 "articles": 139094,
-"bytes": 975276032,
+"bytes": 975275426,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 139093,
-"bytes": 406473728,
+"bytes": 406473478,
 "date": "2026-10"
 }
 },
@@ -864,12 +864,12 @@
 "flavours": {
 "maxi": {
 "articles": 13343,
-"bytes": 156906496,
+"bytes": 156905722,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 13343,
-"bytes": 19988480,
+"bytes": 19988276,
 "date": "2026-10"
 }
 },
@@ -880,12 +880,12 @@
 "flavours": {
 "maxi": {
 "articles": 1,
-"bytes": 230400,
+"bytes": 230348,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1,
-"bytes": 230400,
+"bytes": 229847,
 "date": "2026-11"
 }
 },
@@ -895,14 +895,14 @@
 "crh": {
 "flavours": {
 "maxi": {
-"articles": 36542,
-"bytes": 176131072,
-"date": "2026-09"
+"articles": 40373,
+"bytes": 186909539,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 36543,
-"bytes": 59026432,
-"date": "2026-09"
+"articles": 40373,
+"bytes": 65705459,
+"date": "2026-12"
 }
 },
 "lang3": "crh",
@@ -912,17 +912,17 @@
 "flavours": {
 "maxi": {
 "articles": 975537,
-"bytes": 9994267648,
+"bytes": 9994267407,
 "date": "2026-09"
 },
 "mini": {
 "articles": 963753,
-"bytes": 988285952,
+"bytes": 988285307,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 975533,
-"bytes": 3430402048,
+"bytes": 3430401584,
 "date": "2026-09"
 }
 },
@@ -933,12 +933,12 @@
 "flavours": {
 "maxi": {
 "articles": 6731,
-"bytes": 74719232,
+"bytes": 74719130,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6731,
-"bytes": 13603840,
+"bytes": 13603372,
 "date": "2026-10"
 }
 },
@@ -949,12 +949,12 @@
 "flavours": {
 "maxi": {
 "articles": 2807,
-"bytes": 15734784,
+"bytes": 15734661,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2807,
-"bytes": 3620864,
+"bytes": 3620470,
 "date": "2026-10"
 }
 },
@@ -965,12 +965,12 @@
 "flavours": {
 "maxi": {
 "articles": 67778,
-"bytes": 461038592,
+"bytes": 461037705,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 67778,
-"bytes": 162515968,
+"bytes": 162515459,
 "date": "2026-10"
 }
 },
@@ -981,17 +981,17 @@
 "flavours": {
 "maxi": {
 "articles": 344720,
-"bytes": 2853852160,
+"bytes": 2853851723,
 "date": "2026-10"
 },
 "mini": {
 "articles": 344547,
-"bytes": 411018240,
+"bytes": 411017356,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 344720,
-"bytes": 765258752,
+"bytes": 765258177,
 "date": "2026-10"
 }
 },
@@ -1002,17 +1002,17 @@
 "flavours": {
 "maxi": {
 "articles": 505788,
-"bytes": 4071429120,
+"bytes": 4071428796,
 "date": "2026-09"
 },
 "mini": {
 "articles": 500476,
-"bytes": 575007744,
+"bytes": 575006994,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 505788,
-"bytes": 1372424192,
+"bytes": 1372423797,
 "date": "2026-09"
 }
 },
@@ -1023,17 +1023,17 @@
 "flavours": {
 "maxi": {
 "articles": 17205,
-"bytes": 271619072,
+"bytes": 271618863,
 "date": "2026-12"
 },
 "mini": {
-"articles": 16736,
-"bytes": 21587968,
-"date": "2026-09"
+"articles": 17206,
+"bytes": 26286628,
+"date": "2026-12"
 },
 "nopic": {
 "articles": 17205,
-"bytes": 86027264,
+"bytes": 86026983,
 "date": "2026-12"
 }
 },
@@ -1044,18 +1044,18 @@
 "flavours": {
 "maxi": {
 "articles": 5774556,
-"bytes": 50179760128,
+"bytes": 50179759187,
 "date": "2026-12"
 },
 "mini": {
 "articles": 5653793,
-"bytes": 5780480000,
+"bytes": 5780478994,
 "date": "2026-12"
 },
 "nopic": {
-"articles": 5153780,
-"bytes": 18585337856,
-"date": "2026-10"
+"articles": 5774546,
+"bytes": 19932013501,
+"date": "2026-12"
 }
 },
 "lang3": "deu",
@@ -1065,12 +1065,12 @@
 "flavours": {
 "maxi": {
 "articles": 644,
-"bytes": 7009280,
+"bytes": 7008497,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 644,
-"bytes": 1788928,
+"bytes": 1788518,
 "date": "2026-11"
 }
 },
@@ -1081,12 +1081,12 @@
 "flavours": {
 "maxi": {
 "articles": 47542,
-"bytes": 475547648,
+"bytes": 475547627,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 47542,
-"bytes": 175266816,
+"bytes": 175266209,
 "date": "2026-10"
 }
 },
@@ -1097,12 +1097,12 @@
 "flavours": {
 "maxi": {
 "articles": 4208,
-"bytes": 62571520,
+"bytes": 62571034,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4208,
-"bytes": 8574976,
+"bytes": 8574042,
 "date": "2026-10"
 }
 },
@@ -1113,12 +1113,12 @@
 "flavours": {
 "maxi": {
 "articles": 4385,
-"bytes": 46487552,
+"bytes": 46487379,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4385,
-"bytes": 14732288,
+"bytes": 14731452,
 "date": "2026-10"
 }
 },
@@ -1129,12 +1129,12 @@
 "flavours": {
 "maxi": {
 "articles": 5522,
-"bytes": 30524416,
+"bytes": 30523542,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5522,
-"bytes": 12111872,
+"bytes": 12111632,
 "date": "2026-10"
 }
 },
@@ -1145,12 +1145,12 @@
 "flavours": {
 "maxi": {
 "articles": 1876,
-"bytes": 15284224,
+"bytes": 15283427,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1876,
-"bytes": 5753856,
+"bytes": 5753426,
 "date": "2026-10"
 }
 },
@@ -1161,12 +1161,12 @@
 "flavours": {
 "maxi": {
 "articles": 1904,
-"bytes": 13017088,
+"bytes": 13016389,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1904,
-"bytes": 3615744,
+"bytes": 3615070,
 "date": "2026-10"
 }
 },
@@ -1177,17 +1177,17 @@
 "flavours": {
 "maxi": {
 "articles": 385920,
-"bytes": 5215480832,
+"bytes": 5215479840,
 "date": "2026-09"
 },
 "mini": {
 "articles": 383824,
-"bytes": 549033984,
+"bytes": 549033151,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 385920,
-"bytes": 2013375488,
+"bytes": 2013375412,
 "date": "2026-09"
 }
 },
@@ -1198,12 +1198,12 @@
 "flavours": {
 "maxi": {
 "articles": 18024,
-"bytes": 132960256,
+"bytes": 132959938,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 18024,
-"bytes": 33070080,
+"bytes": 33069501,
 "date": "2026-10"
 }
 },
@@ -1214,17 +1214,17 @@
 "flavours": {
 "maxi": {
 "articles": 21673012,
-"bytes": 127418088448,
+"bytes": 127418087648,
 "date": "2026-08"
 },
 "mini": {
 "articles": 18095848,
-"bytes": 14386799616,
+"bytes": 14386799064,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 19191219,
-"bytes": 52690707456,
+"bytes": 52690706555,
 "date": "2026-06"
 }
 },
@@ -1235,17 +1235,17 @@
 "flavours": {
 "maxi": {
 "articles": 400061,
-"bytes": 3121061888,
+"bytes": 3121060947,
 "date": "2026-09"
 },
 "mini": {
 "articles": 395241,
-"bytes": 530482176,
+"bytes": 530482005,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 400061,
-"bytes": 1094936576,
+"bytes": 1094936257,
 "date": "2026-09"
 }
 },
@@ -1256,17 +1256,17 @@
 "flavours": {
 "maxi": {
 "articles": 634087,
-"bytes": 7166217216,
+"bytes": 7166217109,
 "date": "2026-10"
 },
 "mini": {
 "articles": 621134,
-"bytes": 729528320,
+"bytes": 729527348,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 634086,
-"bytes": 1490319360,
+"bytes": 1490318576,
 "date": "2026-10"
 }
 },
@@ -1277,17 +1277,17 @@
 "flavours": {
 "maxi": {
 "articles": 4232639,
-"bytes": 36516617216,
+"bytes": 36516617102,
 "date": "2026-10"
 },
 "mini": {
 "articles": 4205442,
-"bytes": 4114469888,
+"bytes": 4114469175,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4232654,
-"bytes": 13298215936,
+"bytes": 13298215428,
 "date": "2026-10"
 }
 },
@@ -1298,17 +1298,17 @@
 "flavours": {
 "maxi": {
 "articles": 447326,
-"bytes": 2890440704,
+"bytes": 2890440121,
 "date": "2026-10"
 },
 "mini": {
 "articles": 446121,
-"bytes": 354538496,
+"bytes": 354538390,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 447326,
-"bytes": 889003008,
+"bytes": 889002110,
 "date": "2026-10"
 }
 },
@@ -1319,18 +1319,18 @@
 "flavours": {
 "maxi": {
 "articles": 649538,
-"bytes": 9062303744,
+"bytes": 9062303072,
 "date": "2026-09"
 },
 "mini": {
-"articles": 649119,
-"bytes": 752507904,
-"date": "2026-09"
+"articles": 839502,
+"bytes": 963211598,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 649540,
-"bytes": 2581135360,
-"date": "2026-09"
+"articles": 840014,
+"bytes": 3267754393,
+"date": "2026-12"
 }
 },
 "lang3": "eus",
@@ -1340,12 +1340,12 @@
 "flavours": {
 "maxi": {
 "articles": 5942,
-"bytes": 87522304,
+"bytes": 87521471,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5942,
-"bytes": 17844224,
+"bytes": 17843480,
 "date": "2026-10"
 }
 },
@@ -1356,18 +1356,18 @@
 "flavours": {
 "maxi": {
 "articles": 3755472,
-"bytes": 15267231744,
+"bytes": 15267231161,
 "date": "2026-11"
 },
 "mini": {
-"articles": 3747915,
-"bytes": 3662905344,
-"date": "2026-11"
+"articles": 3776412,
+"bytes": 3747679819,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 3755457,
-"bytes": 7689905152,
-"date": "2026-11"
+"articles": 3783986,
+"bytes": 7949402594,
+"date": "2026-12"
 }
 },
 "lang3": "fas",
@@ -1377,12 +1377,12 @@
 "flavours": {
 "maxi": {
 "articles": 2360,
-"bytes": 16019456,
+"bytes": 16019268,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2360,
-"bytes": 6614016,
+"bytes": 6613740,
 "date": "2026-10"
 }
 },
@@ -1393,12 +1393,12 @@
 "flavours": {
 "maxi": {
 "articles": 34949,
-"bytes": 213023744,
+"bytes": 213023541,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 34949,
-"bytes": 77329408,
+"bytes": 77328972,
 "date": "2026-10"
 }
 },
@@ -1409,18 +1409,18 @@
 "flavours": {
 "maxi": {
 "articles": 958536,
-"bytes": 7930528768,
+"bytes": 7930528079,
 "date": "2026-09"
 },
 "mini": {
-"articles": 948509,
-"bytes": 1084232704,
-"date": "2026-09"
+"articles": 1053459,
+"bytes": 1227426874,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 958536,
-"bytes": 2804414464,
-"date": "2026-09"
+"articles": 1063609,
+"bytes": 2989404065,
+"date": "2026-12"
 }
 },
 "lang3": "fin",
@@ -1430,12 +1430,12 @@
 "flavours": {
 "maxi": {
 "articles": 2781,
-"bytes": 19462144,
+"bytes": 19461976,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2781,
-"bytes": 3108864,
+"bytes": 3107923,
 "date": "2026-10"
 }
 },
@@ -1446,12 +1446,12 @@
 "flavours": {
 "maxi": {
 "articles": 19663,
-"bytes": 129298432,
+"bytes": 129298125,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 19663,
-"bytes": 33251328,
+"bytes": 33250328,
 "date": "2026-10"
 }
 },
@@ -1462,12 +1462,12 @@
 "flavours": {
 "maxi": {
 "articles": 7251,
-"bytes": 24739840,
+"bytes": 24739506,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 7251,
-"bytes": 6387712,
+"bytes": 6387193,
 "date": "2026-10"
 }
 },
@@ -1478,17 +1478,17 @@
 "flavours": {
 "maxi": {
 "articles": 4587563,
-"bytes": 55438794752,
+"bytes": 55438794004,
 "date": "2026-05"
 },
 "mini": {
 "articles": 5269253,
-"bytes": 5669742592,
+"bytes": 5669741696,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 4587621,
-"bytes": 12912823296,
+"bytes": 12912822846,
 "date": "2026-05"
 }
 },
@@ -1499,12 +1499,12 @@
 "flavours": {
 "maxi": {
 "articles": 9697,
-"bytes": 53798912,
+"bytes": 53798448,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9697,
-"bytes": 11393024,
+"bytes": 11392106,
 "date": "2026-10"
 }
 },
@@ -1515,12 +1515,12 @@
 "flavours": {
 "maxi": {
 "articles": 38326,
-"bytes": 266649600,
+"bytes": 266648820,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 38326,
-"bytes": 47126528,
+"bytes": 47125927,
 "date": "2026-10"
 }
 },
@@ -1531,12 +1531,12 @@
 "flavours": {
 "maxi": {
 "articles": 8300,
-"bytes": 62875648,
+"bytes": 62875068,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8300,
-"bytes": 13532160,
+"bytes": 13532015,
 "date": "2026-10"
 }
 },
@@ -1547,12 +1547,12 @@
 "flavours": {
 "maxi": {
 "articles": 104220,
-"bytes": 940868608,
+"bytes": 940868224,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 104220,
-"bytes": 223029248,
+"bytes": 223028682,
 "date": "2026-10"
 }
 },
@@ -1563,12 +1563,12 @@
 "flavours": {
 "maxi": {
 "articles": 101732,
-"bytes": 1022323712,
+"bytes": 1022323029,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 101732,
-"bytes": 231366656,
+"bytes": 231366363,
 "date": "2026-10"
 }
 },
@@ -1579,12 +1579,12 @@
 "flavours": {
 "maxi": {
 "articles": 3427,
-"bytes": 29776896,
+"bytes": 29776519,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3427,
-"bytes": 7180288,
+"bytes": 7180247,
 "date": "2026-10"
 }
 },
@@ -1595,12 +1595,12 @@
 "flavours": {
 "maxi": {
 "articles": 9831,
-"bytes": 35268608,
+"bytes": 35268411,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9831,
-"bytes": 13393920,
+"bytes": 13393516,
 "date": "2026-10"
 }
 },
@@ -1611,12 +1611,12 @@
 "flavours": {
 "maxi": {
 "articles": 2439,
-"bytes": 19956736,
+"bytes": 19956317,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2439,
-"bytes": 3267584,
+"bytes": 3267113,
 "date": "2026-10"
 }
 },
@@ -1627,12 +1627,12 @@
 "flavours": {
 "maxi": {
 "articles": 25102,
-"bytes": 186110976,
+"bytes": 186110609,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 25102,
-"bytes": 37135360,
+"bytes": 37135321,
 "date": "2026-10"
 }
 },
@@ -1643,17 +1643,17 @@
 "flavours": {
 "maxi": {
 "articles": 350108,
-"bytes": 3858028544,
+"bytes": 3858027630,
 "date": "2026-10"
 },
 "mini": {
 "articles": 349371,
-"bytes": 501079040,
+"bytes": 501078265,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 350108,
-"bytes": 1392229376,
+"bytes": 1392228728,
 "date": "2026-10"
 }
 },
@@ -1664,12 +1664,12 @@
 "flavours": {
 "maxi": {
 "articles": 51736,
-"bytes": 776027136,
+"bytes": 776026181,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 51736,
-"bytes": 103429120,
+"bytes": 103428502,
 "date": "2026-10"
 }
 },
@@ -1680,12 +1680,12 @@
 "flavours": {
 "maxi": {
 "articles": 9473,
-"bytes": 66979840,
+"bytes": 66979464,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9473,
-"bytes": 14559232,
+"bytes": 14559092,
 "date": "2026-10"
 }
 },
@@ -1696,12 +1696,12 @@
 "flavours": {
 "maxi": {
 "articles": 4831,
-"bytes": 43122688,
+"bytes": 43122409,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4831,
-"bytes": 17616896,
+"bytes": 17616113,
 "date": "2026-10"
 }
 },
@@ -1712,12 +1712,12 @@
 "flavours": {
 "maxi": {
 "articles": 16193,
-"bytes": 47056896,
+"bytes": 47056070,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16193,
-"bytes": 23514112,
+"bytes": 23513660,
 "date": "2026-10"
 }
 },
@@ -1728,12 +1728,12 @@
 "flavours": {
 "maxi": {
 "articles": 1886,
-"bytes": 12652544,
+"bytes": 12651816,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1886,
-"bytes": 3559424,
+"bytes": 3558412,
 "date": "2026-11"
 }
 },
@@ -1744,12 +1744,12 @@
 "flavours": {
 "maxi": {
 "articles": 38090,
-"bytes": 591097856,
+"bytes": 591097263,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 38090,
-"bytes": 147419136,
+"bytes": 147418949,
 "date": "2026-10"
 }
 },
@@ -1760,12 +1760,12 @@
 "flavours": {
 "maxi": {
 "articles": 35230,
-"bytes": 270151680,
+"bytes": 270150799,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 35231,
-"bytes": 117835776,
+"bytes": 117835531,
 "date": "2026-10"
 }
 },
@@ -1776,12 +1776,12 @@
 "flavours": {
 "maxi": {
 "articles": 1149,
-"bytes": 15633408,
+"bytes": 15632611,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1149,
-"bytes": 2783232,
+"bytes": 2782593,
 "date": "2026-11"
 }
 },
@@ -1792,12 +1792,12 @@
 "flavours": {
 "maxi": {
 "articles": 1903,
-"bytes": 12717056,
+"bytes": 12716744,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1904,
-"bytes": 5808128,
+"bytes": 5807861,
 "date": "2026-10"
 }
 },
@@ -1808,7 +1808,7 @@
 "flavours": {
 "maxi": {
 "articles": 2289,
-"bytes": 11060224,
+"bytes": 11060010,
 "date": "2026-11"
 }
 },
@@ -1819,12 +1819,12 @@
 "flavours": {
 "maxi": {
 "articles": 9970,
-"bytes": 98579456,
+"bytes": 98578774,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9970,
-"bytes": 27938816,
+"bytes": 27938522,
 "date": "2026-10"
 }
 },
@@ -1835,12 +1835,12 @@
 "flavours": {
 "maxi": {
 "articles": 134000,
-"bytes": 1841018880,
+"bytes": 1841018715,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 134000,
-"bytes": 545964032,
+"bytes": 545963653,
 "date": "2026-10"
 }
 },
@@ -1851,12 +1851,12 @@
 "flavours": {
 "maxi": {
 "articles": 14551,
-"bytes": 139236352,
+"bytes": 139235544,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 14551,
-"bytes": 23953408,
+"bytes": 23952761,
 "date": "2026-10"
 }
 },
@@ -1867,12 +1867,12 @@
 "flavours": {
 "maxi": {
 "articles": 3525,
-"bytes": 22784000,
+"bytes": 22783565,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3525,
-"bytes": 4512768,
+"bytes": 4512711,
 "date": "2026-10"
 }
 },
@@ -1883,17 +1883,17 @@
 "flavours": {
 "maxi": {
 "articles": 659905,
-"bytes": 8659616768,
+"bytes": 8659616386,
 "date": "2026-07"
 },
 "mini": {
 "articles": 647986,
-"bytes": 819746816,
+"bytes": 819746791,
 "date": "2026-07"
 },
 "nopic": {
 "articles": 659907,
-"bytes": 3355684864,
+"bytes": 3355684354,
 "date": "2026-07"
 }
 },
@@ -1904,17 +1904,17 @@
 "flavours": {
 "maxi": {
 "articles": 246697,
-"bytes": 1920491520,
+"bytes": 1920491500,
 "date": "2026-10"
 },
 "mini": {
 "articles": 246057,
-"bytes": 438556672,
+"bytes": 438556211,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 246697,
-"bytes": 917955584,
+"bytes": 917954595,
 "date": "2026-10"
 }
 },
@@ -1925,12 +1925,12 @@
 "flavours": {
 "maxi": {
 "articles": 14246,
-"bytes": 79284224,
+"bytes": 79284009,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 14246,
-"bytes": 22150144,
+"bytes": 22149493,
 "date": "2026-10"
 }
 },
@@ -1941,17 +1941,17 @@
 "flavours": {
 "maxi": {
 "articles": 308523,
-"bytes": 3083886592,
+"bytes": 3083885708,
 "date": "2026-09"
 },
 "mini": {
 "articles": 307919,
-"bytes": 335838208,
+"bytes": 335837500,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 308523,
-"bytes": 1016027136,
+"bytes": 1016026855,
 "date": "2026-09"
 }
 },
@@ -1962,12 +1962,12 @@
 "flavours": {
 "maxi": {
 "articles": 20713,
-"bytes": 188186624,
+"bytes": 188186464,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 20713,
-"bytes": 34760704,
+"bytes": 34760513,
 "date": "2026-10"
 }
 },
@@ -1978,12 +1978,12 @@
 "flavours": {
 "maxi": {
 "articles": 80058,
-"bytes": 593111040,
+"bytes": 593110504,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 80058,
-"bytes": 131020800,
+"bytes": 131020211,
 "date": "2026-10"
 }
 },
@@ -1994,17 +1994,17 @@
 "flavours": {
 "maxi": {
 "articles": 820444,
-"bytes": 12017786880,
+"bytes": 12017785887,
 "date": "2026-06"
 },
 "mini": {
 "articles": 897006,
-"bytes": 1158164480,
+"bytes": 1158163990,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 903233,
-"bytes": 4247143424,
+"bytes": 4247142986,
 "date": "2026-10"
 }
 },
@@ -2015,17 +2015,17 @@
 "flavours": {
 "maxi": {
 "articles": 835936,
-"bytes": 6319783936,
+"bytes": 6319783268,
 "date": "2026-11"
 },
 "mini": {
 "articles": 834995,
-"bytes": 1137191936,
+"bytes": 1137191280,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 835935,
-"bytes": 2735017984,
+"bytes": 2735017712,
 "date": "2026-11"
 }
 },
@@ -2036,12 +2036,12 @@
 "flavours": {
 "maxi": {
 "articles": 18215,
-"bytes": 282942464,
+"bytes": 282942059,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 18215,
-"bytes": 83424256,
+"bytes": 83424189,
 "date": "2026-10"
 }
 },
@@ -2052,12 +2052,12 @@
 "flavours": {
 "maxi": {
 "articles": 36108,
-"bytes": 766511104,
+"bytes": 766510785,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 36108,
-"bytes": 78996480,
+"bytes": 78995761,
 "date": "2026-10"
 }
 },
@@ -2068,17 +2068,17 @@
 "flavours": {
 "maxi": {
 "articles": 1662987,
-"bytes": 10246757376,
+"bytes": 10246757265,
 "date": "2026-11"
 },
 "mini": {
 "articles": 1650631,
-"bytes": 1876680704,
+"bytes": 1876680193,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1662982,
-"bytes": 4822671360,
+"bytes": 4822671179,
 "date": "2026-11"
 }
 },
@@ -2089,12 +2089,12 @@
 "flavours": {
 "maxi": {
 "articles": 14421,
-"bytes": 158624768,
+"bytes": 158623872,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 14421,
-"bytes": 29470720,
+"bytes": 29470394,
 "date": "2026-10"
 }
 },
@@ -2105,12 +2105,12 @@
 "flavours": {
 "maxi": {
 "articles": 58477,
-"bytes": 576717824,
+"bytes": 576717083,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 58477,
-"bytes": 225735680,
+"bytes": 225735343,
 "date": "2026-10"
 }
 },
@@ -2121,12 +2121,12 @@
 "flavours": {
 "maxi": {
 "articles": 1405,
-"bytes": 9440256,
+"bytes": 9439233,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1405,
-"bytes": 1690624,
+"bytes": 1689756,
 "date": "2026-11"
 }
 },
@@ -2137,12 +2137,12 @@
 "flavours": {
 "maxi": {
 "articles": 27371,
-"bytes": 185109504,
+"bytes": 185109332,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 27371,
-"bytes": 67122176,
+"bytes": 67121199,
 "date": "2026-10"
 }
 },
@@ -2153,12 +2153,12 @@
 "flavours": {
 "maxi": {
 "articles": 6249,
-"bytes": 32386048,
+"bytes": 32385796,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6249,
-"bytes": 10705920,
+"bytes": 10705370,
 "date": "2026-10"
 }
 },
@@ -2169,12 +2169,12 @@
 "flavours": {
 "maxi": {
 "articles": 74010,
-"bytes": 518362112,
+"bytes": 518361710,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 74010,
-"bytes": 87382016,
+"bytes": 87381900,
 "date": "2026-10"
 }
 },
@@ -2185,12 +2185,12 @@
 "flavours": {
 "maxi": {
 "articles": 96904,
-"bytes": 708911104,
+"bytes": 708910156,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 96904,
-"bytes": 190181376,
+"bytes": 190180851,
 "date": "2026-10"
 }
 },
@@ -2201,17 +2201,17 @@
 "flavours": {
 "maxi": {
 "articles": 3574866,
-"bytes": 26679401472,
+"bytes": 26679400566,
 "date": "2026-11"
 },
 "mini": {
 "articles": 3516300,
-"bytes": 3536007168,
+"bytes": 3536006530,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 3573843,
-"bytes": 10747890688,
+"bytes": 10747890290,
 "date": "2026-11"
 }
 },
@@ -2222,12 +2222,12 @@
 "flavours": {
 "maxi": {
 "articles": 1285,
-"bytes": 8033280,
+"bytes": 8033094,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1285,
-"bytes": 2027520,
+"bytes": 2026924,
 "date": "2026-11"
 }
 },
@@ -2237,19 +2237,19 @@
 "ja": {
 "flavours": {
 "maxi": {
-"articles": 2447459,
-"bytes": 30762575872,
-"date": "2026-06"
+"articles": 2816485,
+"bytes": 29595201015,
+"date": "2026-12"
 },
 "mini": {
-"articles": 2375681,
-"bytes": 3310633984,
-"date": "2026-09"
+"articles": 2722387,
+"bytes": 4130670952,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 2447471,
-"bytes": 15848758272,
-"date": "2026-06"
+"articles": 2816481,
+"bytes": 17972359273,
+"date": "2026-12"
 }
 },
 "lang3": "jpn",
@@ -2259,12 +2259,12 @@
 "flavours": {
 "maxi": {
 "articles": 2333,
-"bytes": 19292160,
+"bytes": 19292011,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2333,
-"bytes": 2724864,
+"bytes": 2724640,
 "date": "2026-10"
 }
 },
@@ -2275,12 +2275,12 @@
 "flavours": {
 "maxi": {
 "articles": 3267,
-"bytes": 18826240,
+"bytes": 18826044,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3267,
-"bytes": 3125248,
+"bytes": 3125100,
 "date": "2026-10"
 }
 },
@@ -2290,14 +2290,14 @@
 "jv": {
 "flavours": {
 "maxi": {
-"articles": 98862,
-"bytes": 602853376,
-"date": "2026-09"
+"articles": 116231,
+"bytes": 614326894,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 98863,
-"bytes": 207339520,
-"date": "2026-09"
+"articles": 116232,
+"bytes": 226739466,
+"date": "2026-12"
 }
 },
 "lang3": "jav",
@@ -2307,17 +2307,17 @@
 "flavours": {
 "maxi": {
 "articles": 250692,
-"bytes": 2851469312,
+"bytes": 2851468395,
 "date": "2026-10"
 },
 "mini": {
 "articles": 250292,
-"bytes": 438368256,
+"bytes": 438367521,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 250692,
-"bytes": 1024807936,
+"bytes": 1024806946,
 "date": "2026-10"
 }
 },
@@ -2328,12 +2328,12 @@
 "flavours": {
 "maxi": {
 "articles": 15102,
-"bytes": 173138944,
+"bytes": 173138883,
 "date": "2026-07"
 },
 "nopic": {
 "articles": 16473,
-"bytes": 67395584,
+"bytes": 67395160,
 "date": "2026-10"
 }
 },
@@ -2344,12 +2344,12 @@
 "flavours": {
 "maxi": {
 "articles": 10798,
-"bytes": 107480064,
+"bytes": 107480008,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 10798,
-"bytes": 18304000,
+"bytes": 18303523,
 "date": "2026-10"
 }
 },
@@ -2365,7 +2365,7 @@
 },
 "nopic": {
 "articles": 2211,
-"bytes": 5609472,
+"bytes": 5609107,
 "date": "2026-10"
 }
 },
@@ -2376,12 +2376,12 @@
 "flavours": {
 "maxi": {
 "articles": 2886,
-"bytes": 29853696,
+"bytes": 29853249,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2886,
-"bytes": 4212736,
+"bytes": 4211954,
 "date": "2026-10"
 }
 },
@@ -2392,17 +2392,17 @@
 "flavours": {
 "maxi": {
 "articles": 2876,
-"bytes": 31559680,
+"bytes": 31558812,
 "date": "2026-10"
 },
 "mini": {
 "articles": 2876,
-"bytes": 5148672,
+"bytes": 5148237,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2876,
-"bytes": 6592512,
+"bytes": 6592129,
 "date": "2026-10"
 }
 },
@@ -2413,12 +2413,12 @@
 "flavours": {
 "maxi": {
 "articles": 2501,
-"bytes": 15281152,
+"bytes": 15280717,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 2501,
-"bytes": 2851840,
+"bytes": 2851464,
 "date": "2026-09"
 }
 },
@@ -2429,12 +2429,12 @@
 "flavours": {
 "maxi": {
 "articles": 3195,
-"bytes": 39299072,
+"bytes": 39298513,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3195,
-"bytes": 3856384,
+"bytes": 3856032,
 "date": "2026-10"
 }
 },
@@ -2445,17 +2445,17 @@
 "flavours": {
 "maxi": {
 "articles": 295590,
-"bytes": 2269315072,
+"bytes": 2269314108,
 "date": "2026-10"
 },
 "mini": {
 "articles": 295446,
-"bytes": 379664384,
+"bytes": 379664288,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 295531,
-"bytes": 1294938112,
+"bytes": 1294937970,
 "date": "2026-10"
 }
 },
@@ -2466,12 +2466,12 @@
 "flavours": {
 "maxi": {
 "articles": 1,
-"bytes": 231424,
+"bytes": 230516,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1,
-"bytes": 231424,
+"bytes": 230756,
 "date": "2026-11"
 }
 },
@@ -2482,12 +2482,12 @@
 "flavours": {
 "maxi": {
 "articles": 19073,
-"bytes": 225511424,
+"bytes": 225511289,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 19073,
-"bytes": 103934976,
+"bytes": 103934090,
 "date": "2026-10"
 }
 },
@@ -2498,12 +2498,12 @@
 "flavours": {
 "maxi": {
 "articles": 47601,
-"bytes": 758517760,
+"bytes": 758517382,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 47601,
-"bytes": 293055488,
+"bytes": 293054819,
 "date": "2026-10"
 }
 },
@@ -2514,17 +2514,17 @@
 "flavours": {
 "maxi": {
 "articles": 1676143,
-"bytes": 11404914688,
+"bytes": 11404914439,
 "date": "2026-10"
 },
 "mini": {
 "articles": 1649414,
-"bytes": 1525397504,
+"bytes": 1525397278,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1676144,
-"bytes": 5601472512,
+"bytes": 5601472050,
 "date": "2026-10"
 }
 },
@@ -2535,12 +2535,12 @@
 "flavours": {
 "maxi": {
 "articles": 5288,
-"bytes": 36553728,
+"bytes": 36553464,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5288,
-"bytes": 7776256,
+"bytes": 7775903,
 "date": "2026-10"
 }
 },
@@ -2551,12 +2551,12 @@
 "flavours": {
 "maxi": {
 "articles": 5063,
-"bytes": 46180352,
+"bytes": 46179484,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5063,
-"bytes": 11369472,
+"bytes": 11368883,
 "date": "2026-10"
 }
 },
@@ -2567,12 +2567,12 @@
 "flavours": {
 "maxi": {
 "articles": 16603,
-"bytes": 150595584,
+"bytes": 150594851,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16603,
-"bytes": 31453184,
+"bytes": 31452377,
 "date": "2026-10"
 }
 },
@@ -2583,12 +2583,12 @@
 "flavours": {
 "maxi": {
 "articles": 4270,
-"bytes": 25600000,
+"bytes": 25599656,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4270,
-"bytes": 6313984,
+"bytes": 6313229,
 "date": "2026-10"
 }
 },
@@ -2599,12 +2599,12 @@
 "flavours": {
 "maxi": {
 "articles": 116136,
-"bytes": 936053760,
+"bytes": 936053380,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 116136,
-"bytes": 259687424,
+"bytes": 259687245,
 "date": "2026-10"
 }
 },
@@ -2615,12 +2615,12 @@
 "flavours": {
 "maxi": {
 "articles": 8612,
-"bytes": 58979328,
+"bytes": 58978637,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8612,
-"bytes": 16780288,
+"bytes": 16779680,
 "date": "2026-10"
 }
 },
@@ -2631,12 +2631,12 @@
 "flavours": {
 "maxi": {
 "articles": 11750,
-"bytes": 112724992,
+"bytes": 112724452,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 11750,
-"bytes": 15312896,
+"bytes": 15312098,
 "date": "2026-10"
 }
 },
@@ -2647,12 +2647,12 @@
 "flavours": {
 "maxi": {
 "articles": 90359,
-"bytes": 352080896,
+"bytes": 352080785,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 90359,
-"bytes": 166661120,
+"bytes": 166660824,
 "date": "2026-10"
 }
 },
@@ -2663,17 +2663,17 @@
 "flavours": {
 "maxi": {
 "articles": 210864,
-"bytes": 1762142208,
+"bytes": 1762141278,
 "date": "2026-10"
 },
 "mini": {
 "articles": 210305,
-"bytes": 180348928,
+"bytes": 180348458,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 210864,
-"bytes": 364186624,
+"bytes": 364186066,
 "date": "2026-10"
 }
 },
@@ -2684,12 +2684,12 @@
 "flavours": {
 "maxi": {
 "articles": 6088,
-"bytes": 55733248,
+"bytes": 55733027,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6088,
-"bytes": 9992192,
+"bytes": 9991338,
 "date": "2026-10"
 }
 },
@@ -2700,12 +2700,12 @@
 "flavours": {
 "maxi": {
 "articles": 84652,
-"bytes": 721369088,
+"bytes": 721368690,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 84652,
-"bytes": 203672576,
+"bytes": 203671817,
 "date": "2026-10"
 }
 },
@@ -2716,12 +2716,12 @@
 "flavours": {
 "maxi": {
 "articles": 1752,
-"bytes": 14663680,
+"bytes": 14663332,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1752,
-"bytes": 2728960,
+"bytes": 2727938,
 "date": "2026-10"
 }
 },
@@ -2732,12 +2732,12 @@
 "flavours": {
 "maxi": {
 "articles": 6253,
-"bytes": 50139136,
+"bytes": 50138581,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6253,
-"bytes": 18787328,
+"bytes": 18786572,
 "date": "2026-10"
 }
 },
@@ -2748,12 +2748,12 @@
 "flavours": {
 "maxi": {
 "articles": 5813,
-"bytes": 68041728,
+"bytes": 68041538,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5813,
-"bytes": 11897856,
+"bytes": 11897094,
 "date": "2026-10"
 }
 },
@@ -2764,12 +2764,12 @@
 "flavours": {
 "maxi": {
 "articles": 7952,
-"bytes": 64015360,
+"bytes": 64014734,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 7952,
-"bytes": 26424320,
+"bytes": 26423312,
 "date": "2026-10"
 }
 },
@@ -2780,12 +2780,12 @@
 "flavours": {
 "maxi": {
 "articles": 56650,
-"bytes": 180908032,
+"bytes": 180907107,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 56650,
-"bytes": 51002368,
+"bytes": 51001411,
 "date": "2026-10"
 }
 },
@@ -2796,12 +2796,12 @@
 "flavours": {
 "maxi": {
 "articles": 14440,
-"bytes": 230423552,
+"bytes": 230422838,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 14440,
-"bytes": 31454208,
+"bytes": 31453961,
 "date": "2026-10"
 }
 },
@@ -2812,12 +2812,12 @@
 "flavours": {
 "maxi": {
 "articles": 185724,
-"bytes": 1346382848,
+"bytes": 1346382185,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 185724,
-"bytes": 183698432,
+"bytes": 183697567,
 "date": "2026-10"
 }
 },
@@ -2828,12 +2828,12 @@
 "flavours": {
 "maxi": {
 "articles": 101783,
-"bytes": 1216821248,
+"bytes": 1216821049,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 101783,
-"bytes": 128588800,
+"bytes": 128587878,
 "date": "2026-10"
 }
 },
@@ -2844,12 +2844,12 @@
 "flavours": {
 "maxi": {
 "articles": 7183,
-"bytes": 36215808,
+"bytes": 36214987,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 7183,
-"bytes": 9519104,
+"bytes": 9518093,
 "date": "2026-10"
 }
 },
@@ -2860,12 +2860,12 @@
 "flavours": {
 "maxi": {
 "articles": 8894,
-"bytes": 72069120,
+"bytes": 72068243,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8894,
-"bytes": 24200192,
+"bytes": 24199695,
 "date": "2026-10"
 }
 },
@@ -2875,19 +2875,19 @@
 "lt": {
 "flavours": {
 "maxi": {
-"articles": 347210,
-"bytes": 2634464256,
-"date": "2026-09"
+"articles": 379831,
+"bytes": 2647283872,
+"date": "2026-12"
 },
 "mini": {
-"articles": 346080,
-"bytes": 335227904,
-"date": "2026-09"
+"articles": 378698,
+"bytes": 374939775,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 347210,
-"bytes": 783649792,
-"date": "2026-09"
+"articles": 379831,
+"bytes": 833041331,
+"date": "2026-12"
 }
 },
 "lang3": "lit",
@@ -2897,12 +2897,12 @@
 "flavours": {
 "maxi": {
 "articles": 1432,
-"bytes": 11819008,
+"bytes": 11818494,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1432,
-"bytes": 2683904,
+"bytes": 2683524,
 "date": "2026-10"
 }
 },
@@ -2913,12 +2913,12 @@
 "flavours": {
 "maxi": {
 "articles": 321846,
-"bytes": 1873839104,
+"bytes": 1873838917,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 321846,
-"bytes": 626628608,
+"bytes": 626627768,
 "date": "2026-10"
 }
 },
@@ -2928,14 +2928,14 @@
 "lzh": {
 "flavours": {
 "maxi": {
-"articles": 22282,
-"bytes": 135648256,
-"date": "2026-09"
+"articles": 25984,
+"bytes": 202987954,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 22282,
-"bytes": 56333312,
-"date": "2026-09"
+"articles": 25984,
+"bytes": 78908266,
+"date": "2026-12"
 }
 },
 "lang3": "lzh",
@@ -2945,12 +2945,12 @@
 "flavours": {
 "maxi": {
 "articles": 7563,
-"bytes": 65473536,
+"bytes": 65473490,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 7564,
-"bytes": 28718080,
+"bytes": 28717417,
 "date": "2026-10"
 }
 },
@@ -2961,12 +2961,12 @@
 "flavours": {
 "maxi": {
 "articles": 16703,
-"bytes": 141665280,
+"bytes": 141664290,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16703,
-"bytes": 55382016,
+"bytes": 55381409,
 "date": "2026-10"
 }
 },
@@ -2977,12 +2977,12 @@
 "flavours": {
 "maxi": {
 "articles": 15009,
-"bytes": 30120960,
+"bytes": 30120193,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 15009,
-"bytes": 13337600,
+"bytes": 13337344,
 "date": "2026-10"
 }
 },
@@ -2993,13 +2993,13 @@
 "flavours": {
 "maxi": {
 "articles": 9533,
-"bytes": 541338624,
+"bytes": 541337645,
 "date": "2026-06"
 },
 "nopic": {
-"articles": 9535,
-"bytes": 33184768,
-"date": "2026-09"
+"articles": 13346,
+"bytes": 38227894,
+"date": "2026-12"
 }
 },
 "lang3": "mdf",
@@ -3009,12 +3009,12 @@
 "flavours": {
 "maxi": {
 "articles": 159831,
-"bytes": 691376128,
+"bytes": 691375439,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 159831,
-"bytes": 165966848,
+"bytes": 165966583,
 "date": "2026-10"
 }
 },
@@ -3025,12 +3025,12 @@
 "flavours": {
 "maxi": {
 "articles": 16367,
-"bytes": 82285568,
+"bytes": 82284869,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16367,
-"bytes": 26058752,
+"bytes": 26058621,
 "date": "2026-10"
 }
 },
@@ -3041,12 +3041,12 @@
 "flavours": {
 "maxi": {
 "articles": 9778,
-"bytes": 33758208,
+"bytes": 33758002,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9778,
-"bytes": 9151488,
+"bytes": 9151001,
 "date": "2026-10"
 }
 },
@@ -3057,17 +3057,17 @@
 "flavours": {
 "maxi": {
 "articles": 236554,
-"bytes": 386946048,
+"bytes": 386945151,
 "date": "2026-10"
 },
 "mini": {
 "articles": 236548,
-"bytes": 148207616,
+"bytes": 148207266,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 236554,
-"bytes": 239047680,
+"bytes": 239046794,
 "date": "2026-10"
 }
 },
@@ -3078,17 +3078,17 @@
 "flavours": {
 "maxi": {
 "articles": 225120,
-"bytes": 3040670720,
+"bytes": 3040669868,
 "date": "2026-10"
 },
 "mini": {
 "articles": 224577,
-"bytes": 347326464,
+"bytes": 347325786,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 225121,
-"bytes": 1008688128,
+"bytes": 1008687140,
 "date": "2026-10"
 }
 },
@@ -3099,12 +3099,12 @@
 "flavours": {
 "maxi": {
 "articles": 197934,
-"bytes": 1589387264,
+"bytes": 1589386296,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 197934,
-"bytes": 618278912,
+"bytes": 618277937,
 "date": "2026-10"
 }
 },
@@ -3115,12 +3115,12 @@
 "flavours": {
 "maxi": {
 "articles": 40281,
-"bytes": 425216000,
+"bytes": 425215558,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 40281,
-"bytes": 137558016,
+"bytes": 137557750,
 "date": "2026-10"
 }
 },
@@ -3131,12 +3131,12 @@
 "flavours": {
 "maxi": {
 "articles": 12279,
-"bytes": 87651328,
+"bytes": 87650599,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 12279,
-"bytes": 15085568,
+"bytes": 15085041,
 "date": "2026-10"
 }
 },
@@ -3147,12 +3147,12 @@
 "flavours": {
 "maxi": {
 "articles": 6936,
-"bytes": 88260608,
+"bytes": 88260078,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6936,
-"bytes": 51952640,
+"bytes": 51952308,
 "date": "2026-10"
 }
 },
@@ -3163,12 +3163,12 @@
 "flavours": {
 "maxi": {
 "articles": 192778,
-"bytes": 807997440,
+"bytes": 807997046,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 192780,
-"bytes": 389895168,
+"bytes": 389894206,
 "date": "2026-10"
 }
 },
@@ -3179,12 +3179,12 @@
 "flavours": {
 "maxi": {
 "articles": 12546,
-"bytes": 86941696,
+"bytes": 86941615,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 12546,
-"bytes": 14801920,
+"bytes": 14801231,
 "date": "2026-10"
 }
 },
@@ -3195,17 +3195,17 @@
 "flavours": {
 "maxi": {
 "articles": 532811,
-"bytes": 3939315712,
+"bytes": 3939315330,
 "date": "2026-10"
 },
 "mini": {
 "articles": 531125,
-"bytes": 580914176,
+"bytes": 580913207,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 532810,
-"bytes": 1949040640,
+"bytes": 1949039982,
 "date": "2026-10"
 }
 },
@@ -3216,12 +3216,12 @@
 "flavours": {
 "maxi": {
 "articles": 10304,
-"bytes": 332949504,
+"bytes": 332949227,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 10304,
-"bytes": 61084672,
+"bytes": 61084382,
 "date": "2026-10"
 }
 },
@@ -3232,12 +3232,12 @@
 "flavours": {
 "maxi": {
 "articles": 5149,
-"bytes": 75656192,
+"bytes": 75655732,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5149,
-"bytes": 20657152,
+"bytes": 20656411,
 "date": "2026-10"
 }
 },
@@ -3248,12 +3248,12 @@
 "flavours": {
 "maxi": {
 "articles": 127545,
-"bytes": 1027090432,
+"bytes": 1027089488,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 127545,
-"bytes": 716889088,
+"bytes": 716888304,
 "date": "2026-10"
 }
 },
@@ -3264,12 +3264,12 @@
 "flavours": {
 "maxi": {
 "articles": 13116,
-"bytes": 110206976,
+"bytes": 110206109,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 13116,
-"bytes": 38542336,
+"bytes": 38541951,
 "date": "2026-10"
 }
 },
@@ -3280,12 +3280,12 @@
 "flavours": {
 "maxi": {
 "articles": 93067,
-"bytes": 1141465088,
+"bytes": 1141465003,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 93067,
-"bytes": 264517632,
+"bytes": 264517295,
 "date": "2026-10"
 }
 },
@@ -3296,12 +3296,12 @@
 "flavours": {
 "maxi": {
 "articles": 2535,
-"bytes": 13472768,
+"bytes": 13472548,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2535,
-"bytes": 2793472,
+"bytes": 2792677,
 "date": "2026-10"
 }
 },
@@ -3312,12 +3312,12 @@
 "flavours": {
 "maxi": {
 "articles": 707096,
-"bytes": 2220273664,
+"bytes": 2220272898,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 707096,
-"bytes": 625209344,
+"bytes": 625209177,
 "date": "2026-11"
 }
 },
@@ -3328,12 +3328,12 @@
 "flavours": {
 "maxi": {
 "articles": 16417,
-"bytes": 90124288,
+"bytes": 90123716,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 16417,
-"bytes": 27834368,
+"bytes": 27833845,
 "date": "2026-10"
 }
 },
@@ -3344,17 +3344,17 @@
 "flavours": {
 "maxi": {
 "articles": 1061553,
-"bytes": 8521604096,
+"bytes": 8521603146,
 "date": "2026-09"
 },
 "mini": {
 "articles": 1057228,
-"bytes": 996566016,
+"bytes": 996565411,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 1061557,
-"bytes": 2969007104,
+"bytes": 2969006122,
 "date": "2026-09"
 }
 },
@@ -3365,12 +3365,12 @@
 "flavours": {
 "maxi": {
 "articles": 112817,
-"bytes": 430600192,
+"bytes": 430599455,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 112817,
-"bytes": 143240192,
+"bytes": 143240176,
 "date": "2026-10"
 }
 },
@@ -3380,14 +3380,14 @@
 "nds-nl": {
 "flavours": {
 "maxi": {
-"articles": 15054,
-"bytes": 86611968,
-"date": "2026-09"
+"articles": 16545,
+"bytes": 87167757,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 15054,
-"bytes": 22455296,
-"date": "2026-09"
+"articles": 16545,
+"bytes": 24203372,
+"date": "2026-12"
 }
 },
 "lang3": "nds",
@@ -3397,12 +3397,12 @@
 "flavours": {
 "maxi": {
 "articles": 42548,
-"bytes": 421109760,
+"bytes": 421109651,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 42548,
-"bytes": 152596480,
+"bytes": 152596065,
 "date": "2026-10"
 }
 },
@@ -3413,12 +3413,12 @@
 "flavours": {
 "maxi": {
 "articles": 133433,
-"bytes": 478348288,
+"bytes": 478348248,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 133433,
-"bytes": 173815808,
+"bytes": 173815629,
 "date": "2026-10"
 }
 },
@@ -3429,12 +3429,12 @@
 "flavours": {
 "maxi": {
 "articles": 2399,
-"bytes": 16095232,
+"bytes": 16094627,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2399,
-"bytes": 5995520,
+"bytes": 5995350,
 "date": "2026-10"
 }
 },
@@ -3445,17 +3445,17 @@
 "flavours": {
 "maxi": {
 "articles": 3066931,
-"bytes": 23537903616,
+"bytes": 23537902627,
 "date": "2026-01"
 },
 "mini": {
 "articles": 3078757,
-"bytes": 2589245440,
+"bytes": 2589245350,
 "date": "2026-04"
 },
 "nopic": {
 "articles": 3078764,
-"bytes": 5806883840,
+"bytes": 5806883365,
 "date": "2026-04"
 }
 },
@@ -3466,17 +3466,17 @@
 "flavours": {
 "maxi": {
 "articles": 274310,
-"bytes": 2166819840,
+"bytes": 2166819213,
 "date": "2026-10"
 },
 "mini": {
 "articles": 273577,
-"bytes": 247871488,
+"bytes": 247870689,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 274310,
-"bytes": 576513024,
+"bytes": 576512219,
 "date": "2026-10"
 }
 },
@@ -3487,12 +3487,12 @@
 "flavours": {
 "maxi": {
 "articles": 2375,
-"bytes": 16550912,
+"bytes": 16550574,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2375,
-"bytes": 3899392,
+"bytes": 3898388,
 "date": "2026-10"
 }
 },
@@ -3503,12 +3503,12 @@
 "flavours": {
 "maxi": {
 "articles": 3103,
-"bytes": 24238080,
+"bytes": 24237565,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 3103,
-"bytes": 7252992,
+"bytes": 7252109,
 "date": "2026-11"
 }
 },
@@ -3519,12 +3519,12 @@
 "flavours": {
 "maxi": {
 "articles": 7535,
-"bytes": 45562880,
+"bytes": 45561874,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 7535,
-"bytes": 6904832,
+"bytes": 6904196,
 "date": "2026-10"
 }
 },
@@ -3535,12 +3535,12 @@
 "flavours": {
 "maxi": {
 "articles": 9922,
-"bytes": 32412672,
+"bytes": 32412188,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9922,
-"bytes": 14570496,
+"bytes": 14570282,
 "date": "2026-10"
 }
 },
@@ -3551,12 +3551,12 @@
 "flavours": {
 "maxi": {
 "articles": 24954,
-"bytes": 366727168,
+"bytes": 366727040,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 24954,
-"bytes": 56085504,
+"bytes": 56085176,
 "date": "2026-10"
 }
 },
@@ -3567,12 +3567,12 @@
 "flavours": {
 "maxi": {
 "articles": 1672,
-"bytes": 12833792,
+"bytes": 12833526,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1672,
-"bytes": 4424704,
+"bytes": 4424544,
 "date": "2026-10"
 }
 },
@@ -3583,12 +3583,12 @@
 "flavours": {
 "maxi": {
 "articles": 117203,
-"bytes": 1551280128,
+"bytes": 1551279514,
 "date": "2026-04"
 },
 "nopic": {
 "articles": 117203,
-"bytes": 217720832,
+"bytes": 217720018,
 "date": "2026-04"
 }
 },
@@ -3599,12 +3599,12 @@
 "flavours": {
 "maxi": {
 "articles": 6510,
-"bytes": 47183872,
+"bytes": 47182849,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6510,
-"bytes": 10095616,
+"bytes": 10094982,
 "date": "2026-10"
 }
 },
@@ -3615,12 +3615,12 @@
 "flavours": {
 "maxi": {
 "articles": 2954,
-"bytes": 27145216,
+"bytes": 27144722,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2954,
-"bytes": 6982656,
+"bytes": 6982219,
 "date": "2026-10"
 }
 },
@@ -3631,12 +3631,12 @@
 "flavours": {
 "maxi": {
 "articles": 42414,
-"bytes": 263734272,
+"bytes": 263733678,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 42414,
-"bytes": 106193920,
+"bytes": 106193348,
 "date": "2026-10"
 }
 },
@@ -3647,12 +3647,12 @@
 "flavours": {
 "maxi": {
 "articles": 41431,
-"bytes": 268993536,
+"bytes": 268993462,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 41431,
-"bytes": 59452416,
+"bytes": 59452064,
 "date": "2026-10"
 }
 },
@@ -3663,12 +3663,12 @@
 "flavours": {
 "maxi": {
 "articles": 77369,
-"bytes": 662206464,
+"bytes": 662205697,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 77369,
-"bytes": 247035904,
+"bytes": 247035209,
 "date": "2026-10"
 }
 },
@@ -3679,12 +3679,12 @@
 "flavours": {
 "maxi": {
 "articles": 4913,
-"bytes": 37006336,
+"bytes": 37005877,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4913,
-"bytes": 8423424,
+"bytes": 8423349,
 "date": "2026-10"
 }
 },
@@ -3695,12 +3695,12 @@
 "flavours": {
 "maxi": {
 "articles": 13541,
-"bytes": 118223872,
+"bytes": 118223723,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 13541,
-"bytes": 32446464,
+"bytes": 32445521,
 "date": "2026-10"
 }
 },
@@ -3711,12 +3711,12 @@
 "flavours": {
 "maxi": {
 "articles": 6931,
-"bytes": 97689600,
+"bytes": 97688636,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6931,
-"bytes": 17690624,
+"bytes": 17690442,
 "date": "2026-10"
 }
 },
@@ -3727,12 +3727,12 @@
 "flavours": {
 "maxi": {
 "articles": 8177,
-"bytes": 161705984,
+"bytes": 161705235,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8177,
-"bytes": 16141312,
+"bytes": 16141197,
 "date": "2026-10"
 }
 },
@@ -3743,7 +3743,7 @@
 "flavours": {
 "maxi": {
 "articles": 2023,
-"bytes": 13341696,
+"bytes": 13341364,
 "date": "2026-10"
 }
 },
@@ -3754,12 +3754,12 @@
 "flavours": {
 "maxi": {
 "articles": 3019,
-"bytes": 24375296,
+"bytes": 24375207,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3019,
-"bytes": 3233792,
+"bytes": 3233672,
 "date": "2026-10"
 }
 },
@@ -3770,12 +3770,12 @@
 "flavours": {
 "maxi": {
 "articles": 4166,
-"bytes": 48157696,
+"bytes": 48157462,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4166,
-"bytes": 9149440,
+"bytes": 9149142,
 "date": "2026-10"
 }
 },
@@ -3786,12 +3786,12 @@
 "flavours": {
 "maxi": {
 "articles": 379,
-"bytes": 3281920,
+"bytes": 3281833,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 379,
-"bytes": 1387520,
+"bytes": 1386997,
 "date": "2026-10"
 }
 },
@@ -3802,12 +3802,12 @@
 "flavours": {
 "maxi": {
 "articles": 1,
-"bytes": 231424,
+"bytes": 231110,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1,
-"bytes": 231424,
+"bytes": 230650,
 "date": "2026-11"
 }
 },
@@ -3817,19 +3817,19 @@
 "pl": {
 "flavours": {
 "maxi": {
-"articles": 2303261,
-"bytes": 22731707392,
-"date": "2026-08"
+"articles": 2671122,
+"bytes": 19128313127,
+"date": "2026-12"
 },
 "mini": {
 "articles": 2303263,
-"bytes": 2153778176,
+"bytes": 2153777257,
 "date": "2026-08"
 },
 "nopic": {
-"articles": 2303267,
-"bytes": 8062790656,
-"date": "2026-08"
+"articles": 2671117,
+"bytes": 7965765403,
+"date": "2026-12"
 }
 },
 "lang3": "pol",
@@ -3839,12 +3839,12 @@
 "flavours": {
 "maxi": {
 "articles": 74914,
-"bytes": 374765568,
+"bytes": 374764809,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 74914,
-"bytes": 81776640,
+"bytes": 81776158,
 "date": "2026-10"
 }
 },
@@ -3855,12 +3855,12 @@
 "flavours": {
 "maxi": {
 "articles": 93598,
-"bytes": 972184576,
+"bytes": 972183822,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 93598,
-"bytes": 345562112,
+"bytes": 345561392,
 "date": "2026-10"
 }
 },
@@ -3871,12 +3871,12 @@
 "flavours": {
 "maxi": {
 "articles": 947,
-"bytes": 6400000,
+"bytes": 6399686,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 947,
-"bytes": 2192384,
+"bytes": 2191729,
 "date": "2026-10"
 }
 },
@@ -3887,12 +3887,12 @@
 "flavours": {
 "maxi": {
 "articles": 29869,
-"bytes": 323864576,
+"bytes": 323864401,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 29869,
-"bytes": 139998208,
+"bytes": 139997357,
 "date": "2026-10"
 }
 },
@@ -3903,17 +3903,17 @@
 "flavours": {
 "maxi": {
 "articles": 1989011,
-"bytes": 20641395712,
+"bytes": 20641394954,
 "date": "2026-05"
 },
 "mini": {
 "articles": 1989024,
-"bytes": 1703536640,
+"bytes": 1703536110,
 "date": "2026-05"
 },
 "nopic": {
 "articles": 1989025,
-"bytes": 7072450560,
+"bytes": 7072450434,
 "date": "2026-05"
 }
 },
@@ -3924,12 +3924,12 @@
 "flavours": {
 "maxi": {
 "articles": 481,
-"bytes": 7578624,
+"bytes": 7577932,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 481,
-"bytes": 2271232,
+"bytes": 2271135,
 "date": "2026-10"
 }
 },
@@ -3940,12 +3940,12 @@
 "flavours": {
 "maxi": {
 "articles": 45671,
-"bytes": 239801344,
+"bytes": 239800549,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 45671,
-"bytes": 60036096,
+"bytes": 60035892,
 "date": "2026-10"
 }
 },
@@ -3956,12 +3956,12 @@
 "flavours": {
 "maxi": {
 "articles": 4810,
-"bytes": 82331648,
+"bytes": 82330881,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4810,
-"bytes": 17730560,
+"bytes": 17729765,
 "date": "2026-10"
 }
 },
@@ -3972,12 +3972,12 @@
 "flavours": {
 "maxi": {
 "articles": 1127,
-"bytes": 11132928,
+"bytes": 11132493,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1127,
-"bytes": 2415616,
+"bytes": 2415537,
 "date": "2026-11"
 }
 },
@@ -3988,12 +3988,12 @@
 "flavours": {
 "maxi": {
 "articles": 1323,
-"bytes": 11040768,
+"bytes": 11039779,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1323,
-"bytes": 2212864,
+"bytes": 2211960,
 "date": "2026-10"
 }
 },
@@ -4003,19 +4003,19 @@
 "ro": {
 "flavours": {
 "maxi": {
-"articles": 1118175,
-"bytes": 9363045376,
-"date": "2026-09"
+"articles": 1252214,
+"bytes": 9847999170,
+"date": "2026-12"
 },
 "mini": {
-"articles": 1114404,
-"bytes": 1013473280,
-"date": "2026-09"
+"articles": 1248418,
+"bytes": 1201984269,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 1118173,
-"bytes": 3215569920,
-"date": "2026-09"
+"articles": 1252220,
+"bytes": 3577371034,
+"date": "2026-12"
 }
 },
 "lang3": "ron",
@@ -4025,12 +4025,12 @@
 "flavours": {
 "maxi": {
 "articles": 11132,
-"bytes": 109036544,
+"bytes": 109035997,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 11132,
-"bytes": 20299776,
+"bytes": 20299740,
 "date": "2026-10"
 }
 },
@@ -4041,17 +4041,17 @@
 "flavours": {
 "maxi": {
 "articles": 5024467,
-"bytes": 37105728512,
+"bytes": 37105728413,
 "date": "2026-10"
 },
 "mini": {
 "articles": 4966742,
-"bytes": 5980164096,
+"bytes": 5980164091,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5024585,
-"bytes": 18431043584,
+"bytes": 18431043573,
 "date": "2026-10"
 }
 },
@@ -4062,12 +4062,12 @@
 "flavours": {
 "maxi": {
 "articles": 14501,
-"bytes": 130859008,
+"bytes": 130858078,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 14501,
-"bytes": 36795392,
+"bytes": 36795335,
 "date": "2026-10"
 }
 },
@@ -4078,12 +4078,12 @@
 "flavours": {
 "maxi": {
 "articles": 2060,
-"bytes": 15380480,
+"bytes": 15380325,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2060,
-"bytes": 3836928,
+"bytes": 3836551,
 "date": "2026-10"
 }
 },
@@ -4094,12 +4094,12 @@
 "flavours": {
 "maxi": {
 "articles": 14295,
-"bytes": 173479936,
+"bytes": 173479664,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 14295,
-"bytes": 34584576,
+"bytes": 34584043,
 "date": "2026-10"
 }
 },
@@ -4110,12 +4110,12 @@
 "flavours": {
 "maxi": {
 "articles": 24249,
-"bytes": 157147136,
+"bytes": 157147074,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 24249,
-"bytes": 74305536,
+"bytes": 74304845,
 "date": "2026-10"
 }
 },
@@ -4126,12 +4126,12 @@
 "flavours": {
 "maxi": {
 "articles": 23744,
-"bytes": 127244288,
+"bytes": 127243893,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 23744,
-"bytes": 52794368,
+"bytes": 52794359,
 "date": "2026-10"
 }
 },
@@ -4142,12 +4142,12 @@
 "flavours": {
 "maxi": {
 "articles": 19375,
-"bytes": 237174784,
+"bytes": 237174617,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 19375,
-"bytes": 89465856,
+"bytes": 89465257,
 "date": "2026-10"
 }
 },
@@ -4158,12 +4158,12 @@
 "flavours": {
 "maxi": {
 "articles": 10238,
-"bytes": 98713600,
+"bytes": 98713456,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 10238,
-"bytes": 22347776,
+"bytes": 22347331,
 "date": "2026-10"
 }
 },
@@ -4174,12 +4174,12 @@
 "flavours": {
 "maxi": {
 "articles": 41710,
-"bytes": 150863872,
+"bytes": 150863104,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 41710,
-"bytes": 39993344,
+"bytes": 39992421,
 "date": "2026-10"
 }
 },
@@ -4190,12 +4190,12 @@
 "flavours": {
 "maxi": {
 "articles": 48251,
-"bytes": 428598272,
+"bytes": 428597921,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 48251,
-"bytes": 129408000,
+"bytes": 129407892,
 "date": "2026-10"
 }
 },
@@ -4206,12 +4206,12 @@
 "flavours": {
 "maxi": {
 "articles": 30813,
-"bytes": 436258816,
+"bytes": 436258672,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 30813,
-"bytes": 125105152,
+"bytes": 125104806,
 "date": "2026-10"
 }
 },
@@ -4222,12 +4222,12 @@
 "flavours": {
 "maxi": {
 "articles": 9727,
-"bytes": 52923392,
+"bytes": 52922511,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9727,
-"bytes": 13483008,
+"bytes": 13482561,
 "date": "2026-10"
 }
 },
@@ -4238,12 +4238,12 @@
 "flavours": {
 "maxi": {
 "articles": 656,
-"bytes": 6957056,
+"bytes": 6956493,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 656,
-"bytes": 897024,
+"bytes": 896826,
 "date": "2026-11"
 }
 },
@@ -4254,12 +4254,12 @@
 "flavours": {
 "maxi": {
 "articles": 25642,
-"bytes": 124699648,
+"bytes": 124698954,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 25642,
-"bytes": 20503552,
+"bytes": 20503502,
 "date": "2026-10"
 }
 },
@@ -4270,17 +4270,17 @@
 "flavours": {
 "maxi": {
 "articles": 4037390,
-"bytes": 5906883584,
+"bytes": 5906882607,
 "date": "2026-10"
 },
 "mini": {
 "articles": 4036909,
-"bytes": 1543895040,
+"bytes": 1543894720,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4037390,
-"bytes": 3947814912,
+"bytes": 3947814453,
 "date": "2026-10"
 }
 },
@@ -4291,12 +4291,12 @@
 "flavours": {
 "maxi": {
 "articles": 11959,
-"bytes": 53984256,
+"bytes": 53984099,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 11914,
-"bytes": 15052800,
+"bytes": 15052284,
 "date": "2025-10"
 }
 },
@@ -4307,7 +4307,7 @@
 "flavours": {
 "maxi": {
 "articles": 11950,
-"bytes": 57317376,
+"bytes": 57317121,
 "date": "2026-05"
 }
 },
@@ -4318,12 +4318,12 @@
 "flavours": {
 "maxi": {
 "articles": 45886,
-"bytes": 335556608,
+"bytes": 335556434,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 45886,
-"bytes": 315295744,
+"bytes": 315294804,
 "date": "2026-10"
 }
 },
@@ -4334,12 +4334,12 @@
 "flavours": {
 "maxi": {
 "articles": 46357,
-"bytes": 463289344,
+"bytes": 463288602,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 46357,
-"bytes": 179509248,
+"bytes": 179508707,
 "date": "2026-10"
 }
 },
@@ -4350,17 +4350,17 @@
 "flavours": {
 "maxi": {
 "articles": 442181,
-"bytes": 3652448256,
+"bytes": 3652448012,
 "date": "2026-11"
 },
 "mini": {
 "articles": 441293,
-"bytes": 654905344,
+"bytes": 654905092,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 442181,
-"bytes": 1286146048,
+"bytes": 1286145709,
 "date": "2026-11"
 }
 },
@@ -4371,12 +4371,12 @@
 "flavours": {
 "maxi": {
 "articles": 25328,
-"bytes": 117487616,
+"bytes": 117487344,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 25328,
-"bytes": 68731904,
+"bytes": 68731547,
 "date": "2026-10"
 }
 },
@@ -4387,17 +4387,17 @@
 "flavours": {
 "maxi": {
 "articles": 294109,
-"bytes": 3318355968,
+"bytes": 3318355669,
 "date": "2026-10"
 },
 "mini": {
 "articles": 290678,
-"bytes": 387443712,
+"bytes": 387443224,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 294109,
-"bytes": 1109274624,
+"bytes": 1109273622,
 "date": "2026-10"
 }
 },
@@ -4408,12 +4408,12 @@
 "flavours": {
 "maxi": {
 "articles": 2019,
-"bytes": 13549568,
+"bytes": 13549047,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2019,
-"bytes": 2621440,
+"bytes": 2620633,
 "date": "2026-10"
 }
 },
@@ -4424,12 +4424,12 @@
 "flavours": {
 "maxi": {
 "articles": 8231,
-"bytes": 90164224,
+"bytes": 90163574,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8231,
-"bytes": 24739840,
+"bytes": 24739370,
 "date": "2026-10"
 }
 },
@@ -4440,12 +4440,12 @@
 "flavours": {
 "maxi": {
 "articles": 18567,
-"bytes": 43106304,
+"bytes": 43105319,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 18567,
-"bytes": 16360448,
+"bytes": 16359907,
 "date": "2026-10"
 }
 },
@@ -4456,12 +4456,12 @@
 "flavours": {
 "maxi": {
 "articles": 19756,
-"bytes": 232617984,
+"bytes": 232617090,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 19756,
-"bytes": 50821120,
+"bytes": 50820238,
 "date": "2026-10"
 }
 },
@@ -4472,12 +4472,12 @@
 "flavours": {
 "maxi": {
 "articles": 163013,
-"bytes": 1283904512,
+"bytes": 1283904231,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 163013,
-"bytes": 443172864,
+"bytes": 443172213,
 "date": "2026-10"
 }
 },
@@ -4487,19 +4487,19 @@
 "sr": {
 "flavours": {
 "maxi": {
-"articles": 3353658,
-"bytes": 11819209728,
-"date": "2026-09"
+"articles": 3449197,
+"bytes": 12095754593,
+"date": "2026-12"
 },
 "mini": {
-"articles": 3350956,
-"bytes": 2029773824,
-"date": "2026-09"
+"articles": 3446475,
+"bytes": 2216983983,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 3353655,
-"bytes": 6897077248,
-"date": "2026-09"
+"articles": 3449196,
+"bytes": 7177850643,
+"date": "2026-12"
 }
 },
 "lang3": "srp",
@@ -4509,12 +4509,12 @@
 "flavours": {
 "maxi": {
 "articles": 1354,
-"bytes": 6429696,
+"bytes": 6428740,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1354,
-"bytes": 1324032,
+"bytes": 1323149,
 "date": "2026-10"
 }
 },
@@ -4525,12 +4525,12 @@
 "flavours": {
 "maxi": {
 "articles": 1615,
-"bytes": 13671424,
+"bytes": 13671076,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1615,
-"bytes": 3931136,
+"bytes": 3931130,
 "date": "2026-10"
 }
 },
@@ -4541,12 +4541,12 @@
 "flavours": {
 "maxi": {
 "articles": 2943,
-"bytes": 21723136,
+"bytes": 21723085,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2943,
-"bytes": 5870592,
+"bytes": 5870459,
 "date": "2026-10"
 }
 },
@@ -4557,12 +4557,12 @@
 "flavours": {
 "maxi": {
 "articles": 6878,
-"bytes": 57059328,
+"bytes": 57059085,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6878,
-"bytes": 9622528,
+"bytes": 9622522,
 "date": "2026-10"
 }
 },
@@ -4573,12 +4573,12 @@
 "flavours": {
 "maxi": {
 "articles": 71768,
-"bytes": 449974272,
+"bytes": 449973632,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 71768,
-"bytes": 121382912,
+"bytes": 121381950,
 "date": "2026-10"
 }
 },
@@ -4589,17 +4589,17 @@
 "flavours": {
 "maxi": {
 "articles": 5049324,
-"bytes": 16781607936,
+"bytes": 16781607280,
 "date": "2026-11"
 },
 "mini": {
 "articles": 5023908,
-"bytes": 3968989184,
+"bytes": 3968988519,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 5049375,
-"bytes": 7612178432,
+"bytes": 7612178417,
 "date": "2026-11"
 }
 },
@@ -4610,12 +4610,12 @@
 "flavours": {
 "maxi": {
 "articles": 159807,
-"bytes": 747748352,
+"bytes": 747747672,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 159807,
-"bytes": 260231168,
+"bytes": 260230357,
 "date": "2026-10"
 }
 },
@@ -4626,12 +4626,12 @@
 "flavours": {
 "maxi": {
 "articles": 66295,
-"bytes": 234546176,
+"bytes": 234545301,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 66295,
-"bytes": 72056832,
+"bytes": 72056412,
 "date": "2026-10"
 }
 },
@@ -4642,12 +4642,12 @@
 "flavours": {
 "maxi": {
 "articles": 5875,
-"bytes": 50913280,
+"bytes": 50912540,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5875,
-"bytes": 23322624,
+"bytes": 23321776,
 "date": "2026-10"
 }
 },
@@ -4657,18 +4657,18 @@
 "ta": {
 "flavours": {
 "maxi": {
-"articles": 234109,
-"bytes": 2658263040,
-"date": "2026-06"
+"articles": 274061,
+"bytes": 2500645294,
+"date": "2026-12"
 },
 "mini": {
 "articles": 234109,
-"bytes": 395803648,
+"bytes": 395803441,
 "date": "2026-06"
 },
 "nopic": {
 "articles": 234109,
-"bytes": 1020713984,
+"bytes": 1020713151,
 "date": "2026-06"
 }
 },
@@ -4679,12 +4679,12 @@
 "flavours": {
 "maxi": {
 "articles": 3139,
-"bytes": 18743296,
+"bytes": 18743280,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3139,
-"bytes": 6371328,
+"bytes": 6371055,
 "date": "2026-10"
 }
 },
@@ -4695,12 +4695,12 @@
 "flavours": {
 "maxi": {
 "articles": 4575,
-"bytes": 77813760,
+"bytes": 77813086,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 4575,
-"bytes": 23526400,
+"bytes": 23525743,
 "date": "2026-10"
 }
 },
@@ -4711,12 +4711,12 @@
 "flavours": {
 "maxi": {
 "articles": 167390,
-"bytes": 1876610048,
+"bytes": 1876609973,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 167390,
-"bytes": 867825664,
+"bytes": 867825410,
 "date": "2026-10"
 }
 },
@@ -4727,12 +4727,12 @@
 "flavours": {
 "maxi": {
 "articles": 2562,
-"bytes": 22059008,
+"bytes": 22058767,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2562,
-"bytes": 4101120,
+"bytes": 4100220,
 "date": "2026-10"
 }
 },
@@ -4743,12 +4743,12 @@
 "flavours": {
 "maxi": {
 "articles": 158174,
-"bytes": 824139776,
+"bytes": 824139129,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 158174,
-"bytes": 407267328,
+"bytes": 407266379,
 "date": "2026-10"
 }
 },
@@ -4759,17 +4759,17 @@
 "flavours": {
 "maxi": {
 "articles": 396777,
-"bytes": 3592947712,
+"bytes": 3592947167,
 "date": "2025-10"
 },
 "mini": {
 "articles": 413553,
-"bytes": 627658752,
+"bytes": 627657946,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 396777,
-"bytes": 1340812288,
+"bytes": 1340812033,
 "date": "2025-10"
 }
 },
@@ -4780,12 +4780,12 @@
 "flavours": {
 "maxi": {
 "articles": 903,
-"bytes": 6850560,
+"bytes": 6850072,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 903,
-"bytes": 2586624,
+"bytes": 2586161,
 "date": "2026-11"
 }
 },
@@ -4796,12 +4796,12 @@
 "flavours": {
 "maxi": {
 "articles": 9494,
-"bytes": 53078016,
+"bytes": 53077685,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9494,
-"bytes": 19514368,
+"bytes": 19513946,
 "date": "2026-10"
 }
 },
@@ -4812,12 +4812,12 @@
 "flavours": {
 "maxi": {
 "articles": 185083,
-"bytes": 808498176,
+"bytes": 808497459,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 185083,
-"bytes": 274025472,
+"bytes": 274025401,
 "date": "2026-10"
 }
 },
@@ -4828,12 +4828,12 @@
 "flavours": {
 "maxi": {
 "articles": 7778,
-"bytes": 78729216,
+"bytes": 78728518,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 7778,
-"bytes": 30265344,
+"bytes": 30265235,
 "date": "2026-10"
 }
 },
@@ -4844,12 +4844,12 @@
 "flavours": {
 "maxi": {
 "articles": 3254,
-"bytes": 25380864,
+"bytes": 25380033,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3254,
-"bytes": 2962432,
+"bytes": 2961935,
 "date": "2026-10"
 }
 },
@@ -4860,7 +4860,7 @@
 "flavours": {
 "maxi": {
 "articles": 9546,
-"bytes": 55350272,
+"bytes": 55349318,
 "date": "2026-10"
 }
 },
@@ -4871,12 +4871,12 @@
 "flavours": {
 "maxi": {
 "articles": 1715,
-"bytes": 10584064,
+"bytes": 10583881,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1715,
-"bytes": 2353152,
+"bytes": 2353096,
 "date": "2026-10"
 }
 },
@@ -4887,17 +4887,17 @@
 "flavours": {
 "maxi": {
 "articles": 1036899,
-"bytes": 8907256832,
+"bytes": 8907256395,
 "date": "2026-09"
 },
 "mini": {
 "articles": 1030901,
-"bytes": 1220962304,
+"bytes": 1220962214,
 "date": "2026-09"
 },
 "nopic": {
 "articles": 1036886,
-"bytes": 3746435072,
+"bytes": 3746434106,
 "date": "2026-09"
 }
 },
@@ -4908,12 +4908,12 @@
 "flavours": {
 "maxi": {
 "articles": 2072,
-"bytes": 28528640,
+"bytes": 28527881,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2072,
-"bytes": 6068224,
+"bytes": 6067607,
 "date": "2026-10"
 }
 },
@@ -4924,12 +4924,12 @@
 "flavours": {
 "maxi": {
 "articles": 1761,
-"bytes": 17306624,
+"bytes": 17305846,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1761,
-"bytes": 4584448,
+"bytes": 4584216,
 "date": "2026-10"
 }
 },
@@ -4940,12 +4940,12 @@
 "flavours": {
 "maxi": {
 "articles": 810252,
-"bytes": 5896939520,
+"bytes": 5896938808,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 810252,
-"bytes": 2815152128,
+"bytes": 2815151469,
 "date": "2026-10"
 }
 },
@@ -4956,12 +4956,12 @@
 "flavours": {
 "maxi": {
 "articles": 20889,
-"bytes": 110626816,
+"bytes": 110626560,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 20889,
-"bytes": 40178688,
+"bytes": 40178537,
 "date": "2026-10"
 }
 },
@@ -4972,12 +4972,12 @@
 "flavours": {
 "maxi": {
 "articles": 6055,
-"bytes": 48595968,
+"bytes": 48595317,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 6055,
-"bytes": 17773568,
+"bytes": 17772914,
 "date": "2026-10"
 }
 },
@@ -4988,12 +4988,12 @@
 "flavours": {
 "maxi": {
 "articles": 1633,
-"bytes": 11215872,
+"bytes": 11215181,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1633,
-"bytes": 1858560,
+"bytes": 1858448,
 "date": "2026-11"
 }
 },
@@ -5004,12 +5004,12 @@
 "flavours": {
 "maxi": {
 "articles": 5095,
-"bytes": 49541120,
+"bytes": 49540231,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 5095,
-"bytes": 19676160,
+"bytes": 19675736,
 "date": "2026-10"
 }
 },
@@ -5020,12 +5020,12 @@
 "flavours": {
 "maxi": {
 "articles": 9664,
-"bytes": 68659200,
+"bytes": 68658798,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 9664,
-"bytes": 13915136,
+"bytes": 13915091,
 "date": "2026-10"
 }
 },
@@ -5036,12 +5036,12 @@
 "flavours": {
 "maxi": {
 "articles": 13603,
-"bytes": 114621440,
+"bytes": 114620663,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 13603,
-"bytes": 50044928,
+"bytes": 50043998,
 "date": "2026-10"
 }
 },
@@ -5052,17 +5052,17 @@
 "flavours": {
 "maxi": {
 "articles": 2510567,
-"bytes": 28156515328,
+"bytes": 28156515073,
 "date": "2026-04"
 },
 "mini": {
 "articles": 2952432,
-"bytes": 4769228800,
+"bytes": 4769228127,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2526926,
-"bytes": 10684796928,
+"bytes": 10684796181,
 "date": "2026-07"
 }
 },
@@ -5073,17 +5073,17 @@
 "flavours": {
 "maxi": {
 "articles": 1796847,
-"bytes": 6555202560,
+"bytes": 6555201956,
 "date": "2026-10"
 },
 "mini": {
 "articles": 1796187,
-"bytes": 1759606784,
+"bytes": 1759606691,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 1796848,
-"bytes": 2829546496,
+"bytes": 2829545556,
 "date": "2026-10"
 }
 },
@@ -5094,17 +5094,17 @@
 "flavours": {
 "maxi": {
 "articles": 700341,
-"bytes": 3581772800,
+"bytes": 3581772721,
 "date": "2026-10"
 },
 "mini": {
 "articles": 700104,
-"bytes": 532830208,
+"bytes": 532829442,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 700225,
-"bytes": 1330438144,
+"bytes": 1330437214,
 "date": "2026-10"
 }
 },
@@ -5115,12 +5115,12 @@
 "flavours": {
 "maxi": {
 "articles": 1426,
-"bytes": 6922240,
+"bytes": 6921488,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 1426,
-"bytes": 2739200,
+"bytes": 2738461,
 "date": "2026-11"
 }
 },
@@ -5131,12 +5131,12 @@
 "flavours": {
 "maxi": {
 "articles": 83510,
-"bytes": 1413669888,
+"bytes": 1413669183,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 83510,
-"bytes": 179193856,
+"bytes": 179193245,
 "date": "2026-10"
 }
 },
@@ -5146,14 +5146,14 @@
 "vep": {
 "flavours": {
 "maxi": {
-"articles": 12650,
-"bytes": 161412096,
-"date": "2026-09"
+"articles": 20604,
+"bytes": 171243091,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 12650,
-"bytes": 24775680,
-"date": "2026-09"
+"articles": 20604,
+"bytes": 31918162,
+"date": "2026-12"
 }
 },
 "lang3": "vep",
@@ -5162,19 +5162,19 @@
 "vi": {
 "flavours": {
 "maxi": {
-"articles": 1620248,
-"bytes": 12446342144,
-"date": "2026-09"
+"articles": 1870256,
+"bytes": 11348940227,
+"date": "2026-12"
 },
 "mini": {
 "articles": 1620255,
-"bytes": 1604254720,
+"bytes": 1604253954,
 "date": "2026-09"
 },
 "nopic": {
-"articles": 1620245,
-"bytes": 4190750720,
-"date": "2026-09"
+"articles": 1870255,
+"bytes": 5055520852,
+"date": "2026-12"
 }
 },
 "lang3": "vie",
@@ -5184,12 +5184,12 @@
 "flavours": {
 "maxi": {
 "articles": 13406,
-"bytes": 140910592,
+"bytes": 140910551,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 13406,
-"bytes": 22603776,
+"bytes": 22603074,
 "date": "2026-10"
 }
 },
@@ -5200,17 +5200,17 @@
 "flavours": {
 "maxi": {
 "articles": 73292,
-"bytes": 498435072,
+"bytes": 498434468,
 "date": "2026-10"
 },
 "mini": {
 "articles": 72194,
-"bytes": 49284096,
+"bytes": 49283574,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 73292,
-"bytes": 61264896,
+"bytes": 61264383,
 "date": "2026-10"
 }
 },
@@ -5221,12 +5221,12 @@
 "flavours": {
 "maxi": {
 "articles": 8804,
-"bytes": 43826176,
+"bytes": 43825749,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 8804,
-"bytes": 11210752,
+"bytes": 11210056,
 "date": "2026-10"
 }
 },
@@ -5237,12 +5237,12 @@
 "flavours": {
 "maxi": {
 "articles": 24699,
-"bytes": 118926336,
+"bytes": 118925662,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 24699,
-"bytes": 24928256,
+"bytes": 24928188,
 "date": "2026-10"
 }
 },
@@ -5253,17 +5253,17 @@
 "flavours": {
 "maxi": {
 "articles": 2261186,
-"bytes": 3202788352,
+"bytes": 3202787585,
 "date": "2026-11"
 },
 "mini": {
 "articles": 2261184,
-"bytes": 1675447296,
+"bytes": 1675446383,
 "date": "2026-11"
 },
 "nopic": {
 "articles": 2261186,
-"bytes": 2167543808,
+"bytes": 2167543768,
 "date": "2026-11"
 }
 },
@@ -5274,12 +5274,12 @@
 "flavours": {
 "maxi": {
 "articles": 2361,
-"bytes": 22745088,
+"bytes": 22744125,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2361,
-"bytes": 4571136,
+"bytes": 4570373,
 "date": "2026-10"
 }
 },
@@ -5290,12 +5290,12 @@
 "flavours": {
 "maxi": {
 "articles": 62268,
-"bytes": 223357952,
+"bytes": 223357030,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 62268,
-"bytes": 99677184,
+"bytes": 99677146,
 "date": "2026-10"
 }
 },
@@ -5306,12 +5306,12 @@
 "flavours": {
 "maxi": {
 "articles": 2132,
-"bytes": 14053376,
+"bytes": 14052666,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 2132,
-"bytes": 3122176,
+"bytes": 3121183,
 "date": "2026-10"
 }
 },
@@ -5322,12 +5322,12 @@
 "flavours": {
 "maxi": {
 "articles": 3426,
-"bytes": 25868288,
+"bytes": 25867389,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3426,
-"bytes": 10087424,
+"bytes": 10086406,
 "date": "2026-10"
 }
 },
@@ -5338,12 +5338,12 @@
 "flavours": {
 "maxi": {
 "articles": 26307,
-"bytes": 252050432,
+"bytes": 252049902,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 26307,
-"bytes": 66180096,
+"bytes": 66180042,
 "date": "2026-10"
 }
 },
@@ -5354,12 +5354,12 @@
 "flavours": {
 "maxi": {
 "articles": 28708,
-"bytes": 150956032,
+"bytes": 150955893,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 28708,
-"bytes": 47158272,
+"bytes": 47157649,
 "date": "2026-10"
 }
 },
@@ -5370,12 +5370,12 @@
 "flavours": {
 "maxi": {
 "articles": 52180,
-"bytes": 252806144,
+"bytes": 252805995,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 52180,
-"bytes": 99165184,
+"bytes": 99164886,
 "date": "2026-10"
 }
 },
@@ -5385,14 +5385,14 @@
 "yue": {
 "flavours": {
 "maxi": {
-"articles": 238550,
-"bytes": 1696789504,
-"date": "2026-09"
+"articles": 268478,
+"bytes": 1745280272,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 238550,
-"bytes": 628800512,
-"date": "2026-09"
+"articles": 268479,
+"bytes": 694119207,
+"date": "2026-12"
 }
 },
 "lang3": "yue",
@@ -5402,12 +5402,12 @@
 "flavours": {
 "maxi": {
 "articles": 3837,
-"bytes": 20078592,
+"bytes": 20078185,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 3837,
-"bytes": 4159488,
+"bytes": 4158619,
 "date": "2026-10"
 }
 },
@@ -5418,12 +5418,12 @@
 "flavours": {
 "maxi": {
 "articles": 10394,
-"bytes": 68335616,
+"bytes": 68334851,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 10394,
-"bytes": 11786240,
+"bytes": 11785612,
 "date": "2026-10"
 }
 },
@@ -5434,7 +5434,7 @@
 "flavours": {
 "maxi": {
 "articles": 16290,
-"bytes": 80935936,
+"bytes": 80934959,
 "date": "2026-10"
 }
 },
@@ -5445,17 +5445,17 @@
 "flavours": {
 "maxi": {
 "articles": 3547048,
-"bytes": 26601056256,
+"bytes": 26601056121,
 "date": "2026-08"
 },
 "mini": {
 "articles": 3505388,
-"bytes": 4828333056,
+"bytes": 4828332268,
 "date": "2026-07"
 },
 "nopic": {
 "articles": 3541817,
-"bytes": 14749857792,
+"bytes": 14749856832,
 "date": "2026-07"
 }
 },
@@ -5466,12 +5466,12 @@
 "flavours": {
 "maxi": {
 "articles": 15221,
-"bytes": 124162048,
+"bytes": 124161707,
 "date": "2026-10"
 },
 "nopic": {
 "articles": 15221,
-"bytes": 24934400,
+"bytes": 24933723,
 "date": "2026-10"
 }
 },

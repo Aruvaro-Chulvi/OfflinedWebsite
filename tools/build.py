@@ -277,6 +277,8 @@ def build_page(lang, head_top, head_block, rest, guides="", topics=None, eco_slu
     if eco_slug:
         page = must_sub(r"href='/es/ecosistema/' data-ofl-eco='1'", f"href='/{lang}/{eco_slug}/'", page,
                         "el enlace al ecosistema en Colabora", count=1)
+    page = must_sub(r"(<link href='/fonts/base\.css' rel='stylesheet'/>)", lambda m: m.group(1) + topics_mod.script_font(lang),
+                    page, "la hoja de fuentes", count=1)
     if guides:
         page = must_sub(r"(<footer class='footer'>)", guides + "\n\\1", page, "el pie de la web", count=1)
     if topics:

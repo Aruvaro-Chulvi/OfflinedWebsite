@@ -146,7 +146,7 @@ def load_topics(langs):
     if not PAGES.exists():
         return topics
     order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight",
-             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano"]
+             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos"]
     dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
                   key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for d in dirs:
@@ -297,6 +297,11 @@ def render(topic, lang, meta, body, ctx):
                       crumb=u["guides"], more=more)
 
 
+def script_font(lang):
+    """Extra stylesheet for the languages whose script is not in base.css (see tools/get_fonts.py)."""
+    return f"<link rel='stylesheet' href='/fonts/{lang}.css'/>" if lang in ("zh", "hi", "ar") else ""
+
+
 def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", more="", og_type="article"):
     """Common HTML around a guide or the News page. slugs = {lang: slug} of the
     same page in every language that has it (for hreflang and the language menu)."""
@@ -340,8 +345,7 @@ def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", mo
 <meta name='twitter:card' content='summary_large_image'/>
 <meta name='theme-color' content='#05070d'/>
 <link rel='icon' href='/img/offlined_favicon_01.png'/>
-<link rel='preconnect' href='https://fonts.googleapis.com'/><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin='anonymous'/>
-<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=JetBrains+Mono:wght@600;700&amp;display=swap'/>
+<link rel='stylesheet' href='/fonts/base.css'/>{script_font(lang)}
 <style>{CSS}</style>
 <script type='application/ld+json'>{json.dumps(ld, ensure_ascii=False)}</script>
 <script>try{{localStorage.setItem('offlined_lang','{lang}')}}catch(e){{}}</script>

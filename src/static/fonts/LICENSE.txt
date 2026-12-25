@@ -1,0 +1,3 @@
+Inter, Space Grotesk, JetBrains Mono, Noto Sans SC, Noto Sans Devanagari and
+Noto Sans Arabic are licensed under the SIL Open Font License 1.1.
+https://openfontlicense.org/
