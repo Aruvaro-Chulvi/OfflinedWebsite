@@ -80,6 +80,14 @@ blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--a
 details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
 footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
 footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
 
 .tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
 .tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
@@ -157,7 +165,7 @@ td small{color:var(--muted)}
 
 <div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Offlined डाउनलोड करें</a><div class='note'>Windows 10/11 · 64-बिट · पोर्टेबल<br/>यहाँ भी: <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
 
-<nav class='more box'><h2 style='margin-top:0'>और गाइड</h2><ul><li><a href='/hi/offline-ai/'>बिना इंटरनेट लोकल AI</a></li><li><a href='/hi/offline-maps/'>ऑफ़लाइन नक्शे</a></li><li><a href='/hi/safe-computer-for-kids/'>बच्चों के लिए सुरक्षित कंप्यूटर</a></li><li><a href='/hi/emergency-digital-kit/'>आपातकालीन डिजिटल किट</a></li><li><a href='/hi/fly-over-the-world-in-3d/'>दुनिया के ऊपर 3D में उड़ें</a></li><li><a href='/hi/wikipedia-on-a-usb-drive/'>USB ड्राइव पर विकिपीडिया</a></li><li><a href='/hi/offline-chatgpt-alternatives/'>ऑफ़लाइन ChatGPT विकल्प</a></li><li><a href='/hi/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix, Internet-in-a-Box या Offlined</a></li><li><a href='/hi/which-ai-model-fits-my-pc/'>मेरे PC में कौन-सी AI चलेगी?</a></li><li><a href='/hi/wikipedia-size-by-language/'>विकिपीडिया कितनी बड़ी है?</a></li><li><a href='/hi/what-google-knows-about-me/'>Google आपके बारे में क्या जानता है</a></li><li><a href='/hi/how-much-money-companies-make-from-your-data/'>आपके डेटा से कितनी कमाई होती है</a></li><li><a href='/hi/how-websites-track-you/'>वेबसाइटें आपको कैसे ट्रैक करती हैं</a></li></ul></nav>
+<nav class='more box'><h2 style='margin-top:0'>और गाइड</h2><ul><li><a href='/hi/offline-ai/'>बिना इंटरनेट लोकल AI</a></li><li><a href='/hi/offline-maps/'>ऑफ़लाइन नक्शे</a></li><li><a href='/hi/safe-computer-for-kids/'>बच्चों के लिए सुरक्षित कंप्यूटर</a></li><li><a href='/hi/emergency-digital-kit/'>आपातकालीन डिजिटल किट</a></li><li><a href='/hi/fly-over-the-world-in-3d/'>दुनिया के ऊपर 3D में उड़ें</a></li><li><a href='/hi/wikipedia-on-a-usb-drive/'>USB ड्राइव पर विकिपीडिया</a></li><li><a href='/hi/offline-chatgpt-alternatives/'>ऑफ़लाइन ChatGPT विकल्प</a></li><li><a href='/hi/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix, Internet-in-a-Box या Offlined</a></li><li><a href='/hi/which-ai-model-fits-my-pc/'>मेरे PC में कौन-सी AI चलेगी?</a></li><li><a href='/hi/wikipedia-size-by-language/'>विकिपीडिया कितनी बड़ी है?</a></li><li><a href='/hi/what-google-knows-about-me/'>Google आपके बारे में क्या जानता है</a></li><li><a href='/hi/how-much-money-companies-make-from-your-data/'>आपके डेटा से कितनी कमाई होती है</a></li><li><a href='/hi/how-websites-track-you/'>वेबसाइटें आपको कैसे ट्रैक करती हैं</a></li><li><a href='/hi/digital-detox-guide/'>7 दिन में डिजिटल डिटॉक्स</a></li></ul></nav>
 </main>
 <footer>
   <p><a href='/hi/'>Offlined पर वापस</a> · <a href='/hi/news/'>नया क्या है</a> · <a href='/feed.xml'>RSS</a> · <a href='/hi/press/'>प्रेस</a> · <a href='/hi/ecosystem/'>इकोसिस्टम</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>

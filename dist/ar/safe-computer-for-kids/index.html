@@ -80,6 +80,14 @@ blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--a
 details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
 footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
 footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
 
 .tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
 .tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
@@ -159,7 +167,7 @@ td small{color:var(--muted)}
 
 <div class='cta'><a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>تنزيل Offlined</a><div class='note'>Windows 10/11 · 64 بت · محمول<br/>متوفر أيضًا على <a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · <a href='https://archive.org/details/offlined-v4.0.0'>Internet Archive</a></div></div>
 
-<nav class='more box'><h2 style='margin-top:0'>أدلة أخرى</h2><ul><li><a href='/ar/offline-wikipedia/'>ويكيبيديا دون اتصال</a></li><li><a href='/ar/offline-ai/'>ذكاء اصطناعي دون إنترنت</a></li><li><a href='/ar/offline-maps/'>خرائط دون اتصال</a></li><li><a href='/ar/emergency-digital-kit/'>حقيبة الطوارئ الرقمية</a></li><li><a href='/ar/fly-over-the-world-in-3d/'>حلّق فوق العالم ثلاثي الأبعاد</a></li><li><a href='/ar/wikipedia-on-a-usb-drive/'>ويكيبيديا على ذاكرة USB</a></li><li><a href='/ar/offline-chatgpt-alternatives/'>بدائل ChatGPT دون إنترنت</a></li><li><a href='/ar/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix أم Internet-in-a-Box أم Offlined</a></li><li><a href='/ar/which-ai-model-fits-my-pc/'>أي ذكاء اصطناعي يناسب حاسوبي؟</a></li><li><a href='/ar/wikipedia-size-by-language/'>كم حجم ويكيبيديا؟</a></li><li><a href='/ar/what-google-knows-about-me/'>ماذا يعرف Google عنك</a></li><li><a href='/ar/how-much-money-companies-make-from-your-data/'>كم يجنون من بياناتك</a></li><li><a href='/ar/how-websites-track-you/'>كيف تتتبعك المواقع</a></li></ul></nav>
+<nav class='more box'><h2 style='margin-top:0'>أدلة أخرى</h2><ul><li><a href='/ar/offline-wikipedia/'>ويكيبيديا دون اتصال</a></li><li><a href='/ar/offline-ai/'>ذكاء اصطناعي دون إنترنت</a></li><li><a href='/ar/offline-maps/'>خرائط دون اتصال</a></li><li><a href='/ar/emergency-digital-kit/'>حقيبة الطوارئ الرقمية</a></li><li><a href='/ar/fly-over-the-world-in-3d/'>حلّق فوق العالم ثلاثي الأبعاد</a></li><li><a href='/ar/wikipedia-on-a-usb-drive/'>ويكيبيديا على ذاكرة USB</a></li><li><a href='/ar/offline-chatgpt-alternatives/'>بدائل ChatGPT دون إنترنت</a></li><li><a href='/ar/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix أم Internet-in-a-Box أم Offlined</a></li><li><a href='/ar/which-ai-model-fits-my-pc/'>أي ذكاء اصطناعي يناسب حاسوبي؟</a></li><li><a href='/ar/wikipedia-size-by-language/'>كم حجم ويكيبيديا؟</a></li><li><a href='/ar/what-google-knows-about-me/'>ماذا يعرف Google عنك</a></li><li><a href='/ar/how-much-money-companies-make-from-your-data/'>كم يجنون من بياناتك</a></li><li><a href='/ar/how-websites-track-you/'>كيف تتتبعك المواقع</a></li><li><a href='/ar/digital-detox-guide/'>الانفصال الرقمي في 7 أيام</a></li></ul></nav>
 </main>
 <footer>
   <p><a href='/ar/'>العودة إلى Offlined</a> · <a href='/ar/news/'>المستجدات</a> · <a href='/feed.xml'>RSS</a> · <a href='/ar/press/'>الصحافة</a> · <a href='/ar/ecosystem/'>المنظومة</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>

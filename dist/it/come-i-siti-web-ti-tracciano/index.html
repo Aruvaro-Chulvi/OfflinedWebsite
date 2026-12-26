@@ -80,6 +80,14 @@ blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--a
 details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
 footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
 footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
 
 .tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
 .tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
@@ -181,7 +189,7 @@ td small{color:var(--muted)}
 </ul>
 <p class='note'>Verificato il 26 dicembre 2026. I menu possono cambiare. Offlined non è affiliato a nessuna di queste aziende od organizzazioni.</p>
 
-<nav class='more box'><h2 style='margin-top:0'>Altre guide</h2><ul><li><a href='/it/wikipedia-offline/'>Wikipedia offline</a></li><li><a href='/it/ia-locale-senza-internet/'>IA locale senza internet</a></li><li><a href='/it/mappe-offline/'>Mappe offline</a></li><li><a href='/it/computer-sicuro-per-bambini/'>Computer sicuro per bambini</a></li><li><a href='/it/kit-digitale-emergenza/'>Kit digitale di emergenza</a></li><li><a href='/it/sorvola-il-mondo-in-3d/'>Sorvola il mondo in 3D</a></li><li><a href='/it/wikipedia-su-una-chiavetta-usb/'>Wikipedia su una chiavetta USB</a></li><li><a href='/it/alternative-a-chatgpt-senza-internet/'>Alternative a ChatGPT senza internet</a></li><li><a href='/it/kiwix-internet-in-a-box-o-offlined/'>Kiwix, Internet-in-a-Box o Offlined</a></li><li><a href='/it/quale-ia-per-il-mio-pc/'>Quale IA per il mio PC?</a></li><li><a href='/it/dimensione-di-wikipedia-per-lingua/'>Quanto pesa Wikipedia?</a></li><li><a href='/it/cosa-sa-google-di-me/'>Cosa sa Google di te</a></li><li><a href='/it/quanto-guadagnano-le-aziende-con-i-tuoi-dati/'>Quanto guadagnano con i tuoi dati</a></li></ul></nav>
+<nav class='more box'><h2 style='margin-top:0'>Altre guide</h2><ul><li><a href='/it/wikipedia-offline/'>Wikipedia offline</a></li><li><a href='/it/ia-locale-senza-internet/'>IA locale senza internet</a></li><li><a href='/it/mappe-offline/'>Mappe offline</a></li><li><a href='/it/computer-sicuro-per-bambini/'>Computer sicuro per bambini</a></li><li><a href='/it/kit-digitale-emergenza/'>Kit digitale di emergenza</a></li><li><a href='/it/sorvola-il-mondo-in-3d/'>Sorvola il mondo in 3D</a></li><li><a href='/it/wikipedia-su-una-chiavetta-usb/'>Wikipedia su una chiavetta USB</a></li><li><a href='/it/alternative-a-chatgpt-senza-internet/'>Alternative a ChatGPT senza internet</a></li><li><a href='/it/kiwix-internet-in-a-box-o-offlined/'>Kiwix, Internet-in-a-Box o Offlined</a></li><li><a href='/it/quale-ia-per-il-mio-pc/'>Quale IA per il mio PC?</a></li><li><a href='/it/dimensione-di-wikipedia-per-lingua/'>Quanto pesa Wikipedia?</a></li><li><a href='/it/cosa-sa-google-di-me/'>Cosa sa Google di te</a></li><li><a href='/it/quanto-guadagnano-le-aziende-con-i-tuoi-dati/'>Quanto guadagnano con i tuoi dati</a></li><li><a href='/it/guida-disconnessione-digitale/'>Disconnessione digitale in 7 giorni</a></li></ul></nav>
 </main>
 <footer>
   <p><a href='/it/'>Torna a Offlined</a> · <a href='/it/novita/'>Novità</a> · <a href='/feed.xml'>RSS</a> · <a href='/it/stampa/'>Stampa</a> · <a href='/it/ecosistema/'>Ecosistema</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
