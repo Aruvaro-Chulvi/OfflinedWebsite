@@ -75,6 +75,7 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointe
 .more ul{padding-inline-start:1.1em}
 @media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
 .top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+@media (max-width:420px){.top .in{gap:6px;padding:8px 10px}.brand{font-size:.8rem;gap:5px}.brand img{width:22px;height:22px}.top .btn{padding:8px;font-size:.66rem}}
 .notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
 blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
 details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
@@ -82,6 +83,7 @@ footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color
 footer a{color:var(--muted)}
 button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
 .plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.cards thead{display:none}.cards,.cards tbody,.cards tr,.cards td{display:block}.cards tr{border-bottom:1px solid var(--line);padding:12px 0}.cards td{border:0;padding:3px 0}.cards td[data-h]::before{content:attr(data-h);display:block;font-size:.82rem;color:var(--muted)}}
 @media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
 /* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
 @media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
@@ -101,6 +103,13 @@ main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font
 .tags{font-size:.8rem;color:var(--muted)}
 th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
 td small{color:var(--muted)}
+.bi-top{text-align:center;padding:6px 0 18px;border-bottom:1px solid var(--line)}.bi-top span,.bi-top small{display:block;color:var(--muted);font-size:.9rem}
+.bi-code{display:block;font:700 1.55rem/1.5 var(--font-mono);color:var(--accent);letter-spacing:.04em}
+.bi-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bi-row:last-child{border-bottom:0}
+.bi-row strong{color:var(--ink)}.bi-row i{color:var(--accent);font-style:normal}.bi-row small{display:block;color:var(--muted);font-size:.84rem}
+.bi-v{font:.95rem var(--font-mono);color:var(--ink);text-align:end;overflow-wrap:anywhere}.bi-v.na{color:var(--muted)}
+html:not([dir=rtl]) .bi-v{text-align:right}html[dir=rtl] .bi-v{text-align:left}
+@media (max-width:560px){.bi-row{grid-template-columns:1fr}html:not([dir=rtl]) .bi-v{text-align:left}html[dir=rtl] .bi-v{text-align:right}.bi-code{font-size:1.25rem}}
 @media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
 </style>
 <script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "Offlined news", "description": "Offlined's release history with the notes for each version, and how to hear about new ones without social media or mailing lists: RSS, GitHub or the app itself.", "inLanguage": "en", "url": "https://www.offlined.org/en/news/", "about": {"@id": "https://www.offlined.org/#app"}, "dateModified": "2026-12-11"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/en/"}, {"@type": "ListItem", "position": 2, "name": "News", "item": "https://www.offlined.org/en/news/"}]}]}</script>

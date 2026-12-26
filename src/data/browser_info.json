@@ -1,0 +1,782 @@
+{
+ "es": {
+  "code": "Tu código",
+  "code_note": "Resume los datos marcados con •. Vuelve otro día: si tu navegador no se protege, lo normal es que sea el mismo.",
+  "wait": "Calculando…",
+  "none": "No lo dice",
+  "noscript": "Para ver tus datos hace falta JavaScript. Si lo tienes desactivado, ya estás revelando bastante menos.",
+  "yes": "Sí",
+  "no": "No",
+  "rows": {
+   "sys": [
+    "Sistema y navegador",
+    "Lo dice en cada visita."
+   ],
+   "lang": [
+    "Idioma",
+    "Y a veces, de qué país eres."
+   ],
+   "tz": [
+    "Zona horaria",
+    "Acota en qué parte del mundo estás."
+   ],
+   "screen": [
+    "Pantalla",
+    "Tamaño y nivel de detalle."
+   ],
+   "win": [
+    "Ventana",
+    "El tamaño que tiene ahora mismo."
+   ],
+   "cpu": [
+    "Núcleos del procesador",
+    "Da idea de lo potente que es tu equipo."
+   ],
+   "mem": [
+    "Memoria",
+    "Aproximada. Solo la dan algunos navegadores."
+   ],
+   "gpu": [
+    "Tarjeta gráfica",
+    "De los datos que más te distinguen."
+   ],
+   "touch": [
+    "Pantalla táctil",
+    "Ayuda a saber si es un móvil."
+   ],
+   "dark": [
+    "Modo oscuro",
+    "Tu preferencia de colores."
+   ],
+   "canvas": [
+    "Forma de dibujar",
+    "Un dibujo invisible que cada equipo hace un poco distinto."
+   ],
+   "fonts": [
+    "Letras instaladas",
+    "Cuántas encontramos de una lista corta."
+   ],
+   "batt": [
+    "Batería",
+    "Nivel de carga, si tu navegador lo da."
+   ],
+   "net": [
+    "Conexión",
+    "Una idea de lo rápida que es."
+   ],
+   "ref": [
+    "De dónde vienes",
+    "La web en la que pulsaste el enlace."
+   ],
+   "gpc": [
+    "Pides que no vendan tus datos",
+    "La señal «Control Global de Privacidad»."
+   ]
+  },
+  "fonts_n": "{n} de {t}",
+  "direct": "Entraste directamente, o no lo dice",
+  "charging": "cargando"
+ },
+ "en": {
+  "code": "Your code",
+  "code_note": "It sums up the details marked with •. Come back another day: if your browser doesn't protect itself, it will most likely be the same.",
+  "wait": "Working it out…",
+  "none": "Not given",
+  "noscript": "You need JavaScript to see your details. If you have it turned off, you are already revealing a lot less.",
+  "yes": "Yes",
+  "no": "No",
+  "rows": {
+   "sys": [
+    "System and browser",
+    "Given on every visit."
+   ],
+   "lang": [
+    "Language",
+    "And sometimes which country you're from."
+   ],
+   "tz": [
+    "Time zone",
+    "Narrows down where in the world you are."
+   ],
+   "screen": [
+    "Screen",
+    "Size and level of detail."
+   ],
+   "win": [
+    "Window",
+    "Its size right now."
+   ],
+   "cpu": [
+    "Processor cores",
+    "Hints at how powerful your device is."
+   ],
+   "mem": [
+    "Memory",
+    "Approximate. Only some browsers give it."
+   ],
+   "gpu": [
+    "Graphics card",
+    "One of the details that sets you apart most."
+   ],
+   "touch": [
+    "Touch screen",
+    "Helps tell whether it's a phone."
+   ],
+   "dark": [
+    "Dark mode",
+    "Your colour preference."
+   ],
+   "canvas": [
+    "How it draws",
+    "An invisible drawing that each device renders slightly differently."
+   ],
+   "fonts": [
+    "Installed fonts",
+    "How many we found from a short list."
+   ],
+   "batt": [
+    "Battery",
+    "Charge level, if your browser gives it."
+   ],
+   "net": [
+    "Connection",
+    "A rough idea of its speed."
+   ],
+   "ref": [
+    "Where you came from",
+    "The website where you clicked the link."
+   ],
+   "gpc": [
+    "You ask them not to sell your data",
+    "The “Global Privacy Control” signal."
+   ]
+  },
+  "fonts_n": "{n} of {t}",
+  "direct": "You came directly, or it isn't given",
+  "charging": "charging"
+ },
+ "fr": {
+  "code": "Ton code",
+  "code_note": "Il résume les données marquées d'un •. Reviens un autre jour : si ton navigateur ne se protège pas, ce sera normalement le même.",
+  "wait": "Calcul en cours…",
+  "none": "Non communiqué",
+  "noscript": "Pour voir tes données, il faut JavaScript. Si tu l'as désactivé, tu en révèles déjà nettement moins.",
+  "yes": "Oui",
+  "no": "Non",
+  "rows": {
+   "sys": [
+    "Système et navigateur",
+    "Communiqués à chaque visite."
+   ],
+   "lang": [
+    "Langue",
+    "Et parfois, de quel pays tu viens."
+   ],
+   "tz": [
+    "Fuseau horaire",
+    "Indique à peu près dans quelle partie du monde tu es."
+   ],
+   "screen": [
+    "Écran",
+    "Taille et niveau de détail."
+   ],
+   "win": [
+    "Fenêtre",
+    "Sa taille en ce moment même."
+   ],
+   "cpu": [
+    "Cœurs du processeur",
+    "Donne une idée de la puissance de ton appareil."
+   ],
+   "mem": [
+    "Mémoire",
+    "Approximative. Seuls certains navigateurs la donnent."
+   ],
+   "gpu": [
+    "Carte graphique",
+    "L'une des données qui te distinguent le plus."
+   ],
+   "touch": [
+    "Écran tactile",
+    "Aide à savoir si c'est un téléphone."
+   ],
+   "dark": [
+    "Mode sombre",
+    "Ta préférence de couleurs."
+   ],
+   "canvas": [
+    "Façon de dessiner",
+    "Un dessin invisible que chaque appareil rend un peu différemment."
+   ],
+   "fonts": [
+    "Polices installées",
+    "Combien nous en avons trouvé dans une courte liste."
+   ],
+   "batt": [
+    "Batterie",
+    "Niveau de charge, si ton navigateur le donne."
+   ],
+   "net": [
+    "Connexion",
+    "Une idée de sa rapidité."
+   ],
+   "ref": [
+    "D'où tu viens",
+    "Le site où tu as cliqué sur le lien."
+   ],
+   "gpc": [
+    "Refus de vente des données",
+    "Le signal « Global Privacy Control »."
+   ]
+  },
+  "fonts_n": "{n} sur {t}",
+  "direct": "Accès direct, ou non communiqué",
+  "charging": "en charge"
+ },
+ "pt": {
+  "code": "O teu código",
+  "code_note": "Resume os dados marcados com •. Volta noutro dia: se o teu navegador não se proteger, o normal é que seja o mesmo.",
+  "wait": "A calcular…",
+  "none": "Não o diz",
+  "noscript": "Para veres os teus dados é preciso JavaScript. Se o tens desativado, já estás a revelar bastante menos.",
+  "yes": "Sim",
+  "no": "Não",
+  "rows": {
+   "sys": [
+    "Sistema e navegador",
+    "Di-lo em cada visita."
+   ],
+   "lang": [
+    "Idioma",
+    "E, às vezes, de que país és."
+   ],
+   "tz": [
+    "Fuso horário",
+    "Ajuda a situar-te no mundo."
+   ],
+   "screen": [
+    "Ecrã",
+    "Tamanho e nível de detalhe."
+   ],
+   "win": [
+    "Janela",
+    "O tamanho que tem neste momento."
+   ],
+   "cpu": [
+    "Núcleos do processador",
+    "Dá uma ideia da potência do teu equipamento."
+   ],
+   "mem": [
+    "Memória",
+    "Aproximada. Só alguns navegadores a dão."
+   ],
+   "gpu": [
+    "Placa gráfica",
+    "Dos dados que mais te distinguem."
+   ],
+   "touch": [
+    "Ecrã tátil",
+    "Ajuda a saber se é um telemóvel."
+   ],
+   "dark": [
+    "Modo escuro",
+    "A tua preferência de cores."
+   ],
+   "canvas": [
+    "Forma de desenhar",
+    "Um desenho invisível que cada equipamento faz de forma um pouco diferente."
+   ],
+   "fonts": [
+    "Tipos de letra instalados",
+    "Quantos encontrámos de uma lista curta."
+   ],
+   "batt": [
+    "Bateria",
+    "Nível de carga, se o teu navegador o der."
+   ],
+   "net": [
+    "Ligação",
+    "Uma ideia da sua velocidade."
+   ],
+   "ref": [
+    "De onde vens",
+    "O site onde carregaste no link."
+   ],
+   "gpc": [
+    "Pedes que não vendam dados",
+    "O sinal «Global Privacy Control»."
+   ]
+  },
+  "fonts_n": "{n} de {t}",
+  "direct": "Entraste diretamente, ou não o diz",
+  "charging": "a carregar"
+ },
+ "de": {
+  "code": "Dein Code",
+  "code_note": "Er fasst die mit • markierten Angaben zusammen. Komm an einem anderen Tag wieder: Wenn dein Browser sich nicht schützt, ist er höchstwahrscheinlich derselbe.",
+  "wait": "Wird berechnet…",
+  "none": "Keine Angabe",
+  "noscript": "Um deine Angaben zu sehen, brauchst du JavaScript. Wenn du es ausgeschaltet hast, verrätst du schon deutlich weniger.",
+  "yes": "Ja",
+  "no": "Nein",
+  "rows": {
+   "sys": [
+    "System und Browser",
+    "Wird bei jedem Besuch mitgeteilt."
+   ],
+   "lang": [
+    "Sprache",
+    "Und manchmal, aus welchem Land du kommst."
+   ],
+   "tz": [
+    "Zeitzone",
+    "Grenzt ein, in welchem Teil der Welt du bist."
+   ],
+   "screen": [
+    "Bildschirm",
+    "Größe und Detailgrad."
+   ],
+   "win": [
+    "Fenster",
+    "Seine Größe in diesem Moment."
+   ],
+   "cpu": [
+    "Prozessorkerne",
+    "Lassen ahnen, wie leistungsstark dein Gerät ist."
+   ],
+   "mem": [
+    "Arbeitsspeicher",
+    "Ungefähr. Nur manche Browser verraten ihn."
+   ],
+   "gpu": [
+    "Grafikkarte",
+    "Eine der Angaben, die dich am stärksten unterscheiden."
+   ],
+   "touch": [
+    "Touchscreen",
+    "Hilft zu erkennen, ob es ein Handy ist."
+   ],
+   "dark": [
+    "Dunkelmodus",
+    "Deine Farbvorliebe."
+   ],
+   "canvas": [
+    "Art zu zeichnen",
+    "Ein unsichtbares Bild, das jedes Gerät ein wenig anders zeichnet."
+   ],
+   "fonts": [
+    "Installierte Schriften",
+    "Wie viele wir aus einer kurzen Liste gefunden haben."
+   ],
+   "batt": [
+    "Akku",
+    "Ladestand, wenn dein Browser ihn verrät."
+   ],
+   "net": [
+    "Verbindung",
+    "Eine Vorstellung davon, wie schnell sie ist."
+   ],
+   "ref": [
+    "Woher du kommst",
+    "Die Website, auf der du den Link angeklickt hast."
+   ],
+   "gpc": [
+    "Widerspruch gegen Datenverkauf",
+    "Das Signal „Global Privacy Control“."
+   ]
+  },
+  "fonts_n": "{n} von {t}",
+  "direct": "Direkt aufgerufen, oder keine Angabe",
+  "charging": "lädt"
+ },
+ "it": {
+  "code": "Il tuo codice",
+  "code_note": "Riassume i dati contrassegnati con •. Torna un altro giorno: se il tuo browser non si protegge, di norma sarà lo stesso.",
+  "wait": "Calcolo in corso…",
+  "none": "Non lo dice",
+  "noscript": "Per vedere i tuoi dati serve JavaScript. Se lo hai disattivato, stai già rivelando molto meno.",
+  "yes": "Sì",
+  "no": "No",
+  "rows": {
+   "sys": [
+    "Sistema e browser",
+    "Lo dice a ogni visita."
+   ],
+   "lang": [
+    "Lingua",
+    "E a volte di che paese sei."
+   ],
+   "tz": [
+    "Fuso orario",
+    "Restringe la parte del mondo in cui ti trovi."
+   ],
+   "screen": [
+    "Schermo",
+    "Dimensioni e livello di dettaglio."
+   ],
+   "win": [
+    "Finestra",
+    "Le dimensioni che ha in questo momento."
+   ],
+   "cpu": [
+    "Core del processore",
+    "Dà un'idea della potenza del tuo dispositivo."
+   ],
+   "mem": [
+    "Memoria",
+    "Approssimativa. La danno solo alcuni browser."
+   ],
+   "gpu": [
+    "Scheda grafica",
+    "Uno dei dati che ti distinguono di più."
+   ],
+   "touch": [
+    "Schermo touch",
+    "Aiuta a capire se è un telefono."
+   ],
+   "dark": [
+    "Modalità scura",
+    "La tua preferenza di colori."
+   ],
+   "canvas": [
+    "Modo di disegnare",
+    "Un disegno invisibile che ogni dispositivo rende in modo un po' diverso."
+   ],
+   "fonts": [
+    "Caratteri installati",
+    "Quanti ne abbiamo trovati da un breve elenco."
+   ],
+   "batt": [
+    "Batteria",
+    "Livello di carica, se il tuo browser lo fornisce."
+   ],
+   "net": [
+    "Connessione",
+    "Un'idea di quanto è veloce."
+   ],
+   "ref": [
+    "Da dove arrivi",
+    "Il sito in cui hai fatto clic sul link."
+   ],
+   "gpc": [
+    "No alla vendita dei dati",
+    "Il segnale «Global Privacy Control»."
+   ]
+  },
+  "fonts_n": "{n} su {t}",
+  "direct": "Accesso diretto, o non lo dice",
+  "charging": "in carica"
+ },
+ "zh": {
+  "code": "你的代码",
+  "code_note": "它汇总了标有 • 的数据。改天再来看看：如果你的浏览器没有保护功能，代码多半还是一样的。",
+  "wait": "正在计算……",
+  "none": "未提供",
+  "noscript": "需要 JavaScript 才能查看你的数据。如果你已将它关闭，那你透露的信息已经少了很多。",
+  "yes": "是",
+  "no": "否",
+  "rows": {
+   "sys": [
+    "系统和浏览器",
+    "每次访问都会告知。"
+   ],
+   "lang": [
+    "语言",
+    "有时还能看出你来自哪个国家。"
+   ],
+   "tz": [
+    "时区",
+    "能缩小你在世界上所处的范围。"
+   ],
+   "screen": [
+    "屏幕",
+    "尺寸和精细程度。"
+   ],
+   "win": [
+    "窗口",
+    "它此刻的大小。"
+   ],
+   "cpu": [
+    "处理器核心数",
+    "能大致看出你的设备有多强。"
+   ],
+   "mem": [
+    "内存",
+    "大致数值。只有部分浏览器会提供。"
+   ],
+   "gpu": [
+    "显卡",
+    "最能把你区分出来的数据之一。"
+   ],
+   "touch": [
+    "触摸屏",
+    "有助于判断是不是手机。"
+   ],
+   "dark": [
+    "深色模式",
+    "你偏好的配色。"
+   ],
+   "canvas": [
+    "绘图方式",
+    "一幅看不见的图，每台设备画出来都略有不同。"
+   ],
+   "fonts": [
+    "已安装的字体",
+    "在一份简短清单中找到了多少种。"
+   ],
+   "batt": [
+    "电池",
+    "电量，如果你的浏览器提供的话。"
+   ],
+   "net": [
+    "网络连接",
+    "大致的网速。"
+   ],
+   "ref": [
+    "你从哪里来",
+    "你点击链接时所在的网站。"
+   ],
+   "gpc": [
+    "你要求不出售你的数据",
+    "“全球隐私控制”信号。"
+   ]
+  },
+  "fonts_n": "{n} / {t}",
+  "direct": "你是直接打开的，或者浏览器未提供",
+  "charging": "正在充电"
+ },
+ "hi": {
+  "code": "आपका कोड",
+  "code_note": "यह • वाली जानकारी का सार है। किसी और दिन फिर आएँ: अगर आपका ब्राउज़र बचाव नहीं करता, तो कोड आम तौर पर वही रहेगा।",
+  "wait": "हिसाब हो रहा है…",
+  "none": "नहीं बताता",
+  "noscript": "अपनी जानकारी देखने के लिए JavaScript चाहिए। अगर आपने इसे बंद कर रखा है, तो आप पहले से ही काफ़ी कम जानकारी दे रहे हैं।",
+  "yes": "हाँ",
+  "no": "नहीं",
+  "rows": {
+   "sys": [
+    "सिस्टम और ब्राउज़र",
+    "हर विज़िट पर बताया जाता है।"
+   ],
+   "lang": [
+    "भाषा",
+    "और कभी-कभी यह भी कि आप किस देश से हैं।"
+   ],
+   "tz": [
+    "टाइम ज़ोन",
+    "इससे अंदाज़ा लगता है कि आप दुनिया के किस हिस्से में हैं।"
+   ],
+   "screen": [
+    "स्क्रीन",
+    "आकार और बारीकी का स्तर।"
+   ],
+   "win": [
+    "विंडो",
+    "इस समय उसका आकार।"
+   ],
+   "cpu": [
+    "प्रोसेसर के कोर",
+    "इससे पता चलता है कि आपका डिवाइस कितना ताकतवर है।"
+   ],
+   "mem": [
+    "मेमोरी",
+    "अनुमानित। सिर्फ़ कुछ ब्राउज़र बताते हैं।"
+   ],
+   "gpu": [
+    "ग्राफ़िक्स कार्ड",
+    "आपको सबसे अलग दिखाने वाली जानकारियों में से एक।"
+   ],
+   "touch": [
+    "टचस्क्रीन",
+    "इससे पता लगाने में मदद मिलती है कि यह फ़ोन है या नहीं।"
+   ],
+   "dark": [
+    "डार्क मोड",
+    "रंगों की आपकी पसंद।"
+   ],
+   "canvas": [
+    "चित्र बनाने का ढंग",
+    "एक अदृश्य चित्र, जिसे हर डिवाइस थोड़ा अलग बनाता है।"
+   ],
+   "fonts": [
+    "इंस्टॉल किए हुए फ़ॉन्ट",
+    "एक छोटी सूची में से हमें कितने मिले।"
+   ],
+   "batt": [
+    "बैटरी",
+    "चार्ज का स्तर, अगर आपका ब्राउज़र बताए।"
+   ],
+   "net": [
+    "कनेक्शन",
+    "उसकी रफ़्तार का मोटा अंदाज़ा।"
+   ],
+   "ref": [
+    "आप कहाँ से आए",
+    "वह वेबसाइट जहाँ आपने लिंक पर क्लिक किया।"
+   ],
+   "gpc": [
+    "डेटा न बेचने का अनुरोध",
+    "“ग्लोबल प्राइवेसी कंट्रोल” का संकेत।"
+   ]
+  },
+  "fonts_n": "{t} में से {n}",
+  "direct": "आप सीधे आए, या ब्राउज़र नहीं बताता",
+  "charging": "चार्ज हो रही है"
+ },
+ "ar": {
+  "code": "رمزك",
+  "code_note": "يلخّص البيانات المعلّمة بـ •. عُد في يوم آخر: إذا كان متصفحك لا يحمي نفسه، فالأرجح أن يبقى الرمز نفسه.",
+  "wait": "جارٍ الحساب…",
+  "none": "لا يذكره",
+  "noscript": "تحتاج إلى JavaScript لرؤية بياناتك. إذا كنت قد أوقفته، فأنت تكشف أصلًا أقل بكثير.",
+  "yes": "نعم",
+  "no": "لا",
+  "rows": {
+   "sys": [
+    "النظام والمتصفح",
+    "يُذكر في كل زيارة."
+   ],
+   "lang": [
+    "اللغة",
+    "وأحيانًا البلد الذي أنت منه."
+   ],
+   "tz": [
+    "المنطقة الزمنية",
+    "تضيّق نطاق مكانك في العالم."
+   ],
+   "screen": [
+    "الشاشة",
+    "الحجم ومستوى التفاصيل."
+   ],
+   "win": [
+    "النافذة",
+    "حجمها في هذه اللحظة."
+   ],
+   "cpu": [
+    "أنوية المعالج",
+    "تعطي فكرة عن قوة جهازك."
+   ],
+   "mem": [
+    "الذاكرة",
+    "تقريبية. لا تذكرها إلا بعض المتصفحات."
+   ],
+   "gpu": [
+    "بطاقة الرسومات",
+    "من أكثر البيانات التي تميّزك."
+   ],
+   "touch": [
+    "شاشة لمس",
+    "تساعد على معرفة ما إذا كان الجهاز هاتفًا."
+   ],
+   "dark": [
+    "الوضع الداكن",
+    "تفضيلك للألوان."
+   ],
+   "canvas": [
+    "طريقة الرسم",
+    "رسم غير مرئي ينفّذه كل جهاز باختلاف بسيط."
+   ],
+   "fonts": [
+    "الخطوط المثبّتة",
+    "كم وجدنا منها ضمن قائمة قصيرة."
+   ],
+   "batt": [
+    "البطارية",
+    "مستوى الشحن، إذا ذكره متصفحك."
+   ],
+   "net": [
+    "الاتصال",
+    "فكرة عن سرعته."
+   ],
+   "ref": [
+    "من أين أتيت",
+    "الموقع الذي ضغطت فيه على الرابط."
+   ],
+   "gpc": [
+    "طلب عدم بيع بياناتك",
+    "إشارة «التحكم العالمي في الخصوصية»."
+   ]
+  },
+  "fonts_n": "{n} من {t}",
+  "direct": "دخلت مباشرة، أو أن المتصفح لا يذكر ذلك",
+  "charging": "قيد الشحن"
+ },
+ "ru": {
+  "code": "Ваш код",
+  "code_note": "Он объединяет данные, отмеченные знаком •. Зайдите в другой день: если браузер не защищается, код, скорее всего, будет тем же.",
+  "wait": "Вычисляем…",
+  "none": "Не сообщает",
+  "noscript": "Чтобы увидеть свои данные, нужен JavaScript. Если он у вас отключён, вы уже выдаёте гораздо меньше.",
+  "yes": "Да",
+  "no": "Нет",
+  "rows": {
+   "sys": [
+    "Система и браузер",
+    "Сообщаются при каждом посещении."
+   ],
+   "lang": [
+    "Язык",
+    "А иногда и то, из какой вы страны."
+   ],
+   "tz": [
+    "Часовой пояс",
+    "Подсказывает, в какой части мира вы находитесь."
+   ],
+   "screen": [
+    "Экран",
+    "Размер и чёткость."
+   ],
+   "win": [
+    "Окно",
+    "Его размер прямо сейчас."
+   ],
+   "cpu": [
+    "Ядра процессора",
+    "Дают понять, насколько мощное у вас устройство."
+   ],
+   "mem": [
+    "Память",
+    "Примерно. Её сообщают лишь некоторые браузеры."
+   ],
+   "gpu": [
+    "Видеокарта",
+    "Одна из деталей, которые выделяют вас сильнее всего."
+   ],
+   "touch": [
+    "Сенсорный экран",
+    "Помогает понять, телефон ли это."
+   ],
+   "dark": [
+    "Тёмная тема",
+    "Какое оформление вы предпочитаете."
+   ],
+   "canvas": [
+    "Как рисует устройство",
+    "Невидимый рисунок, который у каждого устройства выходит чуть иначе."
+   ],
+   "fonts": [
+    "Установленные шрифты",
+    "Сколько мы нашли из короткого списка."
+   ],
+   "batt": [
+    "Батарея",
+    "Уровень заряда, если браузер его сообщает."
+   ],
+   "net": [
+    "Соединение",
+    "Примерное представление о его скорости."
+   ],
+   "ref": [
+    "Откуда вы пришли",
+    "Сайт, на котором вы нажали на ссылку."
+   ],
+   "gpc": [
+    "Просьба не продавать данные",
+    "Сигнал Global Privacy Control."
+   ]
+  },
+  "fonts_n": "{n} из {t}",
+  "direct": "Вы зашли напрямую, или браузер этого не сообщает",
+  "charging": "заряжается"
+ }
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang='zh'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>AI 会拿你的聊天记录做什么，以及如何阻止 · Offlined</title>
+<meta name='description' content='ChatGPT、Claude、Gemini、Copilot、Meta AI 和 DeepSeek：哪些会用你的聊天来学习、保存多久、谁能看到，以及每一个该改哪项设置。'/>
+<link rel='canonical' href='https://www.offlined.org/zh/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/que-hacen-las-ia-con-tus-conversaciones/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/que-font-les-ia-de-tes-conversations/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/o-que-fazem-as-ia-com-as-tuas-conversas/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/was-ki-mit-deinen-chats-macht/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/cosa-fanno-le-ia-con-le-tue-conversazioni/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/what-ai-does-with-your-chats/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/zh/what-ai-does-with-your-chats/'/>
+<meta property='og:title' content='AI 会拿你的聊天记录做什么，以及如何阻止 · Offlined'/>
+<meta property='og:description' content='ChatGPT、Claude、Gemini、Copilot、Meta AI 和 DeepSeek：哪些会用你的聊天来学习、保存多久、谁能看到，以及每一个该改哪项设置。'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/><link rel='stylesheet' href='/fonts/zh.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+@media (max-width:420px){.top .in{gap:6px;padding:8px 10px}.brand{font-size:.8rem;gap:5px}.brand img{width:22px;height:22px}.top .btn{padding:8px;font-size:.66rem}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.cards thead{display:none}.cards,.cards tbody,.cards tr,.cards td{display:block}.cards tr{border-bottom:1px solid var(--line);padding:12px 0}.cards td{border:0;padding:3px 0}.cards td[data-h]::before{content:attr(data-h);display:block;font-size:.82rem;color:var(--muted)}}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+.bi-top{text-align:center;padding:6px 0 18px;border-bottom:1px solid var(--line)}.bi-top span,.bi-top small{display:block;color:var(--muted);font-size:.9rem}
+.bi-code{display:block;font:700 1.55rem/1.5 var(--font-mono);color:var(--accent);letter-spacing:.04em}
+.bi-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bi-row:last-child{border-bottom:0}
+.bi-row strong{color:var(--ink)}.bi-row i{color:var(--accent);font-style:normal}.bi-row small{display:block;color:var(--muted);font-size:.84rem}
+.bi-v{font:.95rem var(--font-mono);color:var(--ink);text-align:end;overflow-wrap:anywhere}.bi-v.na{color:var(--muted)}
+html:not([dir=rtl]) .bi-v{text-align:right}html[dir=rtl] .bi-v{text-align:left}
+@media (max-width:560px){.bi-row{grid-template-columns:1fr}html:not([dir=rtl]) .bi-v{text-align:left}html[dir=rtl] .bi-v{text-align:right}.bi-code{font-size:1.25rem}}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "AI 会拿你的聊天记录做什么", "description": "ChatGPT、Claude、Gemini、Copilot、Meta AI 和 DeepSeek：哪些会用你的聊天来学习、保存多久、谁能看到，以及每一个该改哪项设置。", "inLanguage": "zh", "url": "https://www.offlined.org/zh/what-ai-does-with-your-chats/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "AI 会拿你的聊天记录做什么", "item": "https://www.offlined.org/zh/what-ai-does-with-your-chats/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "AI 会把我告诉它的事说给别人听吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>可能性不大，但并非不可能。模型不会像档案柜那样保存聊天，但有时会重复学到的片段。所以最好不要写入敏感信息。</p>"}}, {"@type": "Question", "name": "如果我关闭训练，以前的内容会被删除吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>不会。更改只对新的聊天有效。已经用来训练模型的内容，无法再从模型中取出。</p>"}}, {"@type": "Question", "name": "付费版本更私密吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>不会因为付费就更私密。使用 ChatGPT Plus 和 Pro，或者 Claude Pro 和 Max，你同样需要检查设置。企业版本通常不会用于训练。</p>"}}, {"@type": "Question", "name": "AI 会读取我的其他文件吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>只会读取你给它的内容：你上传的文件、粘贴的文字或连接的账号。检查一下你连接了哪些服务，移除不用的。</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','zh')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/zh/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a>
+  <details class='langs'><summary>ZH ▾</summary><ul><li><a href='/es/que-hacen-las-ia-con-tus-conversaciones/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/what-ai-does-with-your-chats/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/que-font-les-ia-de-tes-conversations/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/o-que-fazem-as-ia-com-as-tuas-conversas/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/was-ki-mit-deinen-chats-macht/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/cosa-fanno-le-ia-con-le-tue-conversazioni/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/what-ai-does-with-your-chats/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/what-ai-does-with-your-chats/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/what-ai-does-with-your-chats/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/what-ai-does-with-your-chats/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/zh/'>Offlined</a> / 指南</nav>
+<h1>AI 会拿你的聊天记录做什么</h1>
+
+<p class='lead'>有些话，我们不会输入搜索引擎，却会告诉 AI。下面是各家公司自己说明的处理方式，以及值得修改的那项设置。</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>简单来说</h2>
+<ul>
+  <li>如果你不改设置，几乎所有 AI 的个人账号都会<strong>用你的聊天来改进模型</strong>。</li>
+  <li>删除聊天并不总是立即清除，也无法撤销模型已经学到的内容。</li>
+  <li>实用原则：不想让别人看到的内容，就不要写给联网的 AI。</li>
+</ul>
+</div>
+
+<h2>逐个来看</h2>
+<table class="cards">
+<thead><tr><th>助手</th><th>会用你的聊天来学习吗？</th><th>在哪里更改</th></tr></thead>
+<tbody>
+<tr><td><strong>ChatGPT</strong></td><td data-h="会用你的聊天来学习吗？"><a href='https://help.openai.com/en/articles/7730893-data-controls-faq' rel='noopener'>会，除非你关闭</a>（Free、Plus 和 Pro）</td><td data-h="在哪里更改">设置 → 数据管理 → “为所有人改进模型”</td></tr>
+<tr><td><strong>Claude</strong></td><td data-h="会用你的聊天来学习吗？"><a href='https://www.anthropic.com/legal/privacy' rel='noopener'>会，除非你关闭</a>（Free、Pro 和 Max）</td><td data-h="在哪里更改"><a href='https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings' rel='noopener'>设置 → 隐私</a> → 帮助改进模型</td></tr>
+<tr><td><strong>Gemini</strong></td><td data-h="会用你的聊天来学习吗？"><a href='https://support.google.com/gemini/answer/13594961?hl=zh-CN' rel='noopener'>会，如果你保存活动记录</a></td><td data-h="在哪里更改">Gemini 的活动记录设置</td></tr>
+<tr><td><strong>Copilot</strong></td><td data-h="会用你的聊天来学习吗？"><a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>旧版本会</a>，部分国家除外</td><td data-h="在哪里更改">隐私 → 训练。在 <a href='https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls' rel='noopener'>2026 年 8 月的版本</a>中，我们没有找到这项设置</td></tr>
+<tr><td><strong>Meta AI</strong></td><td data-h="会用你的聊天来学习吗？"><a href='https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/' rel='noopener'>会</a></td><td data-h="在哪里更改">我们没有找到通用的设置</td></tr>
+<tr><td><strong>DeepSeek</strong></td><td data-h="会用你的聊天来学习吗？"><a href='https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' rel='noopener'>会，根据其政策</a></td><td data-h="在哪里更改">承认你有权拒绝；政策中提供了用于申请的邮箱</td></tr>
+</tbody></table>
+<p class='note'>以上指个人账号。企业账号和学校账号通常有不同的规则。设置的名称经常变化。</p>
+<p>据 TechCrunch 报道，2025 年 Claude 向已有账号的用户展示这项设置时，<a href='https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/' rel='noopener'>开关默认已经打开</a>。如果你当时没细看就接受了，请检查一下。</p>
+
+<h2>保存多久</h2>
+<ul>
+  <li><strong>ChatGPT：</strong>删除的聊天会<a href='https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt' rel='noopener'>在最多 30 天内</a>清除，法律和安全方面的例外情况除外。</li>
+  <li><strong>Claude：</strong>同样是 <a href='https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data' rel='noopener'>30 天</a>。如果你允许它用你的聊天进行训练，它可以在去掉你姓名的情况下最多保存五年。</li>
+  <li><strong>Gemini：</strong>18 个月，除非你更改。详见<a href='/zh/what-google-knows-about-me/'>Google 知道你的哪些信息</a>。</li>
+  <li><strong>Copilot：</strong><a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>18 个月</a>，除非你提前删除。</li>
+  <li><strong>DeepSeek：</strong><a href='https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' rel='noopener'>只要你还有账号</a>就一直保存。数据存放在中国。</li>
+</ul>
+
+<h2>谁能看到</h2>
+<ul>
+  <li><strong>人工审核员。</strong>Google 和 <a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>Microsoft</a> 表示，有些对话会由真人阅读。Meta 也<a href='https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/' rel='noopener'>提到人工审核</a>。OpenAI 表示，会为了改进和安全而<a href='https://help.openai.com/en/articles/6783457-what-is-chatgpt' rel='noopener'>审查对话</a>。</li>
+  <li><strong>法官。</strong>2025 年，因《纽约时报》提起的诉讼，美国一家法院要求 OpenAI <a href='https://openai.com/index/response-to-nyt-data-demands/' rel='noopener'>保留用户已删除的聊天</a>。这项义务已于 2025 年 9 月 26 日结束。</li>
+  <li><strong>任何人，如果你分享了链接。</strong>2025 年，<a href='https://fortune.com/2025/08/05/openai-google-search-chat-history/' rel='noopener'>数千条从 ChatGPT 分享的聊天</a>出现在 Google 上。造成这种情况的选项已被取消，但已分享的链接，任何拿到它的人仍然可以打开。</li>
+  <li><strong>广告。</strong>自 2025 年 12 月起，Meta 会利用你与其 AI 的对话<a href='https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/' rel='noopener'>来选择广告</a>，<a href='https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats/' rel='noopener'>欧盟、英国和韩国除外</a>。ChatGPT 在 Free 和 Go 套餐中<a href='https://help.openai.com/en/articles/20001047' rel='noopener'>显示广告</a>；它表示不会把你的聊天交给广告主。</li>
+</ul>
+
+<h2>五分钟能做什么</h2>
+<ol class='steps'>
+  <li>打开你所用 AI 的设置，关闭训练。</li>
+  <li>删除含有敏感信息的聊天。</li>
+  <li>检查你分享过的链接，删掉不需要的。</li>
+  <li>私人话题用<a href='https://help.openai.com/en/articles/8914046-temporary-chat-faq' rel='noopener'>临时聊天</a>或无痕聊天。ChatGPT 和 Claude 不会用它们来训练，但出于安全考虑，可能会保存一段时间。</li>
+  <li>在敏感的聊天中，不要点“赞”或“踩”。在 ChatGPT 中，即使你已经拒绝训练，<a href='https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance' rel='noopener'>整段对话仍可能被使用</a>。</li>
+</ol>
+
+<h2>最好不要写的内容</h2>
+<ul>
+  <li>密码、银行卡号和身份证件。</li>
+  <li>带有你姓名的医疗或法律文件。</li>
+  <li>别人的信息：他们并没有同意。</li>
+  <li>工作文件，除非公司允许。</li>
+</ul>
+<p>几乎总能去掉这些信息，照样问同一个问题。不要写“我妹妹小丽，34 岁，正在服用……”，而是写“一位成年人正在服用……”。</p>
+
+<h2>不离开你电脑的 AI</h2>
+<p>也有一些 AI 可以在你自己的设备上运行。它们不需要互联网，所以不会把你的问题发给任何公司。不过，它们懂得的通常不如大型 AI 多，在配置一般的电脑上也更慢。<a href='/zh/'>Offlined</a> 就自带一个，免费，在 Windows 上运行：这里介绍<a href='/zh/offline-ai/'>如何离线使用 AI</a>。</p>
+<div class='box'>
+<h2 style='margin-top:0'>那这个页面呢？</h2>
+<p style='margin:0'>它没有 Cookie，没有广告，也没有其他公司的代码。我们不知道你来过。托管本页面的 GitHub Pages 会收到你的 IP 地址，任何服务器都是如此。</p>
+</div>
+
+
+<h2>常见问题</h2>
+<details><summary>AI 会把我告诉它的事说给别人听吗？</summary><p>可能性不大，但并非不可能。模型不会像档案柜那样保存聊天，但有时会重复学到的片段。所以最好不要写入敏感信息。</p></details>
+<details><summary>如果我关闭训练，以前的内容会被删除吗？</summary><p>不会。更改只对新的聊天有效。已经用来训练模型的内容，无法再从模型中取出。</p></details>
+<details><summary>付费版本更私密吗？</summary><p>不会因为付费就更私密。使用 ChatGPT Plus 和 Pro，或者 Claude Pro 和 Max，你同样需要检查设置。企业版本通常不会用于训练。</p></details>
+<details><summary>AI 会读取我的其他文件吗？</summary><p>只会读取你给它的内容：你上传的文件、粘贴的文字或连接的账号。检查一下你连接了哪些服务，移除不用的。</p></details>
+
+
+<h2>来源</h2>
+<ul class='note'>
+  <li>OpenAI：<a href='https://help.openai.com/en/articles/7730893-data-controls-faq' rel='noopener'>数据管理</a>、<a href='https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt' rel='noopener'>聊天保存期限</a>、<a href='https://help.openai.com/en/articles/20001047' rel='noopener'>广告</a>和<a href='https://openai.com/index/response-to-nyt-data-demands/' rel='noopener'>法院命令</a>。</li>
+  <li>Anthropic：<a href='https://www.anthropic.com/legal/privacy' rel='noopener'>隐私政策</a>、<a href='https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data' rel='noopener'>保存期限</a>和<a href='https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings' rel='noopener'>设置</a>。</li>
+  <li>Google：<a href='https://support.google.com/gemini/answer/13594961?hl=zh-CN' rel='noopener'>Gemini 隐私</a>。</li>
+  <li>Microsoft：<a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>旧版本的常见问题</a>和<a href='https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls' rel='noopener'>当前版本的控制选项</a>。</li>
+  <li>Meta：<a href='https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/' rel='noopener'>AI 功能中的隐私</a>（2023 年）和<a href='https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/' rel='noopener'>广告</a>（2025 年）。</li>
+  <li>DeepSeek：<a href='https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' rel='noopener'>隐私政策</a>（2026 年 2 月）。</li>
+  <li>媒体：<a href='https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/' rel='noopener'>TechCrunch，2025 年 8 月</a>、<a href='https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats/' rel='noopener'>TechCrunch，2025 年 10 月</a>和<a href='https://fortune.com/2025/08/05/openai-google-search-chat-history/' rel='noopener'>Fortune，2025 年 8 月</a>。</li>
+</ul>
+<p class='note'>核查日期：2026 年 12 月。Offlined 与上述公司均无关联。</p>
+
+<nav class='more box'><h2 style='margin-top:0'>更多指南</h2><ul><li><a href='/zh/offline-wikipedia/'>离线维基百科</a></li><li><a href='/zh/offline-ai/'>离线本地 AI</a></li><li><a href='/zh/offline-maps/'>离线地图</a></li><li><a href='/zh/safe-computer-for-kids/'>儿童安全电脑</a></li><li><a href='/zh/emergency-digital-kit/'>应急数字工具包</a></li><li><a href='/zh/fly-over-the-world-in-3d/'>3D 飞越世界</a></li><li><a href='/zh/wikipedia-on-a-usb-drive/'>U 盘里的维基百科</a></li><li><a href='/zh/offline-chatgpt-alternatives/'>离线版 ChatGPT 替代品</a></li><li><a href='/zh/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix、Internet-in-a-Box 还是 Offlined</a></li><li><a href='/zh/which-ai-model-fits-my-pc/'>我的电脑能跑哪个 AI？</a></li><li><a href='/zh/wikipedia-size-by-language/'>维基百科有多大？</a></li><li><a href='/zh/what-google-knows-about-me/'>Google 知道你的哪些信息</a></li><li><a href='/zh/how-much-money-companies-make-from-your-data/'>企业靠你的数据赚多少钱</a></li><li><a href='/zh/how-websites-track-you/'>网站如何跟踪你</a></li><li><a href='/zh/digital-detox-guide/'>7 天数字断联</a></li><li><a href='/zh/what-your-browser-reveals/'>你的浏览器透露了什么</a></li><li><a href='/zh/delete-old-accounts/'>如何删除旧账号</a></li><li><a href='/zh/photos-of-your-children-online/'>网上的孩子照片</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/zh/'>返回 Offlined</a> · <a href='/zh/news/'>更新动态</a> · <a href='/feed.xml'>RSS</a> · <a href='/zh/press/'>媒体</a> · <a href='/zh/ecosystem/'>生态系统</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined 与维基媒体基金会及 Kiwix 无任何关联。</p>
+</footer>
+</body>
+</html>

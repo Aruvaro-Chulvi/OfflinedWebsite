@@ -1,0 +1,69 @@
+---
+slug: ce-que-revele-ton-navigateur
+title: Ce que révèle ton navigateur : vois-le en direct, rien n'est envoyé · Offlined
+description: Vois en direct ce que ton navigateur dit à n'importe quel site : système, écran, langue, carte graphique, polices… Tout est calculé chez toi, rien n'est envoyé.
+nav: Ce que révèle ton navigateur
+---
+<h1>Ce que révèle ton navigateur</h1>
+
+<p class='lead'>Voici ce que n'importe quel site peut savoir de toi dès ton arrivée, sans te demander la permission et sans cookies. Les données ci-dessous sont les tiennes, en ce moment même.</p>
+
+{{browser_info}}
+<p class='note'>Tout est calculé dans ton navigateur. Nous n'envoyons et n'enregistrons rien : tu peux charger la page, couper internet, et elle continuera de fonctionner.</p>
+
+<h2>Ce que signifie ce code</h2>
+<p>Aucune de ces données ne dit qui tu es. Le problème, c'est <strong>la combinaison</strong> : beaucoup de gens parlent ta langue et beaucoup ont le même écran, mais très peu ont tout en commun avec toi. Cette combinaison s'appelle l'<a href='https://coveryourtracks.eff.org/' rel='noopener'>empreinte du navigateur</a>, et elle permet de te reconnaître sans cookies.</p>
+<p>Fais le test :</p>
+<ol class='steps'>
+  <li>Note ton code.</li>
+  <li>Ouvre cette page dans une fenêtre de navigation privée.</li>
+  <li>Compare. Si le code est le même, la navigation privée ne change pas ton empreinte. S'il est différent, ton navigateur cache ou modifie quelque chose.</li>
+</ol>
+<p class='note'>Notre code est une version simple. Les entreprises spécialisées regardent plus de choses et rapprochent aussi des empreintes qui se ressemblent seulement.</p>
+
+<h2>Ce qu'un site voit aussi, même si ce n'est pas affiché ici</h2>
+<ul>
+  <li><strong>Ton adresse IP.</strong> Elle est nécessaire pour que la page te parvienne. Elle indique en général ton fournisseur d'accès et ta zone approximative, pas ta rue. Nous ne l'affichons pas parce que ton navigateur ne la connaît pas : il faudrait la demander à un serveur.</li>
+  <li><strong>Ce que tu fais sur la page :</strong> où tu cliques, jusqu'où tu descends et combien de temps tu restes.</li>
+  <li><strong>Qui tu es, si tu te connectes à ton compte.</strong> À partir de là, il n'a plus rien à deviner.</li>
+</ul>
+
+<h2>Ce qu'il ne peut pas voir sans ta permission</h2>
+<ul>
+  <li>Ton nom, ton e-mail ou tes mots de passe, si tu ne les écris pas.</li>
+  <li>Les autres sites que tu as ouverts, ni ton historique.</li>
+  <li>Les fichiers de ton ordinateur.</li>
+  <li>Ta position exacte, ta caméra et ton micro : le navigateur te demande d'abord.</li>
+</ul>
+
+<h2>Comment en révéler moins</h2>
+<ul>
+  <li><strong>Choisis un navigateur qui se défend.</strong> Firefox, Brave, Safari et Tor Browser intègrent des protections contre l'empreinte. Elles ne la suppriment pas, mais la rendent moins utile.</li>
+  <li><strong>N'installe pas d'extensions inutiles.</strong> Certaines peuvent être détectées et te rendent plus reconnaissable.</li>
+  <li><strong>Active le</strong> <a href='https://globalprivacycontrol.org/' rel='noopener'>Global Privacy Control</a> si ton navigateur le propose : il demande aux sites de ne pas vendre tes données. Dans certains endroits, comme la Californie, ils doivent le respecter.</li>
+  <li><strong>Ne cherche pas à tout prix à être invisible.</strong> Modifier beaucoup de réglages inhabituels peut te rendre plus unique. Le mieux est de ressembler aux autres.</li>
+</ul>
+<p>Les autres techniques, et comment les freiner, sont dans <a href='/fr/comment-les-sites-web-te-suivent/'>Comment les sites Web te suivent</a>.</p>
+<div class='box'>
+<h2 style='margin-top:0'>Et cette page ?</h2>
+<p style='margin:0'>Elle n'a ni cookies, ni publicité, ni code d'autres entreprises. Les données que tu vois ne quittent pas ton appareil. Notre hébergeur, GitHub Pages, reçoit bien ton adresse IP, comme n'importe quel serveur.</p>
+</div>
+
+<h2>Et ce que tu fais hors ligne</h2>
+<p>Ce que tu consultes sans internet ne laisse de trace sur aucun site. <a href='/fr/'>Offlined</a> est une application gratuite pour Windows avec Wikipédia, des <a href='/fr/cartes-hors-ligne/'>cartes</a> et une <a href='/fr/ia-locale-sans-internet/'>intelligence artificielle</a>, qui fonctionne sur ton ordinateur, même avec internet coupé.</p>
+{{faq}}
+
+<h2>Questions fréquentes</h2>
+<details><summary>La navigation privée cache-t-elle ces données ?</summary><p>En général, non. Elle évite de laisser un historique sur ton appareil. Ton système, ton écran et ta carte graphique restent les mêmes. Certains navigateurs ajoutent tout de même des protections dans ce mode.</p></details>
+<details><summary>Un VPN change-t-il mon empreinte ?</summary><p>Il change l'adresse IP que voient les sites, mais pas ton écran, tes polices ni ta carte graphique. L'empreinte reste la même.</p></details>
+<details><summary>Est-il légal de me reconnaître ainsi ?</summary><p>Cela dépend du pays. Dans l'Union européenne, lire des données de ton appareil pour te suivre exige en général ta permission, comme pour les cookies.</p></details>
+<details><summary>Pourquoi certaines données sont-elles vides ?</summary><p>Parce que ton navigateur ne les donne pas. C'est bon signe : Firefox et Safari, par exemple, ne disent pas combien de mémoire tu as.</p></details>
+{{/faq}}
+
+<h2>Sources</h2>
+<ul class='note'>
+  <li><a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>, de l'Electronic Frontier Foundation : un test d'empreinte plus complet.</li>
+  <li><a href='https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory' rel='noopener'>MDN Web Docs</a> : la mémoire de l'appareil et les navigateurs qui la communiquent.</li>
+  <li><a href='https://globalprivacycontrol.org/' rel='noopener'>Global Privacy Control</a> : ce qu'est ce signal et qui le respecte.</li>
+</ul>
+<p class='note'>Consultées en décembre 2026.</p>

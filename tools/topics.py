@@ -117,6 +117,7 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointe
 .more ul{padding-inline-start:1.1em}
 @media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
 .top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+@media (max-width:420px){.top .in{gap:6px;padding:8px 10px}.brand{font-size:.8rem;gap:5px}.brand img{width:22px;height:22px}.top .btn{padding:8px;font-size:.66rem}}
 .notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
 blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
 details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
@@ -124,6 +125,7 @@ footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color
 footer a{color:var(--muted)}
 button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
 .plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.cards thead{display:none}.cards,.cards tbody,.cards tr,.cards td{display:block}.cards tr{border-bottom:1px solid var(--line);padding:12px 0}.cards td{border:0;padding:3px 0}.cards td[data-h]::before{content:attr(data-h);display:block;font-size:.82rem;color:var(--muted)}}
 @media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
 /* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
 @media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
@@ -155,7 +157,8 @@ def load_topics(langs):
     if not PAGES.exists():
         return topics
     order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight",
-             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos", "datos-dinero", "rastreo-webs", "desconexion"]
+             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos", "datos-dinero", "rastreo-webs", "desconexion",
+             "navegador-datos", "ia-conversaciones", "cuentas-antiguas", "fotos-hijos"]
     dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
                   key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for d in dirs:

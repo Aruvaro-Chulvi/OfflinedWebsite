@@ -1,0 +1,69 @@
+---
+slug: what-your-browser-reveals
+title: What your browser reveals: see it live, nothing sent · Offlined
+description: See live what your browser tells any website: system, screen, language, graphics card, installed fonts… It is all worked out on your device and never sent.
+nav: What your browser reveals
+---
+<h1>What your browser reveals</h1>
+
+<p class='lead'>This is what any website can learn about you the moment you arrive, without asking and without cookies. The details below are yours, right now.</p>
+
+{{browser_info}}
+<p class='note'>Everything is worked out inside your browser. We send and store nothing: you can load the page, switch off the internet, and it will keep working.</p>
+
+<h2>What that code means</h2>
+<p>None of these details says who you are. The problem is <strong>the mix</strong>: many people speak your language and many have your screen, but very few match on everything at once. That mix is called a <a href='https://coveryourtracks.eff.org/' rel='noopener'>browser fingerprint</a>, and it can recognise you without cookies.</p>
+<p>Try it:</p>
+<ol class='steps'>
+  <li>Write down your code.</li>
+  <li>Open this page in a private or incognito window.</li>
+  <li>Compare. If the code is the same, private mode doesn't change your fingerprint. If it's different, your browser is hiding or changing something.</li>
+</ol>
+<p class='note'>Our code is a simple version. Companies that do this for a living look at more things, and also match fingerprints that are only similar.</p>
+
+<h2>What a website also sees, though it isn't shown here</h2>
+<ul>
+  <li><strong>Your IP address.</strong> It is needed for the page to reach you. It usually points to your internet provider and rough area, not your street. We don't show it because your browser doesn't know it: we would have to ask a server.</li>
+  <li><strong>What you do on the page:</strong> where you click, how far you scroll and how long you stay.</li>
+  <li><strong>Who you are, if you sign in.</strong> From then on it doesn't need to guess.</li>
+</ul>
+
+<h2>What it can't see without your permission</h2>
+<ul>
+  <li>Your name, email or passwords, unless you type them.</li>
+  <li>The other sites you have open, or your history.</li>
+  <li>The files on your computer.</li>
+  <li>Your exact location, camera and microphone: the browser asks you first.</li>
+</ul>
+
+<h2>How to reveal less</h2>
+<ul>
+  <li><strong>Pick a browser that defends itself.</strong> Firefox, Brave, Safari and Tor Browser include fingerprinting protection. They don't remove the fingerprint, but they make it less useful.</li>
+  <li><strong>Don't install extensions you don't need.</strong> Some can be detected and make you easier to recognise.</li>
+  <li><strong>Turn on</strong> <a href='https://globalprivacycontrol.org/' rel='noopener'>Global Privacy Control</a> if your browser has it: it asks websites not to sell your data. In some places, such as California, they must respect it.</li>
+  <li><strong>Don't chase invisibility.</strong> Changing lots of unusual settings can make you more unique. Looking like everyone else works better.</li>
+</ul>
+<p>The other techniques, and how to stop them, are in <a href='/en/how-websites-track-you/'>How websites track you</a>.</p>
+<div class='box'>
+<h2 style='margin-top:0'>And this page?</h2>
+<p style='margin:0'>It has no cookies, no ads and no code from other companies. The details you see never leave your device. Our host, GitHub Pages, does receive your IP address, as any server does.</p>
+</div>
+
+<h2>And what you do offline</h2>
+<p>What you look up without the internet leaves no trace on any website. <a href='/en/'>Offlined</a> is a free Windows app with Wikipedia, <a href='/en/offline-maps/'>maps</a> and <a href='/en/offline-ai/'>artificial intelligence</a> that runs on your computer, even with the internet switched off.</p>
+{{faq}}
+
+<h2>Frequently asked questions</h2>
+<details><summary>Does incognito mode hide these details?</summary><p>Generally, no. It keeps history off your device. Your system, screen and graphics card stay the same. Some browsers do add extra protection in that mode.</p></details>
+<details><summary>Does a VPN change my fingerprint?</summary><p>It changes the IP address websites see, but not your screen, fonts or graphics card. The fingerprint stays the same.</p></details>
+<details><summary>Is it legal to recognise me this way?</summary><p>It depends on the country. In the European Union, reading data from your device to track you usually needs your permission, just like cookies.</p></details>
+<details><summary>Why are some details empty?</summary><p>Because your browser doesn't give them out. That's a good sign: Firefox and Safari, for example, don't say how much memory you have.</p></details>
+{{/faq}}
+
+<h2>Sources</h2>
+<ul class='note'>
+  <li><a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>, by the Electronic Frontier Foundation: a more thorough fingerprint test.</li>
+  <li><a href='https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory' rel='noopener'>MDN Web Docs</a>: device memory and which browsers reveal it.</li>
+  <li><a href='https://globalprivacycontrol.org/' rel='noopener'>Global Privacy Control</a>: what the signal is and who respects it.</li>
+</ul>
+<p class='note'>Checked in December 2026.</p>

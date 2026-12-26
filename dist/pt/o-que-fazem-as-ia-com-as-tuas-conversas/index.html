@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang='pt'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>O que fazem as IA com as tuas conversas e como evitá-lo · Offlined</title>
+<meta name='description' content='ChatGPT, Claude, Gemini, Copilot, Meta AI e DeepSeek: quais aprendem com as tuas conversas, quanto tempo as guardam, quem as pode ler e que definição mudar.'/>
+<link rel='canonical' href='https://www.offlined.org/pt/o-que-fazem-as-ia-com-as-tuas-conversas/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/que-hacen-las-ia-con-tus-conversaciones/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/que-font-les-ia-de-tes-conversations/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/o-que-fazem-as-ia-com-as-tuas-conversas/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/was-ki-mit-deinen-chats-macht/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/cosa-fanno-le-ia-con-le-tue-conversazioni/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/what-ai-does-with-your-chats/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/what-ai-does-with-your-chats/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/pt/o-que-fazem-as-ia-com-as-tuas-conversas/'/>
+<meta property='og:title' content='O que fazem as IA com as tuas conversas e como evitá-lo · Offlined'/>
+<meta property='og:description' content='ChatGPT, Claude, Gemini, Copilot, Meta AI e DeepSeek: quais aprendem com as tuas conversas, quanto tempo as guardam, quem as pode ler e que definição mudar.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+@media (max-width:420px){.top .in{gap:6px;padding:8px 10px}.brand{font-size:.8rem;gap:5px}.brand img{width:22px;height:22px}.top .btn{padding:8px;font-size:.66rem}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.cards thead{display:none}.cards,.cards tbody,.cards tr,.cards td{display:block}.cards tr{border-bottom:1px solid var(--line);padding:12px 0}.cards td{border:0;padding:3px 0}.cards td[data-h]::before{content:attr(data-h);display:block;font-size:.82rem;color:var(--muted)}}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+.bi-top{text-align:center;padding:6px 0 18px;border-bottom:1px solid var(--line)}.bi-top span,.bi-top small{display:block;color:var(--muted);font-size:.9rem}
+.bi-code{display:block;font:700 1.55rem/1.5 var(--font-mono);color:var(--accent);letter-spacing:.04em}
+.bi-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bi-row:last-child{border-bottom:0}
+.bi-row strong{color:var(--ink)}.bi-row i{color:var(--accent);font-style:normal}.bi-row small{display:block;color:var(--muted);font-size:.84rem}
+.bi-v{font:.95rem var(--font-mono);color:var(--ink);text-align:end;overflow-wrap:anywhere}.bi-v.na{color:var(--muted)}
+html:not([dir=rtl]) .bi-v{text-align:right}html[dir=rtl] .bi-v{text-align:left}
+@media (max-width:560px){.bi-row{grid-template-columns:1fr}html:not([dir=rtl]) .bi-v{text-align:left}html[dir=rtl] .bi-v{text-align:right}.bi-code{font-size:1.25rem}}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "O que fazem as IA com as tuas conversas", "description": "ChatGPT, Claude, Gemini, Copilot, Meta AI e DeepSeek: quais aprendem com as tuas conversas, quanto tempo as guardam, quem as pode ler e que definição mudar.", "inLanguage": "pt", "url": "https://www.offlined.org/pt/o-que-fazem-as-ia-com-as-tuas-conversas/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/pt/"}, {"@type": "ListItem", "position": 2, "name": "O que fazem as IA com as tuas conversas", "item": "https://www.offlined.org/pt/o-que-fazem-as-ia-com-as-tuas-conversas/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pode uma IA repetir a outra pessoa o que eu lhe contei?", "acceptedAnswer": {"@type": "Answer", "text": "<p>É pouco provável, mas não impossível. Os modelos não guardam as conversas como um arquivo, embora às vezes repitam pedaços do que aprenderam. Por isso convém não incluir dados sensíveis.</p>"}}, {"@type": "Question", "name": "Se desativar o treino, o que está para trás é apagado?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Não. A mudança vale para as conversas novas. O que já foi usado para treinar um modelo não pode ser retirado dele.</p>"}}, {"@type": "Question", "name": "As versões pagas são mais privadas?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Não por serem pagas. No ChatGPT Plus e Pro ou no Claude Pro e Max também tens de verificar a definição. As versões para empresas, essas sim, costumam excluir o treino.</p>"}}, {"@type": "Question", "name": "As IA leem os meus outros documentos?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Só o que lhes dás: ficheiros que envias, texto que colas ou contas que ligas. Revê que serviços ligaste e retira os que não usas.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','pt')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/pt/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descarregar o Offlined</a>
+  <details class='langs'><summary>PT ▾</summary><ul><li><a href='/es/que-hacen-las-ia-con-tus-conversaciones/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/what-ai-does-with-your-chats/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/que-font-les-ia-de-tes-conversations/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/o-que-fazem-as-ia-com-as-tuas-conversas/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/was-ki-mit-deinen-chats-macht/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/cosa-fanno-le-ia-con-le-tue-conversazioni/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/what-ai-does-with-your-chats/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/what-ai-does-with-your-chats/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/what-ai-does-with-your-chats/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/what-ai-does-with-your-chats/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/pt/'>Offlined</a> / Guias</nav>
+<h1>O que fazem as IA com as tuas conversas</h1>
+
+<p class='lead'>Contamos a uma IA coisas que não diríamos a um motor de busca. Isto é o que cada empresa diz que faz com elas, e a definição que convém mudar.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>Em poucas palavras</h2>
+<ul>
+  <li>Nas contas pessoais, quase todas <strong>usam as tuas conversas para melhorar os seus modelos</strong> se não mudares uma definição.</li>
+  <li>Apagar uma conversa nem sempre a elimina de imediato, e não desfaz o que um modelo já aprendeu.</li>
+  <li>Regra prática: não escrevas numa IA da internet nada que não queiras que outra pessoa leia.</li>
+</ul>
+</div>
+
+<h2>Uma a uma</h2>
+<table class="cards">
+<thead><tr><th>Assistente</th><th>Aprende com as tuas conversas?</th><th>Onde se muda</th></tr></thead>
+<tbody>
+<tr><td><strong>ChatGPT</strong></td><td data-h="Aprende com as tuas conversas?"><a href='https://help.openai.com/en/articles/7730893-data-controls-faq' rel='noopener'>Sim, a não ser que o desatives</a> (Free, Plus e Pro)</td><td data-h="Onde se muda">Definições → Controlos de dados → «Melhorar o modelo para todos»</td></tr>
+<tr><td><strong>Claude</strong></td><td data-h="Aprende com as tuas conversas?"><a href='https://www.anthropic.com/legal/privacy' rel='noopener'>Sim, a não ser que o desatives</a> (Free, Pro e Max)</td><td data-h="Onde se muda"><a href='https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings' rel='noopener'>Definições → Privacidade</a> → ajudar a melhorar os modelos</td></tr>
+<tr><td><strong>Gemini</strong></td><td data-h="Aprende com as tuas conversas?"><a href='https://support.google.com/gemini/answer/13594961?hl=pt-PT' rel='noopener'>Sim, se guardares a tua atividade</a></td><td data-h="Onde se muda">Definições de atividade do Gemini</td></tr>
+<tr><td><strong>Copilot</strong></td><td data-h="Aprende com as tuas conversas?"><a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>Sim na versão anterior</a>, exceto em alguns países</td><td data-h="Onde se muda">Privacidade → treino. Na <a href='https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls' rel='noopener'>versão de agosto de 2026</a> não encontrámos essa definição</td></tr>
+<tr><td><strong>Meta AI</strong></td><td data-h="Aprende com as tuas conversas?"><a href='https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/' rel='noopener'>Sim</a></td><td data-h="Onde se muda">Não encontrámos uma definição geral</td></tr>
+<tr><td><strong>DeepSeek</strong></td><td data-h="Aprende com as tuas conversas?"><a href='https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' rel='noopener'>Sim, segundo a sua política</a></td><td data-h="Onde se muda">Reconhece o direito de recusares; a política indica um email para o pedir</td></tr>
+</tbody></table>
+<p class='note'>São contas pessoais. As de empresas e as de escolas costumam ter outras regras. Os nomes das definições mudam com frequência.</p>
+<p>No Claude, a definição foi apresentada em 2025 a quem já tinha conta com <a href='https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/' rel='noopener'>a opção já ativada</a>, segundo o TechCrunch. Se aceitaste sem olhar, confirma.</p>
+
+<h2>Quanto tempo as guardam</h2>
+<ul>
+  <li><strong>ChatGPT:</strong> uma conversa apagada é eliminada <a href='https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt' rel='noopener'>no prazo máximo de 30 dias</a>, com exceções legais e de segurança.</li>
+  <li><strong>Claude:</strong> também <a href='https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data' rel='noopener'>30 dias</a>. Se o deixares treinar com as tuas conversas, pode conservá-las sem o teu nome até cinco anos.</li>
+  <li><strong>Gemini:</strong> 18 meses, se não o mudares. Explicamos em <a href='/pt/o-que-o-google-sabe-sobre-mim/'>O que o Google sabe sobre ti</a>.</li>
+  <li><strong>Copilot:</strong> <a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>18 meses</a>, se não as apagares antes.</li>
+  <li><strong>DeepSeek:</strong> <a href='https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' rel='noopener'>enquanto tiveres a conta</a>. Os dados ficam guardados na China.</li>
+</ul>
+
+<h2>Quem as pode ler</h2>
+<ul>
+  <li><strong>Pessoas que fazem revisão.</strong> O Google e a <a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>Microsoft</a> dizem que há pessoas a ler algumas conversas. A Meta também <a href='https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/' rel='noopener'>fala de revisão por pessoas</a>. A OpenAI diz que <a href='https://help.openai.com/en/articles/6783457-what-is-chatgpt' rel='noopener'>revê conversas</a> para melhorar e por segurança.</li>
+  <li><strong>Um juiz.</strong> Em 2025, um tribunal dos Estados Unidos obrigou a OpenAI a <a href='https://openai.com/index/response-to-nyt-data-demands/' rel='noopener'>conservar conversas que os utilizadores tinham apagado</a>, por causa do processo com o New York Times. A obrigação terminou a 26 de setembro de 2025.</li>
+  <li><strong>Qualquer pessoa, se partilhares o link.</strong> Em 2025 apareceram no Google <a href='https://fortune.com/2025/08/05/openai-google-search-chat-history/' rel='noopener'>milhares de conversas partilhadas</a> a partir do ChatGPT. A opção que o permitia foi retirada, mas um link partilhado continua aberto a quem o tiver.</li>
+  <li><strong>Os anúncios.</strong> A Meta usa o que dizes à sua IA <a href='https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/' rel='noopener'>para escolher anúncios</a> desde dezembro de 2025, <a href='https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats/' rel='noopener'>exceto na União Europeia, no Reino Unido e na Coreia do Sul</a>. O ChatGPT <a href='https://help.openai.com/en/articles/20001047' rel='noopener'>mostra anúncios</a> nos planos Free e Go; diz que não entrega as tuas conversas aos anunciantes.</li>
+</ul>
+
+<h2>O que fazer em cinco minutos</h2>
+<ol class='steps'>
+  <li>Entra nas definições da tua IA e desativa o treino.</li>
+  <li>Apaga as conversas com dados sensíveis.</li>
+  <li>Revê os links que partilhaste e elimina os que já não fazem falta.</li>
+  <li>Usa o <a href='https://help.openai.com/en/articles/8914046-temporary-chat-faq' rel='noopener'>chat temporário</a> ou anónimo para assuntos pessoais. No ChatGPT e no Claude não é usado para treino, embora possa ficar guardado algum tempo por segurança.</li>
+  <li>Não carregues em «gosto» ou «não gosto» numa conversa sensível. No ChatGPT, <a href='https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance' rel='noopener'>essa conversa inteira pode ser usada</a>, mesmo que tenhas dito que não.</li>
+</ol>
+
+<h2>O que é melhor não escrever</h2>
+<ul>
+  <li>Palavras-passe, números de cartão e documentos de identificação.</li>
+  <li>Relatórios médicos ou jurídicos com o teu nome.</li>
+  <li>Dados de outras pessoas: elas não deram autorização.</li>
+  <li>Documentos do teu trabalho, se a tua empresa não o autorizou.</li>
+</ul>
+<p>Quase sempre podes perguntar o mesmo sem esses dados. Em vez de «A minha irmã Ana, de 34 anos, toma…», escreve «Uma pessoa adulta toma…».</p>
+
+<h2>Uma IA que não sai do teu computador</h2>
+<p>Também há IA que funcionam no teu próprio equipamento. Não enviam as tuas perguntas a nenhuma empresa, porque não precisam de internet. Em contrapartida, costumam saber menos do que as grandes e são mais lentas se o teu computador for modesto. O <a href='/pt/'>Offlined</a> inclui uma, é gratuito e funciona no Windows: aqui explicamos <a href='/pt/ia-local-sem-internet/'>como usar IA sem internet</a>.</p>
+<div class='box'>
+<h2 style='margin-top:0'>E esta página?</h2>
+<p style='margin:0'>Não tem cookies, nem anúncios, nem código de outras empresas. Não sabemos que a visitaste. O GitHub Pages, onde está alojada, recebe o teu endereço IP, como qualquer servidor.</p>
+</div>
+
+
+<h2>Perguntas frequentes</h2>
+<details><summary>Pode uma IA repetir a outra pessoa o que eu lhe contei?</summary><p>É pouco provável, mas não impossível. Os modelos não guardam as conversas como um arquivo, embora às vezes repitam pedaços do que aprenderam. Por isso convém não incluir dados sensíveis.</p></details>
+<details><summary>Se desativar o treino, o que está para trás é apagado?</summary><p>Não. A mudança vale para as conversas novas. O que já foi usado para treinar um modelo não pode ser retirado dele.</p></details>
+<details><summary>As versões pagas são mais privadas?</summary><p>Não por serem pagas. No ChatGPT Plus e Pro ou no Claude Pro e Max também tens de verificar a definição. As versões para empresas, essas sim, costumam excluir o treino.</p></details>
+<details><summary>As IA leem os meus outros documentos?</summary><p>Só o que lhes dás: ficheiros que envias, texto que colas ou contas que ligas. Revê que serviços ligaste e retira os que não usas.</p></details>
+
+
+<h2>Fontes</h2>
+<ul class='note'>
+  <li>OpenAI: <a href='https://help.openai.com/en/articles/7730893-data-controls-faq' rel='noopener'>controlos de dados</a>, <a href='https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt' rel='noopener'>conservação de conversas</a>, <a href='https://help.openai.com/en/articles/20001047' rel='noopener'>anúncios</a> e <a href='https://openai.com/index/response-to-nyt-data-demands/' rel='noopener'>ordem judicial</a>.</li>
+  <li>Anthropic: <a href='https://www.anthropic.com/legal/privacy' rel='noopener'>política de privacidade</a>, <a href='https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data' rel='noopener'>conservação</a> e <a href='https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings' rel='noopener'>definição</a>.</li>
+  <li>Google: <a href='https://support.google.com/gemini/answer/13594961?hl=pt-PT' rel='noopener'>privacidade do Gemini</a>.</li>
+  <li>Microsoft: <a href='https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot' rel='noopener'>perguntas frequentes da versão anterior</a> e <a href='https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls' rel='noopener'>controlos da atual</a>.</li>
+  <li>Meta: <a href='https://about.fb.com/news/2023/09/privacy-matters-metas-generative-ai-features/' rel='noopener'>privacidade nas suas funções de IA</a> (2023) e <a href='https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/' rel='noopener'>anúncios</a> (2025).</li>
+  <li>DeepSeek: <a href='https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html' rel='noopener'>política de privacidade</a> (fevereiro de 2026).</li>
+  <li>Imprensa: <a href='https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/' rel='noopener'>TechCrunch, agosto de 2025</a>, <a href='https://techcrunch.com/2025/10/01/meta-plans-to-sell-targeted-ads-based-on-data-in-your-ai-chats/' rel='noopener'>TechCrunch, outubro de 2025</a> e <a href='https://fortune.com/2025/08/05/openai-google-search-chat-history/' rel='noopener'>Fortune, agosto de 2025</a>.</li>
+</ul>
+<p class='note'>Consultadas em dezembro de 2026. O Offlined não está afiliado a nenhuma destas empresas.</p>
+
+<nav class='more box'><h2 style='margin-top:0'>Outros guias</h2><ul><li><a href='/pt/wikipedia-offline/'>Wikipédia offline</a></li><li><a href='/pt/ia-local-sem-internet/'>IA local sem internet</a></li><li><a href='/pt/mapas-offline/'>Mapas offline</a></li><li><a href='/pt/computador-seguro-para-criancas/'>Computador seguro para crianças</a></li><li><a href='/pt/kit-digital-emergencia/'>Kit digital de emergência</a></li><li><a href='/pt/voar-sobre-o-mundo-em-3d/'>Voar sobre o mundo em 3D</a></li><li><a href='/pt/wikipedia-numa-pen-usb/'>A Wikipédia numa pen USB</a></li><li><a href='/pt/alternativas-ao-chatgpt-sem-internet/'>Alternativas ao ChatGPT sem internet</a></li><li><a href='/pt/kiwix-internet-in-a-box-ou-offlined/'>Kiwix, Internet-in-a-Box ou Offlined</a></li><li><a href='/pt/que-ia-cabe-no-meu-pc/'>Que IA cabe no meu PC?</a></li><li><a href='/pt/tamanho-da-wikipedia-por-idioma/'>Quanto ocupa a Wikipédia?</a></li><li><a href='/pt/o-que-o-google-sabe-sobre-mim/'>O que o Google sabe sobre ti</a></li><li><a href='/pt/quanto-ganham-as-empresas-com-os-teus-dados/'>Quanto ganham com os teus dados</a></li><li><a href='/pt/como-os-sites-te-seguem/'>Como os sites te seguem</a></li><li><a href='/pt/guia-desintoxicacao-digital/'>Desintoxicação digital em 7 dias</a></li><li><a href='/pt/o-que-revela-o-teu-navegador/'>O que revela o teu navegador</a></li><li><a href='/pt/apagar-contas-antigas/'>Como apagar contas antigas</a></li><li><a href='/pt/fotos-dos-filhos-na-internet/'>Fotos dos filhos na internet</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/pt/'>Voltar ao Offlined</a> · <a href='/pt/novidades/'>Novidades</a> · <a href='/feed.xml'>RSS</a> · <a href='/pt/imprensa/'>Imprensa</a> · <a href='/pt/ecossistema/'>Ecossistema</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>O Offlined não é afiliado à Wikimedia Foundation nem ao Kiwix.</p>
+</footer>
+</body>
+</html>

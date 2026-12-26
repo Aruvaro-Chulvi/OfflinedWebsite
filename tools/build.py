@@ -437,27 +437,45 @@ async (ALT) => {
 
 
 def prerender():
-    from playwright.sync_api import sync_playwright
+    """Abre cada idioma en Edge y guarda el HTML ya traducido (cuatro páginas a la vez)."""
+    import asyncio
+    from playwright.async_api import async_playwright
 
-    handler = partial(SimpleHTTPRequestHandler, directory=str(DIST))
-    handler.log_message = lambda *a, **k: None
-    srv = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    class Quiet(SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+    class Server(ThreadingHTTPServer):
+        request_queue_size = 256  # cuatro páginas a la vez abren muchas conexiones de golpe
+
+        def handle_error(self, *a):
+            pass
+
+    srv = Server(("127.0.0.1", 0), partial(Quiet, directory=str(DIST)))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_address[1]}"
+
+    async def one(browser, sem, l):
+        async with sem:
+            page = await browser.new_page()
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            await page.goto(f"{base}/{l}/", wait_until="load")
+            await page.wait_for_timeout(1500)
+            res = await page.evaluate(PRERENDER_JS, {"key": ALT_FROM_KEY, "text": ALT_TEXT})
+            await page.close()
+        (DIST / l / "index.html").write_text(res["html"], encoding="utf-8", newline="")
+        print(f"  {l}: {res['n']} textos y {res['a']} textos alternativos traducidos en el HTML" + (f"  (errores JS: {errors[:2]})" if errors else ""))
+
+    async def run():
+        async with async_playwright() as p:
+            browser = await p.chromium.launch(channel="msedge", headless=True)
+            sem = asyncio.Semaphore(4)
+            await asyncio.gather(*(one(browser, sem, l) for l in LANGS))
+            await browser.close()
+
     try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(channel="msedge", headless=True)
-            for l in LANGS:
-                page = browser.new_page()
-                errors = []
-                page.on("pageerror", lambda e, errors=errors: errors.append(str(e)))
-                page.goto(f"{base}/{l}/", wait_until="load")
-                page.wait_for_timeout(1500)
-                res = page.evaluate(PRERENDER_JS, {"key": ALT_FROM_KEY, "text": ALT_TEXT})
-                (DIST / l / "index.html").write_text(res["html"], encoding="utf-8", newline="")
-                print(f"  {l}: {res['n']} textos y {res['a']} textos alternativos traducidos en el HTML" + (f"  (errores JS: {errors[:2]})" if errors else ""))
-                page.close()
-            browser.close()
+        asyncio.run(run())
     finally:
         srv.shutdown()
 

@@ -8,6 +8,10 @@ y llevan un marcador que este módulo sustituye por la herramienta:
   {{wiki_all}}  «¿Cuánto ocupa Wikipedia?»: tabla de todas las Wikipedias del catálogo de Kiwix
                 (completa, sin imágenes y mini), con buscador y orden por columnas.
 
+  {{browser_info}}  «Qué revela tu navegador»: el navegador se mira a sí mismo y enseña lo que
+                contaría a cualquier web. Todo local: no hace ninguna petición. Textos en
+                src/data/browser_info.json.
+
 Datos:
   MODELS        copia del catálogo _EXTRA_MODELS de la app (backend/main.py del repositorio
                 SurvivalAI-phi4). Actualizarla cuando cambie el catálogo.
@@ -160,6 +164,13 @@ CSS_EXTRA = """
 .tags{font-size:.8rem;color:var(--muted)}
 th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
 td small{color:var(--muted)}
+.bi-top{text-align:center;padding:6px 0 18px;border-bottom:1px solid var(--line)}.bi-top span,.bi-top small{display:block;color:var(--muted);font-size:.9rem}
+.bi-code{display:block;font:700 1.55rem/1.5 var(--font-mono);color:var(--accent);letter-spacing:.04em}
+.bi-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bi-row:last-child{border-bottom:0}
+.bi-row strong{color:var(--ink)}.bi-row i{color:var(--accent);font-style:normal}.bi-row small{display:block;color:var(--muted);font-size:.84rem}
+.bi-v{font:.95rem var(--font-mono);color:var(--ink);text-align:end;overflow-wrap:anywhere}.bi-v.na{color:var(--muted)}
+html:not([dir=rtl]) .bi-v{text-align:right}html[dir=rtl] .bi-v{text-align:left}
+@media (max-width:560px){.bi-row{grid-template-columns:1fr}html:not([dir=rtl]) .bi-v{text-align:left}html[dir=rtl] .bi-v{text-align:right}.bi-code{font-size:1.25rem}}
 @media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
 """
 
@@ -373,7 +384,61 @@ document.querySelectorAll('#wa-tbl th.sort').forEach(function(th){{th.addEventLi
 }})();</script>"""
 
 
-TOOL_TYPES = {"{{ai_fit}}": "ai", "{{wiki_all}}": "wiki"}
+# ---------------------------------------------------------------- {{browser_info}}
+BI_CODE = ("sys", "lang", "tz", "screen", "cpu", "mem", "gpu", "touch", "canvas", "fonts")  # datos que forman el código
+BI_JS = r"""(function(){
+var T=__T__,N=navigator,D=document,box=D.getElementById('binfo'),V={};
+function set(k,v){v=(v===undefined||v===null||v==='')?null:String(v);V[k]=v;var e=box.querySelector("[data-k='"+k+"'] .bi-v");
+  e.textContent=v===null?T.none:v;e.classList.toggle('na',v===null);}
+function safe(k,f){try{set(k,f());}catch(e){set(k,null);}}
+function hash(s){var a=0x811c9dc5,b=0x1b873593;for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);a=Math.imul(a^c,0x01000193);b=Math.imul(b^c,0x5bd1e995);b^=b>>>13;}
+  return ((a>>>0).toString(16).padStart(8,'0')+(b>>>0).toString(16).padStart(8,'0')).toUpperCase();}
+function ua(){var u=N.userAgent,m,os=/Windows/.test(u)?'Windows':/Android/.test(u)?'Android':/iPhone/.test(u)?'iPhone':/iPad/.test(u)||(/Macintosh/.test(u)&&N.maxTouchPoints>1)?'iPad':/CrOS/.test(u)?'ChromeOS':/Mac OS X/.test(u)?'macOS':/Linux/.test(u)?'Linux':'';
+  var b=[['Edge',/Edg[A-Za-z]*\/(\d+)/],['Opera',/OPR\/(\d+)/],['Samsung Internet',/SamsungBrowser\/(\d+)/],['Firefox',/(?:Firefox|FxiOS)\/(\d+)/],['Chrome',/(?:Chrome|CriOS)\/(\d+)/],['Safari',/Version\/(\d+).*Safari/]];
+  for(var i=0;i<b.length;i++){m=u.match(b[i][1]);if(m)return [os,b[i][0],m[1]];}return [os,'',''];}
+var A=['',''];
+safe('sys',function(){A=ua();return [A[0],(A[1]+' '+A[2]).trim()].filter(Boolean).join(' · ');});
+safe('lang',function(){return (N.languages&&N.languages.length?N.languages.slice(0,4).join(', '):N.language);});
+safe('tz',function(){return Intl.DateTimeFormat().resolvedOptions().timeZone;});
+safe('screen',function(){return screen.width+' × '+screen.height+(window.devicePixelRatio!==1?' · ×'+(+window.devicePixelRatio.toFixed(2)):'');});
+function win(){safe('win',function(){return innerWidth+' × '+innerHeight;});}win();addEventListener('resize',win);
+safe('cpu',function(){return N.hardwareConcurrency;});
+safe('mem',function(){return N.deviceMemory?'≈ '+N.deviceMemory+' GB':null;});
+safe('gpu',function(){var g=D.createElement('canvas').getContext('webgl');if(!g)return null;var x=g.getExtension('WEBGL_debug_renderer_info');
+  var r=String(g.getParameter(x?x.UNMASKED_RENDERER_WEBGL:g.RENDERER)||''),m=r.match(/^ANGLE \((.*)\)$/);if(m){var p=m[1].split(', ');r=(p[1]||p[0]);}
+  return r.replace(/ (Direct3D|OpenGL|vs_).*$/,'').replace(/\s*\(0x[0-9a-f]+\)/i,'').trim();});
+safe('touch',function(){return N.maxTouchPoints>0?T.yes:T.no;});
+function dark(){safe('dark',function(){return matchMedia('(prefers-color-scheme: dark)').matches?T.yes:T.no;});}dark();
+safe('canvas',function(){var c=D.createElement('canvas');c.width=260;c.height=60;var x=c.getContext('2d');x.textBaseline='top';x.font="16px Arial";x.fillStyle='#f60';x.fillRect(100,4,70,24);
+  x.fillStyle='#069';x.fillText('Offlined \u00f1 \u4e2d \ud83d\ude00 1234',4,8);x.fillStyle='rgba(90,200,0,.6)';x.font='20px Georgia';x.fillText('Offlined ~ &',12,28);x.beginPath();x.arc(210,30,22,0,5.3);x.stroke();
+  return hash(c.toDataURL()).slice(0,8);});
+safe('fonts',function(){var L=['Arial','Arial Black','Bahnschrift','Calibri','Cambria','Candara','Comic Sans MS','Consolas','Constantia','Corbel','Courier New','DejaVu Sans','Franklin Gothic Medium','Futura','Gabriola','Garamond','Geneva','Georgia','Gill Sans','Helvetica','Helvetica Neue','Impact','Ink Free','Liberation Sans','Lucida Console','Menlo','Monaco','Noto Sans','Optima','Palatino','Palatino Linotype','Roboto','Segoe Print','Segoe Script','Segoe UI','Sitka Text','Tahoma','Times New Roman','Trebuchet MS','Ubuntu','Verdana'];
+  var x=D.createElement('canvas').getContext('2d'),B=['monospace','serif','sans-serif'],s='mmMWli10@#Offlined';function w(f){x.font='72px '+f;return x.measureText(s).width;}
+  var base=B.map(w),n=0,h='';L.forEach(function(f){var ok=B.some(function(b,i){return w("'"+f+"',"+b)!==base[i];});h+=ok?1:0;if(ok)n++;});V.fontmap=h;
+  return T.fonts_n.replace('{n}',n).replace('{t}',L.length);});
+safe('net',function(){var c=N.connection;return c&&c.effectiveType?c.effectiveType.toUpperCase()+(c.downlink?' · '+c.downlink+' Mbps':''):null;});
+set('ref',null);try{var r=D.referrer?new URL(D.referrer).hostname:'';set('ref',r||T.direct);}catch(e){}
+safe('gpc',function(){return N.globalPrivacyControl===undefined?null:(N.globalPrivacyControl?T.yes:T.no);});
+set('batt',null);if(N.getBattery){N.getBattery().then(function(b){function u(){set('batt',Math.round(b.level*100)+' %'+(b.charging?' · '+T.charging:''));}u();b.addEventListener('levelchange',u);b.addEventListener('chargingchange',u);}).catch(function(){});}
+/* el código no usa la versión del navegador ni la lista de idiomas: cambian con cada actualización o en modo privado */
+var h=hash([A[0],A[1],N.language,V.tz,V.screen,V.cpu,V.mem,V.gpu,V.touch,V.canvas,V.fontmap].join('|'));
+box.querySelector('.bi-code').textContent=h.match(/.{4}/g).join('-');
+})();"""
+
+
+def browser_info(lang):
+    t = json.loads((DATA / "browser_info.json").read_text(encoding="utf-8"))[lang]
+    e = html.escape
+    rows = "".join(f"<div class='bi-row' data-k='{k}'><div><strong>{e(a)}</strong>{' <i>•</i>' if k in BI_CODE else ''}<small>{e(b)}</small></div>"
+                   f"<div class='bi-v' dir='auto'>…</div></div>" for k, (a, b) in t["rows"].items())
+    js_t = {k: t[k] for k in ("none", "yes", "no", "fonts_n", "direct", "charging")}
+    js = BI_JS.replace("__T__", json.dumps(js_t, ensure_ascii=False).replace("</", "<\\/"))
+    return (f"<div class='tool' id='binfo'><noscript><p>{e(t['noscript'])}</p></noscript>"
+            f"<div class='bi-top'><span>{e(t['code'])}</span><b class='bi-code' dir='ltr'>{e(t['wait'])}</b>"
+            f"<small>{e(t['code_note'])}</small></div>{rows}</div>\n<script>{js}</script>")
+
+
+TOOL_TYPES = {"{{ai_fit}}": "ai", "{{wiki_all}}": "wiki", "{{browser_info}}": "browser"}
 
 
 def expand(body, lang, ctx, ui):
@@ -381,6 +446,9 @@ def expand(body, lang, ctx, ui):
     found = False
     if "{{ai_fit}}" in body:
         body = body.replace("{{ai_fit}}", ai_fit(lang, ui))
+        found = True
+    if "{{browser_info}}" in body:
+        body = body.replace("{{browser_info}}", browser_info(lang))
         found = True
     if "{{wiki_all}}" in body:
         if "kiwix" not in ctx:

@@ -1,0 +1,69 @@
+---
+slug: what-your-browser-reveals
+title: 你的浏览器透露了什么：实时查看，不发送任何数据 · Offlined
+description: 实时查看你的浏览器会告诉任何网站什么：系统、屏幕、语言、显卡、已安装的字体……一切都在你的设备上计算，不会发送出去。
+nav: 你的浏览器透露了什么
+---
+<h1>你的浏览器透露了什么</h1>
+
+<p class='lead'>你一打开网页，任何网站就能知道这些，既不用征得你的许可，也不需要 Cookie。下面就是你此刻的数据。</p>
+
+{{browser_info}}
+<p class='note'>一切都在你的浏览器里计算。我们不发送也不保存任何内容：你可以在页面加载后断开网络，它照样能用。</p>
+
+<h2>这个代码是什么意思</h2>
+<p>这些数据单独看，都说明不了你是谁。问题在于<strong>组合</strong>：说你这种语言的人很多，用同样屏幕的人也很多，但所有细节都一样的人非常少。这种组合叫作<a href='https://coveryourtracks.eff.org/' rel='noopener'>浏览器指纹</a>，不用 Cookie 也能认出你。</p>
+<p>试一试：</p>
+<ol class='steps'>
+  <li>记下你的代码。</li>
+  <li>在无痕窗口或隐私窗口中打开本页。</li>
+  <li>比较一下。如果代码相同，说明无痕模式不会改变你的指纹。如果不同，说明你的浏览器隐藏或改动了某些信息。</li>
+</ol>
+<p class='note'>我们的代码只是一个简化版本。专门做这件事的公司会查看更多信息，也会比对那些只是相似的指纹。</p>
+
+<h2>网站还能看到、但这里没有显示的</h2>
+<ul>
+  <li><strong>你的 IP 地址。</strong>没有它，网页就无法送到你这里。它通常能显示你的网络服务商和大致地区，但不会显示你住哪条街。我们没有显示它，因为你的浏览器并不知道：得去问一台服务器才行。</li>
+  <li><strong>你在页面上做了什么：</strong>点了哪里、往下看到哪里、停留了多久。</li>
+  <li><strong>你是谁，如果你登录了账号。</strong>从那一刻起，它就什么都不用猜了。</li>
+</ul>
+
+<h2>没有你的许可就看不到的</h2>
+<ul>
+  <li>你的姓名、邮箱或密码，除非你自己输入。</li>
+  <li>你打开的其他网站，以及你的历史记录。</li>
+  <li>你电脑里的文件。</li>
+  <li>你的精确位置、摄像头和麦克风：浏览器会先问你。</li>
+</ul>
+
+<h2>如何少透露一些</h2>
+<ul>
+  <li><strong>选一款会保护你的浏览器。</strong>Firefox、Brave、Safari 和 Tor Browser 都带有防指纹保护。它们不能消除指纹，但能让它不那么有用。</li>
+  <li><strong>不要安装多余的扩展。</strong>有些扩展能被检测到，反而让你更容易被认出来。</li>
+  <li><strong>开启</strong><a href='https://globalprivacycontrol.org/' rel='noopener'>全球隐私控制（GPC）</a>，如果你的浏览器有这项功能：它会要求网站不要出售你的数据。在加利福尼亚州等一些地方，网站必须遵守。</li>
+  <li><strong>不必执着于隐身。</strong>改动太多冷门设置，可能让你更加独特。最好的办法是和大家差不多。</li>
+</ul>
+<p>其他跟踪手段以及如何阻止它们，见<a href='/zh/how-websites-track-you/'>网站如何跟踪你</a>。</p>
+<div class='box'>
+<h2 style='margin-top:0'>那这个页面呢？</h2>
+<p style='margin:0'>它没有 Cookie，没有广告，也没有其他公司的代码。你看到的数据不会离开你的设备。不过，托管本页面的 GitHub Pages 会收到你的 IP 地址，任何服务器都是如此。</p>
+</div>
+
+<h2>离线时做的事呢</h2>
+<p>不联网查阅的内容，不会在任何网站留下痕迹。<a href='/zh/'>Offlined</a> 是一款免费的 Windows 应用，带有维基百科、<a href='/zh/offline-maps/'>地图</a>和<a href='/zh/offline-ai/'>人工智能</a>，在你自己的电脑上运行，断网也能使用。</p>
+{{faq}}
+
+<h2>常见问题</h2>
+<details><summary>无痕模式能隐藏这些数据吗？</summary><p>一般不能。它的作用是不在你的设备上留下历史记录。你的系统、屏幕和显卡还是原来的样子。不过，有些浏览器在这种模式下确实会增加额外保护。</p></details>
+<details><summary>VPN 会改变我的指纹吗？</summary><p>它会改变网站看到的 IP 地址，但不会改变你的屏幕、字体或显卡。指纹还是一样。</p></details>
+<details><summary>这样识别我合法吗？</summary><p>取决于国家。在欧盟，为了跟踪你而读取你设备上的数据，通常需要你的许可，和 Cookie 一样。</p></details>
+<details><summary>为什么有些数据是空的？</summary><p>因为你的浏览器不提供。这是好事：例如，Firefox 和 Safari 就不会透露你的设备有多少内存。</p></details>
+{{/faq}}
+
+<h2>来源</h2>
+<ul class='note'>
+  <li><a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>，电子前沿基金会（EFF）：更完整的指纹测试。</li>
+  <li><a href='https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory' rel='noopener'>MDN Web Docs</a>：设备内存，以及哪些浏览器会提供这项数据。</li>
+  <li><a href='https://globalprivacycontrol.org/' rel='noopener'>Global Privacy Control</a>：这个信号是什么，谁会遵守它。</li>
+</ul>
+<p class='note'>核查日期：2026 年 12 月。</p>

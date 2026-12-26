@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Qué revela tu navegador: míralo en directo, sin enviar nada · Offlined</title>
+<meta name='description' content='Mira en directo lo que tu navegador cuenta a cualquier web: sistema, pantalla, idioma, tarjeta gráfica, letras instaladas… Todo se calcula en tu equipo y no se envía.'/>
+<link rel='canonical' href='https://www.offlined.org/es/que-revela-tu-navegador/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/que-revela-tu-navegador/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/what-your-browser-reveals/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/ce-que-revele-ton-navigateur/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/o-que-revela-o-teu-navegador/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/was-dein-browser-verraet/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/cosa-rivela-il-tuo-browser/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/what-your-browser-reveals/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/what-your-browser-reveals/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/what-your-browser-reveals/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/what-your-browser-reveals/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/what-your-browser-reveals/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/es/que-revela-tu-navegador/'/>
+<meta property='og:title' content='Qué revela tu navegador: míralo en directo, sin enviar nada · Offlined'/>
+<meta property='og:description' content='Mira en directo lo que tu navegador cuenta a cualquier web: sistema, pantalla, idioma, tarjeta gráfica, letras instaladas… Todo se calcula en tu equipo y no se envía.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+@media (max-width:420px){.top .in{gap:6px;padding:8px 10px}.brand{font-size:.8rem;gap:5px}.brand img{width:22px;height:22px}.top .btn{padding:8px;font-size:.66rem}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.cards thead{display:none}.cards,.cards tbody,.cards tr,.cards td{display:block}.cards tr{border-bottom:1px solid var(--line);padding:12px 0}.cards td{border:0;padding:3px 0}.cards td[data-h]::before{content:attr(data-h);display:block;font-size:.82rem;color:var(--muted)}}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+.bi-top{text-align:center;padding:6px 0 18px;border-bottom:1px solid var(--line)}.bi-top span,.bi-top small{display:block;color:var(--muted);font-size:.9rem}
+.bi-code{display:block;font:700 1.55rem/1.5 var(--font-mono);color:var(--accent);letter-spacing:.04em}
+.bi-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bi-row:last-child{border-bottom:0}
+.bi-row strong{color:var(--ink)}.bi-row i{color:var(--accent);font-style:normal}.bi-row small{display:block;color:var(--muted);font-size:.84rem}
+.bi-v{font:.95rem var(--font-mono);color:var(--ink);text-align:end;overflow-wrap:anywhere}.bi-v.na{color:var(--muted)}
+html:not([dir=rtl]) .bi-v{text-align:right}html[dir=rtl] .bi-v{text-align:left}
+@media (max-width:560px){.bi-row{grid-template-columns:1fr}html:not([dir=rtl]) .bi-v{text-align:left}html[dir=rtl] .bi-v{text-align:right}.bi-code{font-size:1.25rem}}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Qué revela tu navegador", "description": "Mira en directo lo que tu navegador cuenta a cualquier web: sistema, pantalla, idioma, tarjeta gráfica, letras instaladas… Todo se calcula en tu equipo y no se envía.", "inLanguage": "es", "url": "https://www.offlined.org/es/que-revela-tu-navegador/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/es/"}, {"@type": "ListItem", "position": 2, "name": "Qué revela tu navegador", "item": "https://www.offlined.org/es/que-revela-tu-navegador/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿El modo incógnito oculta estos datos?", "acceptedAnswer": {"@type": "Answer", "text": "<p>En general, no. Sirve para que no quede historial en tu equipo. Tu sistema, tu pantalla y tu tarjeta gráfica siguen siendo los mismos. Algunos navegadores sí añaden protecciones extra en ese modo.</p>"}}, {"@type": "Question", "name": "¿Una VPN cambia mi huella?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Cambia la dirección IP que ven las webs, pero no tu pantalla, tus letras ni tu tarjeta gráfica. La huella sigue igual.</p>"}}, {"@type": "Question", "name": "¿Es legal reconocerme así?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Depende del país. En la Unión Europea, leer datos de tu equipo para seguirte suele necesitar tu permiso, igual que las cookies.</p>"}}, {"@type": "Question", "name": "¿Por qué algunos datos salen vacíos?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Porque tu navegador no los da. Es buena señal: Firefox y Safari, por ejemplo, no dicen cuánta memoria tienes.</p>"}}]}, {"@type": "WebApplication", "name": "Qué revela tu navegador", "url": "https://www.offlined.org/es/que-revela-tu-navegador/", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://www.offlined.org/#org"}}]}</script>
+<script>try{localStorage.setItem('offlined_lang','es')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/es/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Descargar Offlined</a>
+  <details class='langs'><summary>ES ▾</summary><ul><li><a href='/es/que-revela-tu-navegador/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/what-your-browser-reveals/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/ce-que-revele-ton-navigateur/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/o-que-revela-o-teu-navegador/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/was-dein-browser-verraet/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/cosa-rivela-il-tuo-browser/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/what-your-browser-reveals/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/what-your-browser-reveals/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/what-your-browser-reveals/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/what-your-browser-reveals/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/es/'>Offlined</a> / Guías</nav>
+<h1>Qué revela tu navegador</h1>
+
+<p class='lead'>Esto es lo que cualquier web puede saber de ti nada más entrar, sin pedirte permiso y sin cookies. Los datos de abajo son los tuyos, ahora mismo.</p>
+
+<div class='tool' id='binfo'><noscript><p>Para ver tus datos hace falta JavaScript. Si lo tienes desactivado, ya estás revelando bastante menos.</p></noscript><div class='bi-top'><span>Tu código</span><b class='bi-code' dir='ltr'>Calculando…</b><small>Resume los datos marcados con •. Vuelve otro día: si tu navegador no se protege, lo normal es que sea el mismo.</small></div><div class='bi-row' data-k='sys'><div><strong>Sistema y navegador</strong> <i>•</i><small>Lo dice en cada visita.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='lang'><div><strong>Idioma</strong> <i>•</i><small>Y a veces, de qué país eres.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='tz'><div><strong>Zona horaria</strong> <i>•</i><small>Acota en qué parte del mundo estás.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='screen'><div><strong>Pantalla</strong> <i>•</i><small>Tamaño y nivel de detalle.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='win'><div><strong>Ventana</strong><small>El tamaño que tiene ahora mismo.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='cpu'><div><strong>Núcleos del procesador</strong> <i>•</i><small>Da idea de lo potente que es tu equipo.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='mem'><div><strong>Memoria</strong> <i>•</i><small>Aproximada. Solo la dan algunos navegadores.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='gpu'><div><strong>Tarjeta gráfica</strong> <i>•</i><small>De los datos que más te distinguen.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='touch'><div><strong>Pantalla táctil</strong> <i>•</i><small>Ayuda a saber si es un móvil.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='dark'><div><strong>Modo oscuro</strong><small>Tu preferencia de colores.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='canvas'><div><strong>Forma de dibujar</strong> <i>•</i><small>Un dibujo invisible que cada equipo hace un poco distinto.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='fonts'><div><strong>Letras instaladas</strong> <i>•</i><small>Cuántas encontramos de una lista corta.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='batt'><div><strong>Batería</strong><small>Nivel de carga, si tu navegador lo da.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='net'><div><strong>Conexión</strong><small>Una idea de lo rápida que es.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='ref'><div><strong>De dónde vienes</strong><small>La web en la que pulsaste el enlace.</small></div><div class='bi-v' dir='auto'>…</div></div><div class='bi-row' data-k='gpc'><div><strong>Pides que no vendan tus datos</strong><small>La señal «Control Global de Privacidad».</small></div><div class='bi-v' dir='auto'>…</div></div></div>
+<script>(function(){
+var T={"none": "No lo dice", "yes": "Sí", "no": "No", "fonts_n": "{n} de {t}", "direct": "Entraste directamente, o no lo dice", "charging": "cargando"},N=navigator,D=document,box=D.getElementById('binfo'),V={};
+function set(k,v){v=(v===undefined||v===null||v==='')?null:String(v);V[k]=v;var e=box.querySelector("[data-k='"+k+"'] .bi-v");
+  e.textContent=v===null?T.none:v;e.classList.toggle('na',v===null);}
+function safe(k,f){try{set(k,f());}catch(e){set(k,null);}}
+function hash(s){var a=0x811c9dc5,b=0x1b873593;for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);a=Math.imul(a^c,0x01000193);b=Math.imul(b^c,0x5bd1e995);b^=b>>>13;}
+  return ((a>>>0).toString(16).padStart(8,'0')+(b>>>0).toString(16).padStart(8,'0')).toUpperCase();}
+function ua(){var u=N.userAgent,m,os=/Windows/.test(u)?'Windows':/Android/.test(u)?'Android':/iPhone/.test(u)?'iPhone':/iPad/.test(u)||(/Macintosh/.test(u)&&N.maxTouchPoints>1)?'iPad':/CrOS/.test(u)?'ChromeOS':/Mac OS X/.test(u)?'macOS':/Linux/.test(u)?'Linux':'';
+  var b=[['Edge',/Edg[A-Za-z]*\/(\d+)/],['Opera',/OPR\/(\d+)/],['Samsung Internet',/SamsungBrowser\/(\d+)/],['Firefox',/(?:Firefox|FxiOS)\/(\d+)/],['Chrome',/(?:Chrome|CriOS)\/(\d+)/],['Safari',/Version\/(\d+).*Safari/]];
+  for(var i=0;i<b.length;i++){m=u.match(b[i][1]);if(m)return [os,b[i][0],m[1]];}return [os,'',''];}
+var A=['',''];
+safe('sys',function(){A=ua();return [A[0],(A[1]+' '+A[2]).trim()].filter(Boolean).join(' · ');});
+safe('lang',function(){return (N.languages&&N.languages.length?N.languages.slice(0,4).join(', '):N.language);});
+safe('tz',function(){return Intl.DateTimeFormat().resolvedOptions().timeZone;});
+safe('screen',function(){return screen.width+' × '+screen.height+(window.devicePixelRatio!==1?' · ×'+(+window.devicePixelRatio.toFixed(2)):'');});
+function win(){safe('win',function(){return innerWidth+' × '+innerHeight;});}win();addEventListener('resize',win);
+safe('cpu',function(){return N.hardwareConcurrency;});
+safe('mem',function(){return N.deviceMemory?'≈ '+N.deviceMemory+' GB':null;});
+safe('gpu',function(){var g=D.createElement('canvas').getContext('webgl');if(!g)return null;var x=g.getExtension('WEBGL_debug_renderer_info');
+  var r=String(g.getParameter(x?x.UNMASKED_RENDERER_WEBGL:g.RENDERER)||''),m=r.match(/^ANGLE \((.*)\)$/);if(m){var p=m[1].split(', ');r=(p[1]||p[0]);}
+  return r.replace(/ (Direct3D|OpenGL|vs_).*$/,'').replace(/\s*\(0x[0-9a-f]+\)/i,'').trim();});
+safe('touch',function(){return N.maxTouchPoints>0?T.yes:T.no;});
+function dark(){safe('dark',function(){return matchMedia('(prefers-color-scheme: dark)').matches?T.yes:T.no;});}dark();
+safe('canvas',function(){var c=D.createElement('canvas');c.width=260;c.height=60;var x=c.getContext('2d');x.textBaseline='top';x.font="16px Arial";x.fillStyle='#f60';x.fillRect(100,4,70,24);
+  x.fillStyle='#069';x.fillText('Offlined \u00f1 \u4e2d \ud83d\ude00 1234',4,8);x.fillStyle='rgba(90,200,0,.6)';x.font='20px Georgia';x.fillText('Offlined ~ &',12,28);x.beginPath();x.arc(210,30,22,0,5.3);x.stroke();
+  return hash(c.toDataURL()).slice(0,8);});
+safe('fonts',function(){var L=['Arial','Arial Black','Bahnschrift','Calibri','Cambria','Candara','Comic Sans MS','Consolas','Constantia','Corbel','Courier New','DejaVu Sans','Franklin Gothic Medium','Futura','Gabriola','Garamond','Geneva','Georgia','Gill Sans','Helvetica','Helvetica Neue','Impact','Ink Free','Liberation Sans','Lucida Console','Menlo','Monaco','Noto Sans','Optima','Palatino','Palatino Linotype','Roboto','Segoe Print','Segoe Script','Segoe UI','Sitka Text','Tahoma','Times New Roman','Trebuchet MS','Ubuntu','Verdana'];
+  var x=D.createElement('canvas').getContext('2d'),B=['monospace','serif','sans-serif'],s='mmMWli10@#Offlined';function w(f){x.font='72px '+f;return x.measureText(s).width;}
+  var base=B.map(w),n=0,h='';L.forEach(function(f){var ok=B.some(function(b,i){return w("'"+f+"',"+b)!==base[i];});h+=ok?1:0;if(ok)n++;});V.fontmap=h;
+  return T.fonts_n.replace('{n}',n).replace('{t}',L.length);});
+safe('net',function(){var c=N.connection;return c&&c.effectiveType?c.effectiveType.toUpperCase()+(c.downlink?' · '+c.downlink+' Mbps':''):null;});
+set('ref',null);try{var r=D.referrer?new URL(D.referrer).hostname:'';set('ref',r||T.direct);}catch(e){}
+safe('gpc',function(){return N.globalPrivacyControl===undefined?null:(N.globalPrivacyControl?T.yes:T.no);});
+set('batt',null);if(N.getBattery){N.getBattery().then(function(b){function u(){set('batt',Math.round(b.level*100)+' %'+(b.charging?' · '+T.charging:''));}u();b.addEventListener('levelchange',u);b.addEventListener('chargingchange',u);}).catch(function(){});}
+/* el código no usa la versión del navegador ni la lista de idiomas: cambian con cada actualización o en modo privado */
+var h=hash([A[0],A[1],N.language,V.tz,V.screen,V.cpu,V.mem,V.gpu,V.touch,V.canvas,V.fontmap].join('|'));
+box.querySelector('.bi-code').textContent=h.match(/.{4}/g).join('-');
+})();</script>
+<p class='note'>Todo se calcula dentro de tu navegador. No enviamos ni guardamos nada: puedes cargar la página, apagar internet y seguirá funcionando.</p>
+
+<h2>Qué significa ese código</h2>
+<p>Ninguno de esos datos dice quién eres. El problema es <strong>la mezcla</strong>: mucha gente habla tu idioma y mucha tiene tu pantalla, pero muy poca coincide en todo a la vez. A esa mezcla se la llama <a href='https://coveryourtracks.eff.org/' rel='noopener'>huella del navegador</a>, y sirve para reconocerte sin cookies.</p>
+<p>Haz la prueba:</p>
+<ol class='steps'>
+  <li>Apunta tu código.</li>
+  <li>Abre esta página en una ventana privada o de incógnito.</li>
+  <li>Compara. Si el código es el mismo, el modo privado no cambia tu huella. Si es distinto, tu navegador está ocultando o cambiando algo.</li>
+</ol>
+<p class='note'>Nuestro código es una versión sencilla. Las empresas que se dedican a esto miran más cosas y también comparan huellas que solo se parecen.</p>
+
+<h2>Lo que también ve una web, aunque aquí no salga</h2>
+<ul>
+  <li><strong>Tu dirección IP.</strong> Hace falta para que la página te llegue. Suele indicar tu compañía de internet y tu zona aproximada, no tu calle. No la mostramos porque tu navegador no la sabe: habría que preguntársela a un servidor.</li>
+  <li><strong>Lo que haces en la página:</strong> dónde pulsas, hasta dónde bajas y cuánto tiempo te quedas.</li>
+  <li><strong>Quién eres, si inicias sesión.</strong> A partir de ahí ya no necesita adivinar nada.</li>
+</ul>
+
+<h2>Lo que no puede ver sin tu permiso</h2>
+<ul>
+  <li>Tu nombre, tu correo o tus contraseñas, si no los escribes.</li>
+  <li>Las otras webs que tienes abiertas ni tu historial.</li>
+  <li>Los archivos de tu ordenador.</li>
+  <li>Tu ubicación exacta, tu cámara y tu micrófono: el navegador te pregunta antes.</li>
+</ul>
+
+<h2>Cómo revelar menos</h2>
+<ul>
+  <li><strong>Elige un navegador que se defienda.</strong> Firefox, Brave, Safari y Tor Browser incluyen protecciones contra la huella. No la eliminan, pero la hacen menos útil.</li>
+  <li><strong>No instales extensiones de más.</strong> Algunas se pueden detectar y te hacen más reconocible.</li>
+  <li><strong>Activa el</strong> <a href='https://globalprivacycontrol.org/' rel='noopener'>Control Global de Privacidad</a> si tu navegador lo tiene: pide a las webs que no vendan tus datos. En algunos lugares, como California, deben respetarlo.</li>
+  <li><strong>No te obsesiones con parecer invisible.</strong> Cambiar muchos ajustes raros puede hacerte más único. Lo mejor es parecerse a los demás.</li>
+</ul>
+<p>Las demás técnicas y cómo frenarlas están en <a href='/es/como-te-rastrean-las-webs/'>Cómo te rastrean las webs</a>.</p>
+<div class='box'>
+<h2 style='margin-top:0'>¿Y esta página?</h2>
+<p style='margin:0'>No tiene cookies, ni anuncios, ni programas de otras empresas. Los datos que ves no salen de tu equipo. Nuestro alojamiento, GitHub Pages, sí recibe tu dirección IP, como cualquier servidor.</p>
+</div>
+
+<h2>Y lo que haces sin conexión</h2>
+<p>Lo que consultas sin internet no deja huella en ninguna web. <a href='/es/'>Offlined</a> es una aplicación gratuita para Windows con Wikipedia, <a href='/es/mapas-sin-conexion/'>mapas</a> e <a href='/es/ia-local-sin-internet/'>inteligencia artificial</a> que funciona en tu ordenador, también con internet apagado.</p>
+
+
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿El modo incógnito oculta estos datos?</summary><p>En general, no. Sirve para que no quede historial en tu equipo. Tu sistema, tu pantalla y tu tarjeta gráfica siguen siendo los mismos. Algunos navegadores sí añaden protecciones extra en ese modo.</p></details>
+<details><summary>¿Una VPN cambia mi huella?</summary><p>Cambia la dirección IP que ven las webs, pero no tu pantalla, tus letras ni tu tarjeta gráfica. La huella sigue igual.</p></details>
+<details><summary>¿Es legal reconocerme así?</summary><p>Depende del país. En la Unión Europea, leer datos de tu equipo para seguirte suele necesitar tu permiso, igual que las cookies.</p></details>
+<details><summary>¿Por qué algunos datos salen vacíos?</summary><p>Porque tu navegador no los da. Es buena señal: Firefox y Safari, por ejemplo, no dicen cuánta memoria tienes.</p></details>
+
+
+<h2>Fuentes</h2>
+<ul class='note'>
+  <li><a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>, de la Electronic Frontier Foundation: una prueba de huella más completa.</li>
+  <li><a href='https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory' rel='noopener'>MDN Web Docs</a>: la memoria del equipo y qué navegadores la dan.</li>
+  <li><a href='https://globalprivacycontrol.org/' rel='noopener'>Global Privacy Control</a>: qué es la señal y quién la respeta.</li>
+</ul>
+<p class='note'>Consultadas en diciembre de 2026.</p>
+
+<nav class='more box'><h2 style='margin-top:0'>Otras guías</h2><ul><li><a href='/es/wikipedia-sin-conexion/'>Wikipedia sin conexión</a></li><li><a href='/es/ia-local-sin-internet/'>IA local sin internet</a></li><li><a href='/es/mapas-sin-conexion/'>Mapas sin conexión</a></li><li><a href='/es/ordenador-seguro-para-ninos/'>Ordenador seguro para niños</a></li><li><a href='/es/kit-digital-emergencias/'>Kit digital para emergencias</a></li><li><a href='/es/vuela-sobre-el-mundo-en-3d/'>Vuela sobre el mundo en 3D</a></li><li><a href='/es/wikipedia-en-un-usb/'>La Wikipedia en un USB</a></li><li><a href='/es/alternativas-a-chatgpt-sin-internet/'>Alternativas a ChatGPT sin internet</a></li><li><a href='/es/kiwix-internet-in-a-box-offlined/'>Kiwix, Internet-in-a-Box u Offlined</a></li><li><a href='/es/que-ia-cabe-en-mi-pc/'>¿Qué IA cabe en mi PC?</a></li><li><a href='/es/cuanto-ocupa-wikipedia/'>¿Cuánto ocupa la Wikipedia?</a></li><li><a href='/es/que-sabe-google-de-mi/'>Qué sabe Google de ti</a></li><li><a href='/es/cuanto-dinero-ganan-con-tus-datos/'>Cuánto ganan con tus datos</a></li><li><a href='/es/como-te-rastrean-las-webs/'>Cómo te rastrean las webs</a></li><li><a href='/es/guia-desconexion-digital/'>Desconexión digital en 7 días</a></li><li><a href='/es/que-hacen-las-ia-con-tus-conversaciones/'>Qué hacen las IA con tus chats</a></li><li><a href='/es/borrar-cuentas-antiguas/'>Cómo borrar cuentas antiguas</a></li><li><a href='/es/fotos-de-los-hijos-en-internet/'>Fotos de los hijos en internet</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/es/'>Volver a Offlined</a> · <a href='/es/novedades/'>Novedades</a> · <a href='/feed.xml'>RSS</a> · <a href='/es/prensa/'>Prensa</a> · <a href='/es/ecosistema/'>Ecosistema</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined no está afiliado a la Fundación Wikimedia ni a Kiwix.</p>
+</footer>
+</body>
+</html>
