@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang='de'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Wie Websites dich verfolgen (und was dagegen hilft) · Offlined</title>
+<meta name='description' content='Drei von vier Seiten enthalten einen Tracker. Was Cookies, Pixel und Browser-Fingerabdruck sind, echte Fälle und wie du das meiste Tracking in zehn Minuten stoppst.'/>
+<link rel='canonical' href='https://www.offlined.org/de/wie-websites-dich-verfolgen/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/como-te-rastrean-las-webs/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/how-websites-track-you/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/comment-les-sites-web-te-suivent/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/como-os-sites-te-seguem/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/wie-websites-dich-verfolgen/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/come-i-siti-web-ti-tracciano/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/how-websites-track-you/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/how-websites-track-you/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/how-websites-track-you/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/how-websites-track-you/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/how-websites-track-you/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/de/wie-websites-dich-verfolgen/'/>
+<meta property='og:title' content='Wie Websites dich verfolgen (und was dagegen hilft) · Offlined'/>
+<meta property='og:description' content='Drei von vier Seiten enthalten einen Tracker. Was Cookies, Pixel und Browser-Fingerabdruck sind, echte Fälle und wie du das meiste Tracking in zehn Minuten stoppst.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Wie Websites dich verfolgen", "description": "Drei von vier Seiten enthalten einen Tracker. Was Cookies, Pixel und Browser-Fingerabdruck sind, echte Fälle und wie du das meiste Tracking in zehn Minuten stoppst.", "inLanguage": "de", "url": "https://www.offlined.org/de/wie-websites-dich-verfolgen/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/de/"}, {"@type": "ListItem", "position": 2, "name": "Wie Websites dich verfolgen", "item": "https://www.offlined.org/de/wie-websites-dich-verfolgen/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Verhindert der Inkognito-Modus das Tracking?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Nein. Er verhindert, dass dein Verlauf auf deinem Computer gespeichert bleibt. Websites, dein Internetanbieter und viele Tracker sehen deinen Besuch weiterhin.</p>"}}, {"@type": "Question", "name": "Was passiert, wenn ich alle Cookies annehme?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Die Website funktioniert genauso, aber du erlaubst auch anderen Firmen, dir über verschiedene Seiten zu folgen, um dir Werbung zu zeigen. Du kannst ablehnen und auf den meisten Websites ganz normal weitersurfen.</p>"}}, {"@type": "Question", "name": "Ist es legal, Nutzer zu verfolgen?", "acceptedAnswer": {"@type": "Answer", "text": "<p>In der Europäischen Union brauchen nicht notwendige Cookies deine vorherige Zustimmung, und das Ablehnen muss so einfach sein wie das Annehmen. In anderen Ländern gelten andere Regeln.</p>"}}, {"@type": "Question", "name": "Was ist ein Browser-Fingerabdruck?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Eine Methode, dich an Details deines Geräts zu erkennen, etwa Bildschirm, Sprache oder Schriften. Sie braucht keine Cookies und ist deshalb schwerer zu vermeiden.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','de')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/de/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Offlined herunterladen</a>
+  <details class='langs'><summary>DE ▾</summary><ul><li><a href='/es/como-te-rastrean-las-webs/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/how-websites-track-you/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/comment-les-sites-web-te-suivent/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/como-os-sites-te-seguem/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/wie-websites-dich-verfolgen/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/come-i-siti-web-ti-tracciano/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/how-websites-track-you/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/how-websites-track-you/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/how-websites-track-you/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/how-websites-track-you/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/de/'>Offlined</a> / Anleitungen</nav>
+<h1>Wie Websites dich verfolgen</h1>
+
+<p class='lead'>Wenn du eine Seite öffnest, sieht dich nicht nur ihr Betreiber. Drei von vier enthalten mindestens einen Tracker einer anderen Firma. Hier erfährst du, wie sie funktionieren, welche Fälle mit einer Strafe endeten und wie du die meisten in zehn Minuten loswirst.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>Kurz gesagt</h2>
+<ul>
+  <li>Ein Tracker ist ein Stück Code einer anderen Firma, das festhält, <strong>welche Seiten du besuchst</strong>.</li>
+  <li>Weil er auf vielen Websites gleichzeitig steckt, kann er <strong>deine Besuche verknüpfen</strong> und sich ein Bild von dir machen.</li>
+  <li>Der Inkognito-Modus <strong>verhindert das nicht</strong>. Ein guter Blocker fast immer.</li>
+</ul>
+</div>
+
+<h2>Die häufigsten Methoden</h2>
+<ul>
+  <li><strong>Cookies von Drittanbietern.</strong> Eine Firma speichert eine Nummer in deinem Browser und liest sie auf jeder Website wieder aus, auf der sie vertreten ist. So weiß sie, dass du dieselbe Person bist.</li>
+  <li><strong>Pixel.</strong> Unsichtbarer Code meldet einer anderen Firma, was du tust: welches Produkt du ansiehst, was du kaufst. Am bekanntesten sind die von Facebook und Google.</li>
+  <li><strong>Browser-Fingerabdruck.</strong> Bildschirmgröße, Sprache, Schriften und andere Details ergeben eine Kombination, die einmalig sein kann. Auf deinem Computer wird nichts gespeichert, daher hilft es nicht, Cookies zu löschen.</li>
+  <li><strong>Markierte Links.</strong> Der lange Text am Ende mancher Adressen, etwa „fbclid“ oder „gclid“, verrät, von welcher Anzeige oder welchem sozialen Netzwerk du kommst.</li>
+  <li><strong>„Anmelden mit…“.</strong> Praktisch, aber Google oder Facebook wissen dann, auf welchen Websites du diese Schaltfläche nutzt.</li>
+  <li><strong>Versteckte Bilder in E-Mails.</strong> Sie melden dem Absender, dass du die Nachricht geöffnet hast und wann.</li>
+  <li><strong>Aufzeichnung des Besuchs.</strong> Manche Websites zeichnen auf, wie du die Maus bewegst und was du tippst, um es später wie ein Video anzusehen. Eine Studie fand dieses System 2017 auf <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 viel besuchten Websites</a>.</li>
+</ul>
+<p>Ein Tracker bedeutet nicht immer böse Absicht: Viele Websites wollen nur ihre Besuche zählen. Das Problem ist, dass die Daten bei wenigen Firmen landen, die überall vertreten sind. Die Zahl „drei von vier“ stammt aus dem <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>.</p>
+
+<h2>Weniger saubere Praktiken</h2>
+<ul>
+  <li><strong>Deine E-Mail-Adresse abgreifen, bevor du sie abschickst.</strong> Eine Studie von 2022 untersuchte 100.000 Websites. Auf <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>1.844 davon</a>, aus Europa besucht, ging die in ein Formular getippte Adresse an Tracking-Firmen, bevor sie abgeschickt wurde und ohne Zustimmung.</li>
+  <li><strong>Den Inkognito-Modus umgehen.</strong> 2025 entdeckten Forscher, dass der Code von Meta und Yandex auf Websites auf Android-Handys <a href='https://localmess.github.io/' rel='noopener'>mit den Apps der Firmen kommunizierte</a>. So ließen sich deine Besuche mit deinem Konto verknüpfen, selbst im Inkognito-Modus oder nach dem Löschen der Cookies. Beide hörten damit auf, als es öffentlich wurde.</li>
+  <li><strong>„Alle ablehnen“ missachten.</strong> Frankreich verhängte 2025 gegen Shein eine Strafe von <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>150 Millionen Euro</a>: Die Website setzte Cookies, bevor sie fragte, und auch nach einer Ablehnung.</li>
+  <li><strong>Das Nein erschweren.</strong> Am selben Tag bekam Google eine Strafe von <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>325 Millionen Euro</a>, unter anderem weil es beim Anlegen eines Kontos schwerer war, Werbe-Cookies abzulehnen als sie anzunehmen.</li>
+  <li><strong>Gesundheitsdaten weitergeben.</strong> Die Therapie-Website BetterHelp zahlte in den USA <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>7,8 Millionen Dollar</a>, weil sie E-Mail-Adressen und Antworten aus einem Fragebogen zur psychischen Gesundheit an Facebook, Snapchat und andere Firmen weitergab.</li>
+</ul>
+
+<h2>So stoppst du es in zehn Minuten</h2>
+<ol class='steps'>
+  <li><strong>Installiere einen Blocker.</strong> <a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a> (Firefox) und <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a> (von der Organisation EFF) sind kostenlos und quelloffen. Für Chrome und Edge gibt es uBlock Origin Lite.</li>
+  <li><strong>Stell deinen Browser ein.</strong> Gib in Firefox <code dir='ltr'>about:preferences#privacy</code> in die Adressleiste ein und wähle „Streng“. Gib in Chrome <code dir='ltr'>chrome://settings/cookies</code> ein und blockiere Drittanbieter-Cookies. Safari blockiert sie bereits.</li>
+  <li><strong>Lehne Cookies ab.</strong> Wenn du keine Schaltfläche zum Ablehnen siehst, steckt sie meist unter „Einstellungen“ oder „Mehr Optionen“.</li>
+  <li><strong>Stoppe das Tracking auf dem Handy.</strong> Wähle auf dem iPhone <a href='https://support.apple.com/de-de/102420' rel='noopener'>„App-Tracking ablehnen“</a>. Such auf Android in den Einstellungen nach „Werbung“ und lösche die Werbe-ID.</li>
+  <li><strong>Schalte automatische Bilder aus</strong> in deinem E-Mail-Programm.</li>
+  <li><strong>Nutze E-Mail und Passwort</strong> statt „Mit Google anmelden“ oder „Mit Facebook anmelden“.</li>
+</ol>
+<h3>Prüfe das Ergebnis</h3>
+<p>Die Organisation EFF bietet einen kostenlosen Test, <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>. Er zeigt dir, ob dein Browser Tracker blockiert und ob dein Fingerabdruck einmalig ist.</p>
+
+<h2>Was dich nicht schützt</h2>
+<ul>
+  <li><strong>Der Inkognito-Modus.</strong> Er löscht beim Schließen den Verlauf auf deinem Computer, aber die Websites sehen dich weiterhin.</li>
+  <li><strong>Ein VPN allein.</strong> Es verbirgt deine IP-Adresse, aber weder Cookies noch Fingerabdruck. Und der VPN-Anbieter sieht nun, mit welchen Websites du dich verbindest.</li>
+  <li><strong>Ab und zu Cookies löschen.</strong> Das hilft, aber beim nächsten Besuch sind sie wieder da.</li>
+</ul>
+<p>Keine Maßnahme ist perfekt. Verfolgen kann dich nur dann niemand, wenn du liest, ohne dass etwas übers Internet läuft. Das ist die Idee hinter <a href='/de/'>Offlined</a>, einer kostenlosen Windows-App mit Wikipedia, <a href='/de/offline-karten/'>Karten</a> und <a href='/de/lokale-ki-ohne-internet/'>künstlicher Intelligenz</a> auf deinem eigenen Computer.</p>
+<p>Zum Weiterlesen: <a href='/de/was-weiss-google-ueber-mich/'>Was Google über dich weiß</a> und <a href='/de/wie-viel-geld-firmen-mit-deinen-daten-verdienen/'>Wie viel Geld Firmen mit deinen Daten verdienen</a>.</p>
+
+
+<h2>Häufige Fragen</h2>
+<details><summary>Verhindert der Inkognito-Modus das Tracking?</summary><p>Nein. Er verhindert, dass dein Verlauf auf deinem Computer gespeichert bleibt. Websites, dein Internetanbieter und viele Tracker sehen deinen Besuch weiterhin.</p></details>
+<details><summary>Was passiert, wenn ich alle Cookies annehme?</summary><p>Die Website funktioniert genauso, aber du erlaubst auch anderen Firmen, dir über verschiedene Seiten zu folgen, um dir Werbung zu zeigen. Du kannst ablehnen und auf den meisten Websites ganz normal weitersurfen.</p></details>
+<details><summary>Ist es legal, Nutzer zu verfolgen?</summary><p>In der Europäischen Union brauchen nicht notwendige Cookies deine vorherige Zustimmung, und das Ablehnen muss so einfach sein wie das Annehmen. In anderen Ländern gelten andere Regeln.</p></details>
+<details><summary>Was ist ein Browser-Fingerabdruck?</summary><p>Eine Methode, dich an Details deines Geräts zu erkennen, etwa Bildschirm, Sprache oder Schriften. Sie braucht keine Cookies und ist deshalb schwerer zu vermeiden.</p></details>
+
+<div class='box'>
+<p style='margin:0'><strong>Und diese Seite?</strong> Sie nutzt keine Cookies, keine Pixel, keine Besucheranalyse und keinen Code anderer Firmen. Du kannst es mit jedem der oben genannten Blocker prüfen: Sie werden nichts finden. Nur GitHub, wo sie gehostet wird, erhält deine IP-Adresse, um sie dir senden zu können.</p>
+</div>
+
+<h2>Quellen</h2>
+<ul class='note'>
+  <li>Studien: <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>, <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>„Leaky Forms“</a> (2022), <a href='https://localmess.github.io/' rel='noopener'>„Local Mess“</a> (2025) und <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>Universität Princeton</a> (2017).</li>
+  <li>Strafen: CNIL in Frankreich (<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> und <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>) und FTC in den USA (<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>).</li>
+  <li>So schützt du dich: <a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> und <a href='https://support.apple.com/de-de/102420' rel='noopener'>Apple</a>.</li>
+</ul>
+<p class='note'>Geprüft am 26. Dezember 2026. Menüs können sich ändern. Offlined steht in keiner Verbindung zu diesen Firmen oder Organisationen.</p>
+
+<nav class='more box'><h2 style='margin-top:0'>Weitere Anleitungen</h2><ul><li><a href='/de/wikipedia-offline/'>Wikipedia offline</a></li><li><a href='/de/lokale-ki-ohne-internet/'>Lokale KI ohne Internet</a></li><li><a href='/de/offline-karten/'>Offline-Karten</a></li><li><a href='/de/sicherer-computer-fuer-kinder/'>Sicherer Computer für Kinder</a></li><li><a href='/de/digitales-notfallset/'>Digitales Notfallset</a></li><li><a href='/de/die-welt-in-3d-ueberfliegen/'>Die Welt in 3D überfliegen</a></li><li><a href='/de/wikipedia-auf-einem-usb-stick/'>Wikipedia auf einem USB-Stick</a></li><li><a href='/de/chatgpt-alternativen-ohne-internet/'>ChatGPT-Alternativen ohne Internet</a></li><li><a href='/de/kiwix-internet-in-a-box-oder-offlined/'>Kiwix, Internet-in-a-Box oder Offlined</a></li><li><a href='/de/welche-ki-passt-auf-meinen-pc/'>Welche KI passt auf meinen PC?</a></li><li><a href='/de/wikipedia-groesse-nach-sprache/'>Wie groß ist Wikipedia?</a></li><li><a href='/de/was-weiss-google-ueber-mich/'>Was Google über dich weiß</a></li><li><a href='/de/wie-viel-geld-firmen-mit-deinen-daten-verdienen/'>Was Firmen mit deinen Daten verdienen</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/de/'>Zurück zu Offlined</a> · <a href='/de/neuigkeiten/'>Neuigkeiten</a> · <a href='/feed.xml'>RSS</a> · <a href='/de/presse/'>Presse</a> · <a href='/de/oekosystem/'>Ökosystem</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined steht in keiner Verbindung zur Wikimedia Foundation oder zu Kiwix.</p>
+</footer>
+</body>
+</html>

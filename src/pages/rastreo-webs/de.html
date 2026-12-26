@@ -1,0 +1,79 @@
+---
+slug: wie-websites-dich-verfolgen
+title: Wie Websites dich verfolgen (und was dagegen hilft) · Offlined
+description: Drei von vier Seiten enthalten einen Tracker. Was Cookies, Pixel und Browser-Fingerabdruck sind, echte Fälle und wie du das meiste Tracking in zehn Minuten stoppst.
+nav: Wie Websites dich verfolgen
+---
+<h1>Wie Websites dich verfolgen</h1>
+
+<p class='lead'>Wenn du eine Seite öffnest, sieht dich nicht nur ihr Betreiber. Drei von vier enthalten mindestens einen Tracker einer anderen Firma. Hier erfährst du, wie sie funktionieren, welche Fälle mit einer Strafe endeten und wie du die meisten in zehn Minuten loswirst.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>Kurz gesagt</h2>
+<ul>
+  <li>Ein Tracker ist ein Stück Code einer anderen Firma, das festhält, <strong>welche Seiten du besuchst</strong>.</li>
+  <li>Weil er auf vielen Websites gleichzeitig steckt, kann er <strong>deine Besuche verknüpfen</strong> und sich ein Bild von dir machen.</li>
+  <li>Der Inkognito-Modus <strong>verhindert das nicht</strong>. Ein guter Blocker fast immer.</li>
+</ul>
+</div>
+
+<h2>Die häufigsten Methoden</h2>
+<ul>
+  <li><strong>Cookies von Drittanbietern.</strong> Eine Firma speichert eine Nummer in deinem Browser und liest sie auf jeder Website wieder aus, auf der sie vertreten ist. So weiß sie, dass du dieselbe Person bist.</li>
+  <li><strong>Pixel.</strong> Unsichtbarer Code meldet einer anderen Firma, was du tust: welches Produkt du ansiehst, was du kaufst. Am bekanntesten sind die von Facebook und Google.</li>
+  <li><strong>Browser-Fingerabdruck.</strong> Bildschirmgröße, Sprache, Schriften und andere Details ergeben eine Kombination, die einmalig sein kann. Auf deinem Computer wird nichts gespeichert, daher hilft es nicht, Cookies zu löschen.</li>
+  <li><strong>Markierte Links.</strong> Der lange Text am Ende mancher Adressen, etwa „fbclid“ oder „gclid“, verrät, von welcher Anzeige oder welchem sozialen Netzwerk du kommst.</li>
+  <li><strong>„Anmelden mit…“.</strong> Praktisch, aber Google oder Facebook wissen dann, auf welchen Websites du diese Schaltfläche nutzt.</li>
+  <li><strong>Versteckte Bilder in E-Mails.</strong> Sie melden dem Absender, dass du die Nachricht geöffnet hast und wann.</li>
+  <li><strong>Aufzeichnung des Besuchs.</strong> Manche Websites zeichnen auf, wie du die Maus bewegst und was du tippst, um es später wie ein Video anzusehen. Eine Studie fand dieses System 2017 auf <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 viel besuchten Websites</a>.</li>
+</ul>
+<p>Ein Tracker bedeutet nicht immer böse Absicht: Viele Websites wollen nur ihre Besuche zählen. Das Problem ist, dass die Daten bei wenigen Firmen landen, die überall vertreten sind. Die Zahl „drei von vier“ stammt aus dem <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>.</p>
+
+<h2>Weniger saubere Praktiken</h2>
+<ul>
+  <li><strong>Deine E-Mail-Adresse abgreifen, bevor du sie abschickst.</strong> Eine Studie von 2022 untersuchte 100.000 Websites. Auf <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>1.844 davon</a>, aus Europa besucht, ging die in ein Formular getippte Adresse an Tracking-Firmen, bevor sie abgeschickt wurde und ohne Zustimmung.</li>
+  <li><strong>Den Inkognito-Modus umgehen.</strong> 2025 entdeckten Forscher, dass der Code von Meta und Yandex auf Websites auf Android-Handys <a href='https://localmess.github.io/' rel='noopener'>mit den Apps der Firmen kommunizierte</a>. So ließen sich deine Besuche mit deinem Konto verknüpfen, selbst im Inkognito-Modus oder nach dem Löschen der Cookies. Beide hörten damit auf, als es öffentlich wurde.</li>
+  <li><strong>„Alle ablehnen“ missachten.</strong> Frankreich verhängte 2025 gegen Shein eine Strafe von <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>150 Millionen Euro</a>: Die Website setzte Cookies, bevor sie fragte, und auch nach einer Ablehnung.</li>
+  <li><strong>Das Nein erschweren.</strong> Am selben Tag bekam Google eine Strafe von <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>325 Millionen Euro</a>, unter anderem weil es beim Anlegen eines Kontos schwerer war, Werbe-Cookies abzulehnen als sie anzunehmen.</li>
+  <li><strong>Gesundheitsdaten weitergeben.</strong> Die Therapie-Website BetterHelp zahlte in den USA <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>7,8 Millionen Dollar</a>, weil sie E-Mail-Adressen und Antworten aus einem Fragebogen zur psychischen Gesundheit an Facebook, Snapchat und andere Firmen weitergab.</li>
+</ul>
+
+<h2>So stoppst du es in zehn Minuten</h2>
+<ol class='steps'>
+  <li><strong>Installiere einen Blocker.</strong> <a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a> (Firefox) und <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a> (von der Organisation EFF) sind kostenlos und quelloffen. Für Chrome und Edge gibt es uBlock Origin Lite.</li>
+  <li><strong>Stell deinen Browser ein.</strong> Gib in Firefox <code dir='ltr'>about:preferences#privacy</code> in die Adressleiste ein und wähle „Streng“. Gib in Chrome <code dir='ltr'>chrome://settings/cookies</code> ein und blockiere Drittanbieter-Cookies. Safari blockiert sie bereits.</li>
+  <li><strong>Lehne Cookies ab.</strong> Wenn du keine Schaltfläche zum Ablehnen siehst, steckt sie meist unter „Einstellungen“ oder „Mehr Optionen“.</li>
+  <li><strong>Stoppe das Tracking auf dem Handy.</strong> Wähle auf dem iPhone <a href='https://support.apple.com/de-de/102420' rel='noopener'>„App-Tracking ablehnen“</a>. Such auf Android in den Einstellungen nach „Werbung“ und lösche die Werbe-ID.</li>
+  <li><strong>Schalte automatische Bilder aus</strong> in deinem E-Mail-Programm.</li>
+  <li><strong>Nutze E-Mail und Passwort</strong> statt „Mit Google anmelden“ oder „Mit Facebook anmelden“.</li>
+</ol>
+<h3>Prüfe das Ergebnis</h3>
+<p>Die Organisation EFF bietet einen kostenlosen Test, <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>. Er zeigt dir, ob dein Browser Tracker blockiert und ob dein Fingerabdruck einmalig ist.</p>
+
+<h2>Was dich nicht schützt</h2>
+<ul>
+  <li><strong>Der Inkognito-Modus.</strong> Er löscht beim Schließen den Verlauf auf deinem Computer, aber die Websites sehen dich weiterhin.</li>
+  <li><strong>Ein VPN allein.</strong> Es verbirgt deine IP-Adresse, aber weder Cookies noch Fingerabdruck. Und der VPN-Anbieter sieht nun, mit welchen Websites du dich verbindest.</li>
+  <li><strong>Ab und zu Cookies löschen.</strong> Das hilft, aber beim nächsten Besuch sind sie wieder da.</li>
+</ul>
+<p>Keine Maßnahme ist perfekt. Verfolgen kann dich nur dann niemand, wenn du liest, ohne dass etwas übers Internet läuft. Das ist die Idee hinter <a href='/de/'>Offlined</a>, einer kostenlosen Windows-App mit Wikipedia, <a href='/de/offline-karten/'>Karten</a> und <a href='/de/lokale-ki-ohne-internet/'>künstlicher Intelligenz</a> auf deinem eigenen Computer.</p>
+<p>Zum Weiterlesen: <a href='/de/was-weiss-google-ueber-mich/'>Was Google über dich weiß</a> und <a href='/de/wie-viel-geld-firmen-mit-deinen-daten-verdienen/'>Wie viel Geld Firmen mit deinen Daten verdienen</a>.</p>
+{{faq}}
+
+<h2>Häufige Fragen</h2>
+<details><summary>Verhindert der Inkognito-Modus das Tracking?</summary><p>Nein. Er verhindert, dass dein Verlauf auf deinem Computer gespeichert bleibt. Websites, dein Internetanbieter und viele Tracker sehen deinen Besuch weiterhin.</p></details>
+<details><summary>Was passiert, wenn ich alle Cookies annehme?</summary><p>Die Website funktioniert genauso, aber du erlaubst auch anderen Firmen, dir über verschiedene Seiten zu folgen, um dir Werbung zu zeigen. Du kannst ablehnen und auf den meisten Websites ganz normal weitersurfen.</p></details>
+<details><summary>Ist es legal, Nutzer zu verfolgen?</summary><p>In der Europäischen Union brauchen nicht notwendige Cookies deine vorherige Zustimmung, und das Ablehnen muss so einfach sein wie das Annehmen. In anderen Ländern gelten andere Regeln.</p></details>
+<details><summary>Was ist ein Browser-Fingerabdruck?</summary><p>Eine Methode, dich an Details deines Geräts zu erkennen, etwa Bildschirm, Sprache oder Schriften. Sie braucht keine Cookies und ist deshalb schwerer zu vermeiden.</p></details>
+{{/faq}}
+<div class='box'>
+<p style='margin:0'><strong>Und diese Seite?</strong> Sie nutzt keine Cookies, keine Pixel, keine Besucheranalyse und keinen Code anderer Firmen. Du kannst es mit jedem der oben genannten Blocker prüfen: Sie werden nichts finden. Nur GitHub, wo sie gehostet wird, erhält deine IP-Adresse, um sie dir senden zu können.</p>
+</div>
+
+<h2>Quellen</h2>
+<ul class='note'>
+  <li>Studien: <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>, <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>„Leaky Forms“</a> (2022), <a href='https://localmess.github.io/' rel='noopener'>„Local Mess“</a> (2025) und <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>Universität Princeton</a> (2017).</li>
+  <li>Strafen: CNIL in Frankreich (<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> und <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>) und FTC in den USA (<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>).</li>
+  <li>So schützt du dich: <a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> und <a href='https://support.apple.com/de-de/102420' rel='noopener'>Apple</a>.</li>
+</ul>
+<p class='note'>Geprüft am 26. Dezember 2026. Menüs können sich ändern. Offlined steht in keiner Verbindung zu diesen Firmen oder Organisationen.</p>

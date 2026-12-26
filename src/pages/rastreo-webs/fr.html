@@ -1,0 +1,79 @@
+---
+slug: comment-les-sites-web-te-suivent
+title: Comment les sites Web te suivent (et comment l'éviter) · Offlined
+description: Trois pages sur quatre contiennent un traqueur. Ce que sont les cookies, les pixels et l'empreinte du navigateur, des cas réels et comment éviter le pistage en dix minutes.
+nav: Comment les sites te suivent
+---
+<h1>Comment les sites Web te suivent</h1>
+
+<p class='lead'>Quand tu ouvres une page, son propriétaire n'est pas le seul à te voir. Trois sur quatre contiennent au moins un traqueur d'une autre entreprise. Voici comment ils fonctionnent, quelques affaires qui ont fini par une amende et comment éviter la plupart d'entre eux en dix minutes.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>En bref</h2>
+<ul>
+  <li>Un traqueur est un morceau de code d'une autre entreprise qui note <strong>quelles pages tu visites</strong>.</li>
+  <li>Comme il est présent sur beaucoup de sites à la fois, il peut <strong>relier tes visites</strong> et se faire une idée de qui tu es.</li>
+  <li>La navigation privée <strong>ne l'empêche pas</strong>. Un bon bloqueur, presque toujours.</li>
+</ul>
+</div>
+
+<h2>Les techniques les plus courantes</h2>
+<ul>
+  <li><strong>Cookies tiers.</strong> Une entreprise enregistre un numéro dans ton navigateur et le relit sur chaque site où elle est présente. Elle sait ainsi que tu es la même personne.</li>
+  <li><strong>Pixels.</strong> Un code invisible signale à une autre entreprise ce que tu fais : le produit que tu regardes, ce que tu achètes. Ceux de Facebook et de Google sont les plus connus.</li>
+  <li><strong>Empreinte du navigateur.</strong> La taille de ton écran, ta langue, tes polices et d'autres détails forment une combinaison parfois unique. Rien n'est enregistré sur ton ordinateur : supprimer les cookies ne sert donc à rien.</li>
+  <li><strong>Liens marqués.</strong> Ce long texte à la fin de certaines adresses, comme « fbclid » ou « gclid », indique de quelle annonce ou de quel réseau social tu viens.</li>
+  <li><strong>Boutons « Se connecter avec… ».</strong> Ils sont pratiques, mais Google ou Facebook savent sur quels sites tu les utilises.</li>
+  <li><strong>Images cachées dans les e-mails.</strong> Elles signalent à l'expéditeur que tu as ouvert le message, et à quelle heure.</li>
+  <li><strong>Enregistrement de la visite.</strong> Certains sites enregistrent les mouvements de ta souris et ce que tu écris, pour les revoir ensuite comme une vidéo. Une étude a trouvé ce système sur <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 sites très visités</a> en 2017.</li>
+</ul>
+<p>Un traqueur ne signifie pas toujours une mauvaise intention : beaucoup de sites veulent seulement compter leurs visites. Le problème, c'est que les données finissent chez quelques entreprises présentes partout. Le chiffre de trois sur quatre vient du <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>.</p>
+
+<h2>Des pratiques peu honnêtes</h2>
+<ul>
+  <li><strong>Recueillir ton e-mail avant l'envoi.</strong> Une étude de 2022 a analysé 100 000 sites. Sur <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>1 844 d'entre eux</a>, visités depuis l'Europe, l'adresse écrite dans un formulaire parvenait à des entreprises de pistage avant l'envoi et sans autorisation.</li>
+  <li><strong>Contourner la navigation privée.</strong> En 2025, des chercheurs ont découvert que les codes de Meta et de Yandex présents sur les sites <a href='https://localmess.github.io/' rel='noopener'>communiquaient avec leurs applications</a> sur les téléphones Android. Elles pouvaient ainsi relier tes visites à ton compte, même en navigation privée ou après la suppression des cookies. Les deux ont arrêté quand l'affaire a été rendue publique.</li>
+  <li><strong>Ne pas respecter « Tout refuser ».</strong> En 2025, la France a infligé à Shein une amende de <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>150 millions d'euros</a> : le site déposait des cookies avant de demander, et aussi après un refus.</li>
+  <li><strong>Rendre le refus difficile.</strong> Le même jour, Google a reçu une amende de <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>325 millions d'euros</a>, entre autres parce qu'à la création d'un compte, il était plus difficile de refuser les cookies publicitaires que de les accepter.</li>
+  <li><strong>Partager des données de santé.</strong> Le site de thérapie BetterHelp a payé <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>7,8 millions de dollars</a> aux États-Unis pour avoir transmis à Facebook, Snapchat et d'autres des adresses e-mail et des réponses à un questionnaire de santé mentale.</li>
+</ul>
+
+<h2>Comment l'éviter en dix minutes</h2>
+<ol class='steps'>
+  <li><strong>Installe un bloqueur.</strong> <a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a> (Firefox) et <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a> (de l'organisation EFF) sont gratuits et à code source ouvert. Pour Chrome et Edge, il existe uBlock Origin Lite.</li>
+  <li><strong>Règle ton navigateur.</strong> Dans Firefox, écris <code dir='ltr'>about:preferences#privacy</code> dans la barre d'adresse et choisis « Stricte ». Dans Chrome, écris <code dir='ltr'>chrome://settings/cookies</code> et bloque les cookies tiers. Safari les bloque déjà.</li>
+  <li><strong>Refuse les cookies.</strong> Si le bouton de refus n'apparaît pas, il se trouve souvent dans « Paramétrer » ou « Plus d'options ».</li>
+  <li><strong>Coupe le pistage sur ton téléphone.</strong> Sur iPhone, choisis <a href='https://support.apple.com/fr-fr/102420' rel='noopener'>« Demander à l'app de ne pas suivre mes activités »</a>. Sur Android, cherche « annonces » dans les paramètres et supprime l'identifiant publicitaire.</li>
+  <li><strong>Désactive les images automatiques</strong> dans ton logiciel de messagerie.</li>
+  <li><strong>Utilise un e-mail et un mot de passe</strong> plutôt que « Se connecter avec Google » ou « avec Facebook ».</li>
+</ol>
+<h3>Vérifie le résultat</h3>
+<p>L'organisation EFF propose un test gratuit, <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>. Il te dit si ton navigateur bloque les traqueurs et si ton empreinte est unique.</p>
+
+<h2>Ce qui ne te protège pas</h2>
+<ul>
+  <li><strong>La navigation privée.</strong> Elle efface l'historique de ton ordinateur à la fermeture, mais les sites te voient toujours.</li>
+  <li><strong>Un VPN, à lui seul.</strong> Il cache ton adresse IP, mais ni les cookies ni l'empreinte. Et l'entreprise du VPN voit désormais à quels sites tu te connectes.</li>
+  <li><strong>Supprimer les cookies de temps en temps.</strong> Cela aide, mais ils reviennent à la visite suivante.</li>
+</ul>
+<p>Aucune mesure n'est parfaite. La seule lecture que personne ne peut suivre est celle qui ne passe pas par internet. C'est l'idée d'<a href='/fr/'>Offlined</a>, une application gratuite pour Windows avec Wikipédia, des <a href='/fr/cartes-hors-ligne/'>cartes</a> et une <a href='/fr/ia-locale-sans-internet/'>intelligence artificielle</a> sur ton propre ordinateur.</p>
+<p>À lire aussi : <a href='/fr/ce-que-google-sait-de-moi/'>Ce que Google sait de toi</a> et <a href='/fr/combien-les-entreprises-gagnent-avec-tes-donnees/'>Combien les entreprises gagnent avec tes données</a>.</p>
+{{faq}}
+
+<h2>Questions fréquentes</h2>
+<details><summary>La navigation privée empêche-t-elle le pistage ?</summary><p>Non. Elle évite que ton historique reste sur ton ordinateur. Les sites, ton fournisseur d'accès et beaucoup de traqueurs voient toujours ta visite.</p></details>
+<details><summary>Que se passe-t-il si j'accepte tous les cookies ?</summary><p>Le site fonctionne de la même façon, mais tu laisses aussi d'autres entreprises te suivre d'une page à l'autre pour te montrer de la publicité. Tu peux les refuser et continuer à naviguer normalement sur la plupart des sites.</p></details>
+<details><summary>Est-il légal de pister les internautes ?</summary><p>Dans l'Union européenne, les cookies qui ne sont pas nécessaires exigent ton accord préalable, et les refuser doit être aussi facile que les accepter. Ailleurs, les règles varient.</p></details>
+<details><summary>Qu'est-ce que l'empreinte du navigateur ?</summary><p>C'est une façon de te reconnaître grâce aux détails de ton appareil, comme l'écran, la langue ou les polices. Elle n'a pas besoin de cookies : elle est donc plus difficile à éviter.</p></details>
+{{/faq}}
+<div class='box'>
+<p style='margin:0'><strong>Et cette page ?</strong> Elle n'utilise ni cookies, ni pixels, ni outil d'analyse, ni code d'autres entreprises. Tu peux le vérifier avec les bloqueurs cités plus haut : ils ne trouveront rien. Seul GitHub, qui l'héberge, reçoit ton adresse IP pour pouvoir te l'envoyer.</p>
+</div>
+
+<h2>Sources</h2>
+<ul class='note'>
+  <li>Études : <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>, <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>« Leaky Forms »</a> (2022), <a href='https://localmess.github.io/' rel='noopener'>« Local Mess »</a> (2025) et <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>université de Princeton</a> (2017).</li>
+  <li>Sanctions : CNIL en France (<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> et <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>) et FTC aux États-Unis (<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>).</li>
+  <li>Comment te protéger : <a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> et <a href='https://support.apple.com/fr-fr/102420' rel='noopener'>Apple</a>.</li>
+</ul>
+<p class='note'>Vérifié le 26 décembre 2026. Les menus peuvent changer. Offlined n'est affilié à aucune de ces entreprises ou organisations.</p>

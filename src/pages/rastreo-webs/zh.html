@@ -1,0 +1,79 @@
+---
+slug: how-websites-track-you
+title: 网站如何跟踪你（以及如何避免）· Offlined
+description: 每四个网页中就有三个带有跟踪器。什么是 Cookie、像素和浏览器指纹，有哪些真实案例，以及如何用十分钟挡住大部分跟踪。
+nav: 网站如何跟踪你
+---
+<h1>网站如何跟踪你</h1>
+
+<p class='lead'>当你打开一个网页时，看到你的不只是它的主人。每四个网页中就有三个带有至少一个来自其他公司的跟踪器。下面介绍它们如何运作、几个以罚款告终的案例，以及如何用十分钟挡住大部分跟踪器。</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>简单来说</h2>
+<ul>
+  <li>跟踪器是其他公司的一段代码，用来记录<strong>你访问了哪些网页</strong>。</li>
+  <li>由于它同时存在于许多网站，它可以<strong>把你的访问联系起来</strong>，推测出你是谁。</li>
+  <li>无痕模式<strong>挡不住它</strong>。好的拦截工具几乎总是可以。</li>
+</ul>
+</div>
+
+<h2>最常见的手段</h2>
+<ul>
+  <li><strong>第三方 Cookie。</strong>某家公司在你的浏览器里保存一个编号，并在它所在的每个网站上再次读取，从而知道你是同一个人。</li>
+  <li><strong>像素。</strong>一段看不见的代码会把你的行为告诉另一家公司：你看了什么商品、买了什么。Facebook 和 Google 的像素最为人所知。</li>
+  <li><strong>浏览器指纹。</strong>屏幕尺寸、语言、字体和其他细节组合在一起，可能是独一无二的。它不在你的电脑上保存任何东西，所以清除 Cookie 没有用。</li>
+  <li><strong>带标记的链接。</strong>某些网址末尾的长串文字，例如“fbclid”或“gclid”，说明你来自哪个广告或社交网络。</li>
+  <li><strong>“使用……登录”按钮。</strong>它们很方便，但 Google 或 Facebook 会知道你在哪些网站上使用。</li>
+  <li><strong>邮件里的隐藏图片。</strong>它们会告诉发件人你已打开邮件，以及打开的时间。</li>
+  <li><strong>录制访问过程。</strong>有些网站会记录你如何移动鼠标、输入了什么，之后像看视频一样回放。2017 年的一项研究在 <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 个热门网站</a>上发现了这种系统。</li>
+</ul>
+<p>有跟踪器并不总是意味着恶意：许多网站只是想统计访问量。问题在于，数据最终落到少数几家无处不在的公司手里。“四分之三”这个数字来自 <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>2025 年 Web Almanac</a>。</p>
+
+<h2>不太光彩的做法</h2>
+<ul>
+  <li><strong>在你提交之前就收集你的邮箱。</strong>2022 年的一项研究分析了 10 万个网站。从欧洲访问时，在<a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>其中 1844 个网站</a>上，填进表单的邮箱在点击“提交”之前就已传给跟踪公司，而且未经许可。</li>
+  <li><strong>绕过无痕模式。</strong>2025 年，研究人员发现，网站上的 Meta 和 Yandex 代码会在 Android 手机上<a href='https://localmess.github.io/' rel='noopener'>与它们自己的应用通信</a>。这样，即使你使用无痕模式或清除了 Cookie，它们也能把你的访问与你的账号联系起来。事情公开后，两家公司都停止了这种做法。</li>
+  <li><strong>不尊重“全部拒绝”。</strong>2025 年，法国对 Shein 罚款 <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>1.5 亿欧元</a>：它在询问之前就放置 Cookie，在用户拒绝之后也照样放置。</li>
+  <li><strong>让拒绝变得困难。</strong>同一天，法国对 Google 罚款 <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>3.25 亿欧元</a>，原因之一是在创建账号时，拒绝广告 Cookie 比接受更麻烦。</li>
+  <li><strong>分享健康数据。</strong>心理咨询网站 BetterHelp 因把用户邮箱和心理健康问卷的回答提供给 Facebook、Snapchat 等公司，在美国支付了 <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>780 万美元</a>。</li>
+</ul>
+
+<h2>如何用十分钟避免跟踪</h2>
+<ol class='steps'>
+  <li><strong>安装拦截工具。</strong><a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a>（Firefox）和 <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a>（由 EFF 组织开发）都是免费的开源软件。Chrome 和 Edge 可以使用 uBlock Origin Lite。</li>
+  <li><strong>调整浏览器。</strong>在 Firefox 的地址栏输入 <code dir='ltr'>about:preferences#privacy</code>，然后选择“严格”。在 Chrome 中输入 <code dir='ltr'>chrome://settings/cookies</code>，并阻止第三方 Cookie。Safari 已默认阻止。</li>
+  <li><strong>拒绝 Cookie。</strong>如果看不到拒绝按钮，它通常在“设置”或“更多选项”里。</li>
+  <li><strong>在手机上切断跟踪。</strong>在 iPhone 上，选择<a href='https://support.apple.com/zh-cn/102420' rel='noopener'>“要求 App 不跟踪”</a>。在 Android 上，在设置中搜索“广告”，然后删除广告 ID。</li>
+  <li>在邮件程序中<strong>关闭图片自动加载</strong>。</li>
+  <li><strong>使用邮箱和密码登录</strong>，而不是用 Google 或 Facebook 登录。</li>
+</ol>
+<h3>检查效果</h3>
+<p>EFF 组织提供免费测试 <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>，它会告诉你浏览器是否拦截跟踪器，以及你的指纹是否独一无二。</p>
+
+<h2>哪些做法保护不了你</h2>
+<ul>
+  <li><strong>无痕模式。</strong>关闭时它会清除你电脑上的历史记录，但网站仍然看得到你。</li>
+  <li><strong>只用 VPN。</strong>它隐藏你的 IP 地址，但不隐藏 Cookie 和指纹。而且 VPN 公司能看到你连接了哪些网站。</li>
+  <li><strong>偶尔清除 Cookie。</strong>有帮助，但下次访问时它们又会回来。</li>
+</ul>
+<p>没有完美的办法。唯一没人能跟踪的阅读，是不经过互联网的阅读。这正是 <a href='/zh/'>Offlined</a> 的理念：一款免费的 Windows 应用，把维基百科、<a href='/zh/offline-maps/'>地图</a>和<a href='/zh/offline-ai/'>人工智能</a>放在你自己的电脑上。</p>
+<p>继续阅读：<a href='/zh/what-google-knows-about-me/'>Google 知道你的哪些信息</a> 和 <a href='/zh/how-much-money-companies-make-from-your-data/'>企业靠你的数据赚多少钱</a>。</p>
+{{faq}}
+
+<h2>常见问题</h2>
+<details><summary>无痕模式能防止被跟踪吗？</summary><p>不能。它只是不在你的电脑上保存历史记录。网站、你的网络服务商和许多跟踪器仍然看得到你的访问。</p></details>
+<details><summary>如果我接受所有 Cookie 会怎样？</summary><p>网站照常运行，但你也允许其他公司在不同网页之间跟踪你，以便向你展示广告。你可以拒绝，并在大多数网站上照常浏览。</p></details>
+<details><summary>跟踪用户合法吗？</summary><p>在欧盟，非必要的 Cookie 需要事先征得你的同意，而且拒绝必须和接受一样容易。其他国家的规定各不相同。</p></details>
+<details><summary>什么是浏览器指纹？</summary><p>它是一种通过设备细节（如屏幕、语言或字体）来识别你的方法。它不需要 Cookie，因此更难避免。</p></details>
+{{/faq}}
+<div class='box'>
+<p style='margin:0'><strong>那这个页面呢？</strong>它不使用 Cookie、像素、访问统计，也没有其他公司的代码。你可以用上面任何一款拦截工具来检查：它们什么也找不到。只有托管本页面的 GitHub 会收到你的 IP 地址，以便把页面发送给你。</p>
+</div>
+
+<h2>来源</h2>
+<ul class='note'>
+  <li>研究：<a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>2025 年 Web Almanac</a>、<a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>Leaky Forms</a>（2022 年）、<a href='https://localmess.github.io/' rel='noopener'>Local Mess</a>（2025 年）和<a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>普林斯顿大学</a>（2017 年）。</li>
+  <li>处罚：法国 CNIL（<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> 和 <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>）以及美国 FTC（<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>）。</li>
+  <li>如何保护自己：<a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> 和 <a href='https://support.apple.com/zh-cn/102420' rel='noopener'>Apple</a>。</li>
+</ul>
+<p class='note'>核查日期：2026 年 12 月 26 日。菜单可能会变化。Offlined 与上述任何公司或组织均无关联。</p>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Как сайты следят за вами (и как этого избежать) · Offlined</title>
+<meta name='description' content='На трёх страницах из четырёх есть трекер. Что такое cookie, пиксели и цифровой отпечаток браузера, реальные случаи и как избавиться от слежки за десять минут.'/>
+<link rel='canonical' href='https://www.offlined.org/ru/how-websites-track-you/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/como-te-rastrean-las-webs/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/how-websites-track-you/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/comment-les-sites-web-te-suivent/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/como-os-sites-te-seguem/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/wie-websites-dich-verfolgen/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/come-i-siti-web-ti-tracciano/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/how-websites-track-you/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/how-websites-track-you/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/how-websites-track-you/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/how-websites-track-you/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/how-websites-track-you/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/ru/how-websites-track-you/'/>
+<meta property='og:title' content='Как сайты следят за вами (и как этого избежать) · Offlined'/>
+<meta property='og:description' content='На трёх страницах из четырёх есть трекер. Что такое cookie, пиксели и цифровой отпечаток браузера, реальные случаи и как избавиться от слежки за десять минут.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Как сайты следят за вами", "description": "На трёх страницах из четырёх есть трекер. Что такое cookie, пиксели и цифровой отпечаток браузера, реальные случаи и как избавиться от слежки за десять минут.", "inLanguage": "ru", "url": "https://www.offlined.org/ru/how-websites-track-you/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/ru/"}, {"@type": "ListItem", "position": 2, "name": "Как сайты следят за вами", "item": "https://www.offlined.org/ru/how-websites-track-you/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Защищает ли режим инкогнито от слежки?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Нет. Он не даёт истории сохраниться на вашем компьютере. Сайты, интернет-провайдер и многие трекеры по-прежнему видят ваше посещение.</p>"}}, {"@type": "Question", "name": "Что будет, если принять все cookie?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Сайт работает так же, но вы разрешаете и другим компаниям следить за вами на разных страницах, чтобы показывать рекламу. Можно отказаться и спокойно пользоваться большинством сайтов.</p>"}}, {"@type": "Question", "name": "Законно ли следить за пользователями?", "acceptedAnswer": {"@type": "Answer", "text": "<p>В Европейском союзе на необязательные cookie нужно ваше предварительное согласие, а отказаться должно быть так же легко, как согласиться. В других странах правила отличаются.</p>"}}, {"@type": "Question", "name": "Что такое цифровой отпечаток браузера?", "acceptedAnswer": {"@type": "Answer", "text": "<p>Это способ узнать вас по деталям устройства: экрану, языку, шрифтам. Cookie для него не нужны, поэтому избежать его труднее.</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','ru')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/ru/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Скачать Offlined</a>
+  <details class='langs'><summary>RU ▾</summary><ul><li><a href='/es/como-te-rastrean-las-webs/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/how-websites-track-you/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/comment-les-sites-web-te-suivent/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/como-os-sites-te-seguem/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/wie-websites-dich-verfolgen/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/come-i-siti-web-ti-tracciano/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/how-websites-track-you/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/how-websites-track-you/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/how-websites-track-you/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/how-websites-track-you/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/ru/'>Offlined</a> / Руководства</nav>
+<h1>Как сайты следят за вами</h1>
+
+<p class='lead'>Когда вы открываете страницу, вас видит не только её владелец. На трёх из четырёх есть хотя бы один трекер другой компании. Вот как они работают, какие случаи закончились штрафом и как избавиться от большинства трекеров за десять минут.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>Коротко</h2>
+<ul>
+  <li>Трекер — это фрагмент кода другой компании, который отмечает, <strong>какие страницы вы посещаете</strong>.</li>
+  <li>Он стоит сразу на многих сайтах, поэтому может <strong>связать ваши посещения</strong> и составить представление о вас.</li>
+  <li>Режим инкогнито <strong>от этого не спасает</strong>. Хороший блокировщик — почти всегда.</li>
+</ul>
+</div>
+
+<h2>Самые распространённые способы</h2>
+<ul>
+  <li><strong>Сторонние cookie.</strong> Компания сохраняет номер в вашем браузере и считывает его на каждом сайте, где присутствует. Так она узнаёт, что вы — тот же человек.</li>
+  <li><strong>Пиксели.</strong> Невидимый код сообщает другой компании, что вы делаете: какой товар смотрите, что покупаете. Самые известные — у Facebook и Google.</li>
+  <li><strong>Цифровой отпечаток браузера.</strong> Размер экрана, язык, шрифты и другие детали складываются в сочетание, которое может быть уникальным. На компьютере ничего не сохраняется, поэтому удалять cookie бесполезно.</li>
+  <li><strong>Помеченные ссылки.</strong> Длинный хвост некоторых адресов, например «fbclid» или «gclid», показывает, с какого объявления или из какой соцсети вы пришли.</li>
+  <li><strong>Кнопки «Войти через…».</strong> Это удобно, но Google или Facebook знают, на каких сайтах вы ими пользуетесь.</li>
+  <li><strong>Скрытые картинки в письмах.</strong> Они сообщают отправителю, что вы открыли письмо и когда.</li>
+  <li><strong>Запись посещения.</strong> Некоторые сайты записывают движения мыши и то, что вы печатаете, чтобы потом просмотреть это как видео. В 2017 году исследователи нашли такую систему на <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 популярных сайтах</a>.</li>
+</ul>
+<p>Трекер не всегда означает злой умысел: многие сайты просто хотят считать посещения. Проблема в том, что данные оказываются у нескольких компаний, которые присутствуют везде. Цифра «три из четырёх» взята из <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>.</p>
+
+<h2>Не самые честные приёмы</h2>
+<ul>
+  <li><strong>Забрать вашу почту до отправки.</strong> В 2022 году исследователи проверили 100 000 сайтов. На <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>1844 из них</a> при заходе из Европы адрес, введённый в форму, уходил компаниям-трекерам ещё до нажатия «Отправить» и без разрешения.</li>
+  <li><strong>Обойти режим инкогнито.</strong> В 2025 году исследователи обнаружили, что код Meta и Яндекса на сайтах <a href='https://localmess.github.io/' rel='noopener'>обменивался данными с их приложениями</a> на телефонах Android. Так посещения можно было связать с вашим аккаунтом, даже в режиме инкогнито или после удаления cookie. Обе компании прекратили это, когда история стала публичной.</li>
+  <li><strong>Не соблюдать «Отклонить все».</strong> В 2025 году Франция оштрафовала Shein на <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>150 миллионов евро</a>: сайт ставил cookie до вопроса, а также после отказа.</li>
+  <li><strong>Усложнить отказ.</strong> В тот же день Google получил штраф в <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>325 миллионов евро</a>, в частности потому, что при создании аккаунта отказаться от рекламных cookie было труднее, чем согласиться.</li>
+  <li><strong>Делиться данными о здоровье.</strong> Сайт психотерапии BetterHelp заплатил в США <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>7,8 миллиона долларов</a> за передачу Facebook, Snapchat и другим компаниям адресов почты и ответов на анкету о психическом здоровье.</li>
+</ul>
+
+<h2>Как избавиться от слежки за десять минут</h2>
+<ol class='steps'>
+  <li><strong>Установите блокировщик.</strong> <a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a> (Firefox) и <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a> (от организации EFF) бесплатны, их код открыт. Для Chrome и Edge есть uBlock Origin Lite.</li>
+  <li><strong>Настройте браузер.</strong> В Firefox введите <code dir='ltr'>about:preferences#privacy</code> в адресной строке и выберите «Строгая». В Chrome введите <code dir='ltr'>chrome://settings/cookies</code> и заблокируйте сторонние cookie. Safari уже блокирует их.</li>
+  <li><strong>Отклоняйте cookie.</strong> Если кнопки отказа не видно, обычно она спрятана в «Настройках» или «Других параметрах».</li>
+  <li><strong>Отключите слежку на телефоне.</strong> На iPhone <a href='https://support.apple.com/ru-ru/102420' rel='noopener'>попросите приложение не отслеживать действия</a>. На Android найдите в настройках «реклама» и удалите рекламный идентификатор.</li>
+  <li><strong>Отключите автоматическую загрузку картинок</strong> в почтовой программе.</li>
+  <li><strong>Входите по почте и паролю</strong>, а не через Google или Facebook.</li>
+</ol>
+<h3>Проверьте результат</h3>
+<p>У организации EFF есть бесплатный тест <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>. Он покажет, блокирует ли ваш браузер трекеры и уникален ли его отпечаток.</p>
+
+<h2>Что вас не защитит</h2>
+<ul>
+  <li><strong>Режим инкогнито.</strong> При закрытии он стирает историю на вашем компьютере, но сайты по-прежнему вас видят.</li>
+  <li><strong>VPN сам по себе.</strong> Он скрывает IP-адрес, но не cookie и не отпечаток. А видеть, к каким сайтам вы подключаетесь, теперь может компания-владелец VPN.</li>
+  <li><strong>Удаление cookie время от времени.</strong> Это помогает, но при следующем посещении они вернутся.</li>
+</ul>
+<p>Идеальной защиты нет. Никто не сможет проследить только за тем чтением, которое не идёт через интернет. На этой идее построен <a href='/ru/'>Offlined</a> — бесплатное приложение для Windows с Википедией, <a href='/ru/offline-maps/'>картами</a> и <a href='/ru/offline-ai/'>искусственным интеллектом</a> на вашем компьютере.</p>
+<p>Читайте также: <a href='/ru/what-google-knows-about-me/'>Что Google знает о вас</a> и <a href='/ru/how-much-money-companies-make-from-your-data/'>Сколько компании зарабатывают на ваших данных</a>.</p>
+
+
+<h2>Частые вопросы</h2>
+<details><summary>Защищает ли режим инкогнито от слежки?</summary><p>Нет. Он не даёт истории сохраниться на вашем компьютере. Сайты, интернет-провайдер и многие трекеры по-прежнему видят ваше посещение.</p></details>
+<details><summary>Что будет, если принять все cookie?</summary><p>Сайт работает так же, но вы разрешаете и другим компаниям следить за вами на разных страницах, чтобы показывать рекламу. Можно отказаться и спокойно пользоваться большинством сайтов.</p></details>
+<details><summary>Законно ли следить за пользователями?</summary><p>В Европейском союзе на необязательные cookie нужно ваше предварительное согласие, а отказаться должно быть так же легко, как согласиться. В других странах правила отличаются.</p></details>
+<details><summary>Что такое цифровой отпечаток браузера?</summary><p>Это способ узнать вас по деталям устройства: экрану, языку, шрифтам. Cookie для него не нужны, поэтому избежать его труднее.</p></details>
+
+<div class='box'>
+<p style='margin:0'><strong>А эта страница?</strong> На ней нет cookie, пикселей, аналитики и кода других компаний. Проверьте любым из блокировщиков выше: они ничего не найдут. Только GitHub, где она размещена, получает ваш IP-адрес, чтобы отправить её вам.</p>
+</div>
+
+<h2>Источники</h2>
+<ul class='note'>
+  <li>Исследования: <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>, <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>Leaky Forms</a> (2022), <a href='https://localmess.github.io/' rel='noopener'>Local Mess</a> (2025) и <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>Принстонский университет</a> (2017).</li>
+  <li>Санкции: CNIL во Франции (<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> и <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>) и FTC в США (<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>).</li>
+  <li>Как защититься: <a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> и <a href='https://support.apple.com/ru-ru/102420' rel='noopener'>Apple</a>.</li>
+</ul>
+<p class='note'>Проверено 26 декабря 2026 года. Меню могут измениться. Offlined не связан ни с одной из этих компаний и организаций.</p>
+
+<nav class='more box'><h2 style='margin-top:0'>Другие руководства</h2><ul><li><a href='/ru/offline-wikipedia/'>Википедия офлайн</a></li><li><a href='/ru/offline-ai/'>Локальный ИИ без интернета</a></li><li><a href='/ru/offline-maps/'>Офлайн-карты</a></li><li><a href='/ru/safe-computer-for-kids/'>Безопасный компьютер для детей</a></li><li><a href='/ru/emergency-digital-kit/'>Цифровой тревожный чемоданчик</a></li><li><a href='/ru/fly-over-the-world-in-3d/'>Полёт над миром в 3D</a></li><li><a href='/ru/wikipedia-on-a-usb-drive/'>Википедия на флешке</a></li><li><a href='/ru/offline-chatgpt-alternatives/'>Альтернативы ChatGPT без интернета</a></li><li><a href='/ru/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix, Internet-in-a-Box или Offlined</a></li><li><a href='/ru/which-ai-model-fits-my-pc/'>Какой ИИ пойдёт на моём ПК?</a></li><li><a href='/ru/wikipedia-size-by-language/'>Сколько весит Википедия?</a></li><li><a href='/ru/what-google-knows-about-me/'>Что Google знает о вас</a></li><li><a href='/ru/how-much-money-companies-make-from-your-data/'>Сколько зарабатывают на ваших данных</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/ru/'>Вернуться в Offlined</a> · <a href='/ru/news/'>Новости</a> · <a href='/feed.xml'>RSS</a> · <a href='/ru/press/'>Пресса</a> · <a href='/ru/ecosystem/'>Экосистема</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined не связан с Фондом Викимедиа или Kiwix.</p>
+</footer>
+</body>
+</html>

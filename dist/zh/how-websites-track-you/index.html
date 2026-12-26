@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang='zh'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>网站如何跟踪你（以及如何避免）· Offlined</title>
+<meta name='description' content='每四个网页中就有三个带有跟踪器。什么是 Cookie、像素和浏览器指纹，有哪些真实案例，以及如何用十分钟挡住大部分跟踪。'/>
+<link rel='canonical' href='https://www.offlined.org/zh/how-websites-track-you/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/como-te-rastrean-las-webs/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/how-websites-track-you/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/comment-les-sites-web-te-suivent/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/como-os-sites-te-seguem/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/wie-websites-dich-verfolgen/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/come-i-siti-web-ti-tracciano/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/how-websites-track-you/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/how-websites-track-you/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/how-websites-track-you/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/how-websites-track-you/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/how-websites-track-you/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='article'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/zh/how-websites-track-you/'/>
+<meta property='og:title' content='网站如何跟踪你（以及如何避免）· Offlined'/>
+<meta property='og:description' content='每四个网页中就有三个带有跟踪器。什么是 Cookie、像素和浏览器指纹，有哪些真实案例，以及如何用十分钟挡住大部分跟踪。'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/><link rel='stylesheet' href='/fonts/zh.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "网站如何跟踪你", "description": "每四个网页中就有三个带有跟踪器。什么是 Cookie、像素和浏览器指纹，有哪些真实案例，以及如何用十分钟挡住大部分跟踪。", "inLanguage": "zh", "url": "https://www.offlined.org/zh/how-websites-track-you/", "image": "https://www.offlined.org/img/offlined_og_v4.jpg", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "Offlined", "url": "https://www.offlined.org/"}, "publisher": {"@id": "https://www.offlined.org/#org"}, "about": {"@id": "https://www.offlined.org/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/zh/"}, {"@type": "ListItem", "position": 2, "name": "网站如何跟踪你", "item": "https://www.offlined.org/zh/how-websites-track-you/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "无痕模式能防止被跟踪吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>不能。它只是不在你的电脑上保存历史记录。网站、你的网络服务商和许多跟踪器仍然看得到你的访问。</p>"}}, {"@type": "Question", "name": "如果我接受所有 Cookie 会怎样？", "acceptedAnswer": {"@type": "Answer", "text": "<p>网站照常运行，但你也允许其他公司在不同网页之间跟踪你，以便向你展示广告。你可以拒绝，并在大多数网站上照常浏览。</p>"}}, {"@type": "Question", "name": "跟踪用户合法吗？", "acceptedAnswer": {"@type": "Answer", "text": "<p>在欧盟，非必要的 Cookie 需要事先征得你的同意，而且拒绝必须和接受一样容易。其他国家的规定各不相同。</p>"}}, {"@type": "Question", "name": "什么是浏览器指纹？", "acceptedAnswer": {"@type": "Answer", "text": "<p>它是一种通过设备细节（如屏幕、语言或字体）来识别你的方法。它不需要 Cookie，因此更难避免。</p>"}}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','zh')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/zh/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>下载 Offlined</a>
+  <details class='langs'><summary>ZH ▾</summary><ul><li><a href='/es/como-te-rastrean-las-webs/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/how-websites-track-you/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/comment-les-sites-web-te-suivent/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/como-os-sites-te-seguem/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/wie-websites-dich-verfolgen/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/come-i-siti-web-ti-tracciano/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/how-websites-track-you/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/how-websites-track-you/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/how-websites-track-you/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/how-websites-track-you/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/zh/'>Offlined</a> / 指南</nav>
+<h1>网站如何跟踪你</h1>
+
+<p class='lead'>当你打开一个网页时，看到你的不只是它的主人。每四个网页中就有三个带有至少一个来自其他公司的跟踪器。下面介绍它们如何运作、几个以罚款告终的案例，以及如何用十分钟挡住大部分跟踪器。</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>简单来说</h2>
+<ul>
+  <li>跟踪器是其他公司的一段代码，用来记录<strong>你访问了哪些网页</strong>。</li>
+  <li>由于它同时存在于许多网站，它可以<strong>把你的访问联系起来</strong>，推测出你是谁。</li>
+  <li>无痕模式<strong>挡不住它</strong>。好的拦截工具几乎总是可以。</li>
+</ul>
+</div>
+
+<h2>最常见的手段</h2>
+<ul>
+  <li><strong>第三方 Cookie。</strong>某家公司在你的浏览器里保存一个编号，并在它所在的每个网站上再次读取，从而知道你是同一个人。</li>
+  <li><strong>像素。</strong>一段看不见的代码会把你的行为告诉另一家公司：你看了什么商品、买了什么。Facebook 和 Google 的像素最为人所知。</li>
+  <li><strong>浏览器指纹。</strong>屏幕尺寸、语言、字体和其他细节组合在一起，可能是独一无二的。它不在你的电脑上保存任何东西，所以清除 Cookie 没有用。</li>
+  <li><strong>带标记的链接。</strong>某些网址末尾的长串文字，例如“fbclid”或“gclid”，说明你来自哪个广告或社交网络。</li>
+  <li><strong>“使用……登录”按钮。</strong>它们很方便，但 Google 或 Facebook 会知道你在哪些网站上使用。</li>
+  <li><strong>邮件里的隐藏图片。</strong>它们会告诉发件人你已打开邮件，以及打开的时间。</li>
+  <li><strong>录制访问过程。</strong>有些网站会记录你如何移动鼠标、输入了什么，之后像看视频一样回放。2017 年的一项研究在 <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 个热门网站</a>上发现了这种系统。</li>
+</ul>
+<p>有跟踪器并不总是意味着恶意：许多网站只是想统计访问量。问题在于，数据最终落到少数几家无处不在的公司手里。“四分之三”这个数字来自 <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>2025 年 Web Almanac</a>。</p>
+
+<h2>不太光彩的做法</h2>
+<ul>
+  <li><strong>在你提交之前就收集你的邮箱。</strong>2022 年的一项研究分析了 10 万个网站。从欧洲访问时，在<a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>其中 1844 个网站</a>上，填进表单的邮箱在点击“提交”之前就已传给跟踪公司，而且未经许可。</li>
+  <li><strong>绕过无痕模式。</strong>2025 年，研究人员发现，网站上的 Meta 和 Yandex 代码会在 Android 手机上<a href='https://localmess.github.io/' rel='noopener'>与它们自己的应用通信</a>。这样，即使你使用无痕模式或清除了 Cookie，它们也能把你的访问与你的账号联系起来。事情公开后，两家公司都停止了这种做法。</li>
+  <li><strong>不尊重“全部拒绝”。</strong>2025 年，法国对 Shein 罚款 <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>1.5 亿欧元</a>：它在询问之前就放置 Cookie，在用户拒绝之后也照样放置。</li>
+  <li><strong>让拒绝变得困难。</strong>同一天，法国对 Google 罚款 <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>3.25 亿欧元</a>，原因之一是在创建账号时，拒绝广告 Cookie 比接受更麻烦。</li>
+  <li><strong>分享健康数据。</strong>心理咨询网站 BetterHelp 因把用户邮箱和心理健康问卷的回答提供给 Facebook、Snapchat 等公司，在美国支付了 <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>780 万美元</a>。</li>
+</ul>
+
+<h2>如何用十分钟避免跟踪</h2>
+<ol class='steps'>
+  <li><strong>安装拦截工具。</strong><a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a>（Firefox）和 <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a>（由 EFF 组织开发）都是免费的开源软件。Chrome 和 Edge 可以使用 uBlock Origin Lite。</li>
+  <li><strong>调整浏览器。</strong>在 Firefox 的地址栏输入 <code dir='ltr'>about:preferences#privacy</code>，然后选择“严格”。在 Chrome 中输入 <code dir='ltr'>chrome://settings/cookies</code>，并阻止第三方 Cookie。Safari 已默认阻止。</li>
+  <li><strong>拒绝 Cookie。</strong>如果看不到拒绝按钮，它通常在“设置”或“更多选项”里。</li>
+  <li><strong>在手机上切断跟踪。</strong>在 iPhone 上，选择<a href='https://support.apple.com/zh-cn/102420' rel='noopener'>“要求 App 不跟踪”</a>。在 Android 上，在设置中搜索“广告”，然后删除广告 ID。</li>
+  <li>在邮件程序中<strong>关闭图片自动加载</strong>。</li>
+  <li><strong>使用邮箱和密码登录</strong>，而不是用 Google 或 Facebook 登录。</li>
+</ol>
+<h3>检查效果</h3>
+<p>EFF 组织提供免费测试 <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>，它会告诉你浏览器是否拦截跟踪器，以及你的指纹是否独一无二。</p>
+
+<h2>哪些做法保护不了你</h2>
+<ul>
+  <li><strong>无痕模式。</strong>关闭时它会清除你电脑上的历史记录，但网站仍然看得到你。</li>
+  <li><strong>只用 VPN。</strong>它隐藏你的 IP 地址，但不隐藏 Cookie 和指纹。而且 VPN 公司能看到你连接了哪些网站。</li>
+  <li><strong>偶尔清除 Cookie。</strong>有帮助，但下次访问时它们又会回来。</li>
+</ul>
+<p>没有完美的办法。唯一没人能跟踪的阅读，是不经过互联网的阅读。这正是 <a href='/zh/'>Offlined</a> 的理念：一款免费的 Windows 应用，把维基百科、<a href='/zh/offline-maps/'>地图</a>和<a href='/zh/offline-ai/'>人工智能</a>放在你自己的电脑上。</p>
+<p>继续阅读：<a href='/zh/what-google-knows-about-me/'>Google 知道你的哪些信息</a> 和 <a href='/zh/how-much-money-companies-make-from-your-data/'>企业靠你的数据赚多少钱</a>。</p>
+
+
+<h2>常见问题</h2>
+<details><summary>无痕模式能防止被跟踪吗？</summary><p>不能。它只是不在你的电脑上保存历史记录。网站、你的网络服务商和许多跟踪器仍然看得到你的访问。</p></details>
+<details><summary>如果我接受所有 Cookie 会怎样？</summary><p>网站照常运行，但你也允许其他公司在不同网页之间跟踪你，以便向你展示广告。你可以拒绝，并在大多数网站上照常浏览。</p></details>
+<details><summary>跟踪用户合法吗？</summary><p>在欧盟，非必要的 Cookie 需要事先征得你的同意，而且拒绝必须和接受一样容易。其他国家的规定各不相同。</p></details>
+<details><summary>什么是浏览器指纹？</summary><p>它是一种通过设备细节（如屏幕、语言或字体）来识别你的方法。它不需要 Cookie，因此更难避免。</p></details>
+
+<div class='box'>
+<p style='margin:0'><strong>那这个页面呢？</strong>它不使用 Cookie、像素、访问统计，也没有其他公司的代码。你可以用上面任何一款拦截工具来检查：它们什么也找不到。只有托管本页面的 GitHub 会收到你的 IP 地址，以便把页面发送给你。</p>
+</div>
+
+<h2>来源</h2>
+<ul class='note'>
+  <li>研究：<a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>2025 年 Web Almanac</a>、<a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>Leaky Forms</a>（2022 年）、<a href='https://localmess.github.io/' rel='noopener'>Local Mess</a>（2025 年）和<a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>普林斯顿大学</a>（2017 年）。</li>
+  <li>处罚：法国 CNIL（<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> 和 <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>）以及美国 FTC（<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>）。</li>
+  <li>如何保护自己：<a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> 和 <a href='https://support.apple.com/zh-cn/102420' rel='noopener'>Apple</a>。</li>
+</ul>
+<p class='note'>核查日期：2026 年 12 月 26 日。菜单可能会变化。Offlined 与上述任何公司或组织均无关联。</p>
+
+<nav class='more box'><h2 style='margin-top:0'>更多指南</h2><ul><li><a href='/zh/offline-wikipedia/'>离线维基百科</a></li><li><a href='/zh/offline-ai/'>离线本地 AI</a></li><li><a href='/zh/offline-maps/'>离线地图</a></li><li><a href='/zh/safe-computer-for-kids/'>儿童安全电脑</a></li><li><a href='/zh/emergency-digital-kit/'>应急数字工具包</a></li><li><a href='/zh/fly-over-the-world-in-3d/'>3D 飞越世界</a></li><li><a href='/zh/wikipedia-on-a-usb-drive/'>U 盘里的维基百科</a></li><li><a href='/zh/offline-chatgpt-alternatives/'>离线版 ChatGPT 替代品</a></li><li><a href='/zh/kiwix-vs-internet-in-a-box-vs-offlined/'>Kiwix、Internet-in-a-Box 还是 Offlined</a></li><li><a href='/zh/which-ai-model-fits-my-pc/'>我的电脑能跑哪个 AI？</a></li><li><a href='/zh/wikipedia-size-by-language/'>维基百科有多大？</a></li><li><a href='/zh/what-google-knows-about-me/'>Google 知道你的哪些信息</a></li><li><a href='/zh/how-much-money-companies-make-from-your-data/'>企业靠你的数据赚多少钱</a></li></ul></nav>
+</main>
+<footer>
+  <p><a href='/zh/'>返回 Offlined</a> · <a href='/zh/news/'>更新动态</a> · <a href='/feed.xml'>RSS</a> · <a href='/zh/press/'>媒体</a> · <a href='/zh/ecosystem/'>生态系统</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined 与维基媒体基金会及 Kiwix 无任何关联。</p>
+</footer>
+</body>
+</html>

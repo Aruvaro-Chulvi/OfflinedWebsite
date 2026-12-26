@@ -1,0 +1,79 @@
+---
+slug: how-websites-track-you
+title: Как сайты следят за вами (и как этого избежать) · Offlined
+description: На трёх страницах из четырёх есть трекер. Что такое cookie, пиксели и цифровой отпечаток браузера, реальные случаи и как избавиться от слежки за десять минут.
+nav: Как сайты следят за вами
+---
+<h1>Как сайты следят за вами</h1>
+
+<p class='lead'>Когда вы открываете страницу, вас видит не только её владелец. На трёх из четырёх есть хотя бы один трекер другой компании. Вот как они работают, какие случаи закончились штрафом и как избавиться от большинства трекеров за десять минут.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>Коротко</h2>
+<ul>
+  <li>Трекер — это фрагмент кода другой компании, который отмечает, <strong>какие страницы вы посещаете</strong>.</li>
+  <li>Он стоит сразу на многих сайтах, поэтому может <strong>связать ваши посещения</strong> и составить представление о вас.</li>
+  <li>Режим инкогнито <strong>от этого не спасает</strong>. Хороший блокировщик — почти всегда.</li>
+</ul>
+</div>
+
+<h2>Самые распространённые способы</h2>
+<ul>
+  <li><strong>Сторонние cookie.</strong> Компания сохраняет номер в вашем браузере и считывает его на каждом сайте, где присутствует. Так она узнаёт, что вы — тот же человек.</li>
+  <li><strong>Пиксели.</strong> Невидимый код сообщает другой компании, что вы делаете: какой товар смотрите, что покупаете. Самые известные — у Facebook и Google.</li>
+  <li><strong>Цифровой отпечаток браузера.</strong> Размер экрана, язык, шрифты и другие детали складываются в сочетание, которое может быть уникальным. На компьютере ничего не сохраняется, поэтому удалять cookie бесполезно.</li>
+  <li><strong>Помеченные ссылки.</strong> Длинный хвост некоторых адресов, например «fbclid» или «gclid», показывает, с какого объявления или из какой соцсети вы пришли.</li>
+  <li><strong>Кнопки «Войти через…».</strong> Это удобно, но Google или Facebook знают, на каких сайтах вы ими пользуетесь.</li>
+  <li><strong>Скрытые картинки в письмах.</strong> Они сообщают отправителю, что вы открыли письмо и когда.</li>
+  <li><strong>Запись посещения.</strong> Некоторые сайты записывают движения мыши и то, что вы печатаете, чтобы потом просмотреть это как видео. В 2017 году исследователи нашли такую систему на <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 популярных сайтах</a>.</li>
+</ul>
+<p>Трекер не всегда означает злой умысел: многие сайты просто хотят считать посещения. Проблема в том, что данные оказываются у нескольких компаний, которые присутствуют везде. Цифра «три из четырёх» взята из <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>.</p>
+
+<h2>Не самые честные приёмы</h2>
+<ul>
+  <li><strong>Забрать вашу почту до отправки.</strong> В 2022 году исследователи проверили 100 000 сайтов. На <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>1844 из них</a> при заходе из Европы адрес, введённый в форму, уходил компаниям-трекерам ещё до нажатия «Отправить» и без разрешения.</li>
+  <li><strong>Обойти режим инкогнито.</strong> В 2025 году исследователи обнаружили, что код Meta и Яндекса на сайтах <a href='https://localmess.github.io/' rel='noopener'>обменивался данными с их приложениями</a> на телефонах Android. Так посещения можно было связать с вашим аккаунтом, даже в режиме инкогнито или после удаления cookie. Обе компании прекратили это, когда история стала публичной.</li>
+  <li><strong>Не соблюдать «Отклонить все».</strong> В 2025 году Франция оштрафовала Shein на <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>150 миллионов евро</a>: сайт ставил cookie до вопроса, а также после отказа.</li>
+  <li><strong>Усложнить отказ.</strong> В тот же день Google получил штраф в <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>325 миллионов евро</a>, в частности потому, что при создании аккаунта отказаться от рекламных cookie было труднее, чем согласиться.</li>
+  <li><strong>Делиться данными о здоровье.</strong> Сайт психотерапии BetterHelp заплатил в США <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>7,8 миллиона долларов</a> за передачу Facebook, Snapchat и другим компаниям адресов почты и ответов на анкету о психическом здоровье.</li>
+</ul>
+
+<h2>Как избавиться от слежки за десять минут</h2>
+<ol class='steps'>
+  <li><strong>Установите блокировщик.</strong> <a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a> (Firefox) и <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a> (от организации EFF) бесплатны, их код открыт. Для Chrome и Edge есть uBlock Origin Lite.</li>
+  <li><strong>Настройте браузер.</strong> В Firefox введите <code dir='ltr'>about:preferences#privacy</code> в адресной строке и выберите «Строгая». В Chrome введите <code dir='ltr'>chrome://settings/cookies</code> и заблокируйте сторонние cookie. Safari уже блокирует их.</li>
+  <li><strong>Отклоняйте cookie.</strong> Если кнопки отказа не видно, обычно она спрятана в «Настройках» или «Других параметрах».</li>
+  <li><strong>Отключите слежку на телефоне.</strong> На iPhone <a href='https://support.apple.com/ru-ru/102420' rel='noopener'>попросите приложение не отслеживать действия</a>. На Android найдите в настройках «реклама» и удалите рекламный идентификатор.</li>
+  <li><strong>Отключите автоматическую загрузку картинок</strong> в почтовой программе.</li>
+  <li><strong>Входите по почте и паролю</strong>, а не через Google или Facebook.</li>
+</ol>
+<h3>Проверьте результат</h3>
+<p>У организации EFF есть бесплатный тест <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>. Он покажет, блокирует ли ваш браузер трекеры и уникален ли его отпечаток.</p>
+
+<h2>Что вас не защитит</h2>
+<ul>
+  <li><strong>Режим инкогнито.</strong> При закрытии он стирает историю на вашем компьютере, но сайты по-прежнему вас видят.</li>
+  <li><strong>VPN сам по себе.</strong> Он скрывает IP-адрес, но не cookie и не отпечаток. А видеть, к каким сайтам вы подключаетесь, теперь может компания-владелец VPN.</li>
+  <li><strong>Удаление cookie время от времени.</strong> Это помогает, но при следующем посещении они вернутся.</li>
+</ul>
+<p>Идеальной защиты нет. Никто не сможет проследить только за тем чтением, которое не идёт через интернет. На этой идее построен <a href='/ru/'>Offlined</a> — бесплатное приложение для Windows с Википедией, <a href='/ru/offline-maps/'>картами</a> и <a href='/ru/offline-ai/'>искусственным интеллектом</a> на вашем компьютере.</p>
+<p>Читайте также: <a href='/ru/what-google-knows-about-me/'>Что Google знает о вас</a> и <a href='/ru/how-much-money-companies-make-from-your-data/'>Сколько компании зарабатывают на ваших данных</a>.</p>
+{{faq}}
+
+<h2>Частые вопросы</h2>
+<details><summary>Защищает ли режим инкогнито от слежки?</summary><p>Нет. Он не даёт истории сохраниться на вашем компьютере. Сайты, интернет-провайдер и многие трекеры по-прежнему видят ваше посещение.</p></details>
+<details><summary>Что будет, если принять все cookie?</summary><p>Сайт работает так же, но вы разрешаете и другим компаниям следить за вами на разных страницах, чтобы показывать рекламу. Можно отказаться и спокойно пользоваться большинством сайтов.</p></details>
+<details><summary>Законно ли следить за пользователями?</summary><p>В Европейском союзе на необязательные cookie нужно ваше предварительное согласие, а отказаться должно быть так же легко, как согласиться. В других странах правила отличаются.</p></details>
+<details><summary>Что такое цифровой отпечаток браузера?</summary><p>Это способ узнать вас по деталям устройства: экрану, языку, шрифтам. Cookie для него не нужны, поэтому избежать его труднее.</p></details>
+{{/faq}}
+<div class='box'>
+<p style='margin:0'><strong>А эта страница?</strong> На ней нет cookie, пикселей, аналитики и кода других компаний. Проверьте любым из блокировщиков выше: они ничего не найдут. Только GitHub, где она размещена, получает ваш IP-адрес, чтобы отправить её вам.</p>
+</div>
+
+<h2>Источники</h2>
+<ul class='note'>
+  <li>Исследования: <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>Web Almanac 2025</a>, <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>Leaky Forms</a> (2022), <a href='https://localmess.github.io/' rel='noopener'>Local Mess</a> (2025) и <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>Принстонский университет</a> (2017).</li>
+  <li>Санкции: CNIL во Франции (<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> и <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>) и FTC в США (<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>).</li>
+  <li>Как защититься: <a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> и <a href='https://support.apple.com/ru-ru/102420' rel='noopener'>Apple</a>.</li>
+</ul>
+<p class='note'>Проверено 26 декабря 2026 года. Меню могут измениться. Offlined не связан ни с одной из этих компаний и организаций.</p>

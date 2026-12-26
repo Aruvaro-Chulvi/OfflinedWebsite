@@ -1,0 +1,79 @@
+---
+slug: how-websites-track-you
+title: How websites track you (and how to stop it) · Offlined
+description: Three out of four pages carry some tracker. What cookies, pixels and browser fingerprinting are, real cases and how to stop most tracking in ten minutes.
+nav: How websites track you
+---
+<h1>How websites track you</h1>
+
+<p class='lead'>When you open a page, its owner isn't the only one who sees you. Three out of four carry at least one tracker from another company. Here is how they work, some cases that ended in fines and how to stop most of them in ten minutes.</p>
+
+<div class='box'>
+<h2 style='margin-top:0'>In short</h2>
+<ul>
+  <li>A tracker is a piece of another company's code that notes <strong>which pages you visit</strong>.</li>
+  <li>Because it is on many websites at once, it can <strong>join up your visits</strong> and get an idea of who you are.</li>
+  <li>Incognito mode <strong>doesn't stop it</strong>. A good blocker almost always does.</li>
+</ul>
+</div>
+
+<h2>The most common techniques</h2>
+<ul>
+  <li><strong>Third-party cookies.</strong> A company stores a number in your browser and reads it again on every website where it is present. That's how it knows you are the same person.</li>
+  <li><strong>Pixels.</strong> Invisible code tells another company what you do: which product you look at, what you buy. Facebook's and Google's are the best known.</li>
+  <li><strong>Browser fingerprinting.</strong> Your screen size, language, fonts and other details form a combination that may be unique. Nothing is stored on your computer, so deleting cookies doesn't help.</li>
+  <li><strong>Tagged links.</strong> That long text at the end of some addresses, such as “fbclid” or “gclid”, shows which ad or social network you came from.</li>
+  <li><strong>“Sign in with…” buttons.</strong> They are handy, but Google or Facebook know on which websites you use them.</li>
+  <li><strong>Hidden images in emails.</strong> They tell the sender that you have opened the message, and when.</li>
+  <li><strong>Session recording.</strong> Some websites record how you move the mouse and what you type, to play it back later like a video. A study found this system on <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>482 popular websites</a> in 2017.</li>
+</ul>
+<p>A tracker doesn't always mean bad intentions: many websites only want to count their visits. The problem is that the data ends up with a few companies that are everywhere. The three-out-of-four figure comes from the <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>2025 Web Almanac</a>.</p>
+
+<h2>Less than honest practices</h2>
+<ul>
+  <li><strong>Collecting your email before you send it.</strong> A 2022 study looked at 100,000 websites. On <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>1,844 of them</a>, visited from Europe, the email typed into a form reached tracking companies before “Submit” was pressed, and without permission.</li>
+  <li><strong>Getting around incognito mode.</strong> In 2025, researchers discovered that Meta's and Yandex's code on websites <a href='https://localmess.github.io/' rel='noopener'>was talking to their apps</a> on Android phones. That let them link what you visited to your account, even if you used incognito or deleted your cookies. Both stopped when it was made public.</li>
+  <li><strong>Ignoring “Reject all”.</strong> In 2025 France fined Shein <a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>150 million euros</a>: it placed cookies before asking, and also after they were refused.</li>
+  <li><strong>Making it hard to say no.</strong> That same day it fined Google <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>325 million euros</a>, among other things because, when creating an account, advertising cookies were harder to refuse than to accept.</li>
+  <li><strong>Sharing health data.</strong> The therapy website BetterHelp paid <a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>7.8 million dollars</a> in the United States for giving Facebook, Snapchat and other companies people's emails and answers to a mental health questionnaire.</li>
+</ul>
+
+<h2>How to stop it in ten minutes</h2>
+<ol class='steps'>
+  <li><strong>Install a blocker.</strong> <a href='https://ublockorigin.com/' rel='noopener'>uBlock Origin</a> (Firefox) and <a href='https://privacybadger.org/' rel='noopener'>Privacy Badger</a> (from the EFF, a digital rights group) are free and open source. For Chrome and Edge there is uBlock Origin Lite.</li>
+  <li><strong>Adjust your browser.</strong> In Firefox, type <code dir='ltr'>about:preferences#privacy</code> in the address bar and choose “Strict”. In Chrome, type <code dir='ltr'>chrome://settings/cookies</code> and block third-party cookies. Safari already blocks them.</li>
+  <li><strong>Refuse cookies.</strong> If you can't see the button to refuse, it's usually under “Settings” or “More options”.</li>
+  <li><strong>Cut tracking on your phone.</strong> On iPhone, choose <a href='https://support.apple.com/en-us/102420' rel='noopener'>“Ask App Not to Track”</a>. On Android, search for “ads” in the settings and delete the advertising ID.</li>
+  <li><strong>Turn off automatic images</strong> in your email program.</li>
+  <li><strong>Use an email and password</strong> instead of “Sign in with Google” or “Sign in with Facebook”.</li>
+</ol>
+<h3>Check the result</h3>
+<p>The EFF has a free test, <a href='https://coveryourtracks.eff.org/' rel='noopener'>Cover Your Tracks</a>. It tells you whether your browser blocks trackers and whether your fingerprint is unique.</p>
+
+<h2>What doesn't protect you</h2>
+<ul>
+  <li><strong>Incognito mode.</strong> It clears the history on your computer when you close it, but websites still see you.</li>
+  <li><strong>A VPN on its own.</strong> It hides your IP address, but not cookies or your fingerprint. And the VPN company can now see which websites you connect to.</li>
+  <li><strong>Deleting cookies now and then.</strong> It helps, but they come back on your next visit.</li>
+</ul>
+<p>No measure is perfect. The only reading nobody can follow is the kind that doesn't go through the internet. That's the idea behind <a href='/en/'>Offlined</a>, a free Windows app with Wikipedia, <a href='/en/offline-maps/'>maps</a> and <a href='/en/offline-ai/'>artificial intelligence</a> on your own computer.</p>
+<p>Read next: <a href='/en/what-google-knows-about-me/'>What Google knows about you</a> and <a href='/en/how-much-money-companies-make-from-your-data/'>How much money companies make from your data</a>.</p>
+{{faq}}
+
+<h2>Frequently asked questions</h2>
+<details><summary>Does incognito mode stop me from being tracked?</summary><p>No. It keeps your history from being saved on your computer. Websites, your internet provider and many trackers still see your visit.</p></details>
+<details><summary>What happens if I accept all cookies?</summary><p>The website works the same, but you also let other companies follow you across different pages to show you ads. You can refuse them and keep browsing normally on most websites.</p></details>
+<details><summary>Is it legal to track users?</summary><p>In the European Union, cookies that aren't necessary require your permission first, and refusing them must be as easy as accepting them. In other countries the rules vary.</p></details>
+<details><summary>What is browser fingerprinting?</summary><p>It is a way of recognizing you by the details of your device, such as the screen, language or fonts. It doesn't need cookies, which makes it harder to avoid.</p></details>
+{{/faq}}
+<div class='box'>
+<p style='margin:0'><strong>What about this page?</strong> It uses no cookies, no pixels, no analytics and no code from other companies. You can check it with any of the blockers above: they won't find anything. Only GitHub, which hosts it, receives your IP address so it can send it to you.</p>
+</div>
+
+<h2>Sources</h2>
+<ul class='note'>
+  <li>Studies: <a href='https://almanac.httparchive.org/en/2025/privacy' rel='noopener'>2025 Web Almanac</a>, <a href='https://www.usenix.org/conference/usenixsecurity22/presentation/senol' rel='noopener'>“Leaky Forms”</a> (2022), <a href='https://localmess.github.io/' rel='noopener'>“Local Mess”</a> (2025) and <a href='https://freedom-to-tinker.com/2017/11/15/no-boundaries-exfiltration-of-personal-data-by-session-replay-scripts/' rel='noopener'>Princeton University</a> (2017).</li>
+  <li>Penalties: France's CNIL (<a href='https://www.cnil.fr/en/cookies-placed-without-consent-shein-fined-150-million-euros-cnil' rel='noopener'>Shein</a> and <a href='https://www.cnil.fr/en/cookies-and-advertisements-inserted-between-emails-google-fined-325-million-euros-cnil' rel='noopener'>Google</a>) and the US FTC (<a href='https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook' rel='noopener'>BetterHelp</a>).</li>
+  <li>How to protect yourself: <a href='https://coveryourtracks.eff.org/' rel='noopener'>EFF</a> and <a href='https://support.apple.com/en-us/102420' rel='noopener'>Apple</a>.</li>
+</ul>
+<p class='note'>Reviewed on December 26, 2026. Menus may change. Offlined is not affiliated with any of these companies or organizations.</p>

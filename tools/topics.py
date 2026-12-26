@@ -109,6 +109,7 @@ ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;to
 [dir=rtl] ol.steps li{padding:0 46px 14px 0}
 table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
 th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
 .note{font-size:.88rem;color:var(--muted)}
 .box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
@@ -146,7 +147,7 @@ def load_topics(langs):
     if not PAGES.exists():
         return topics
     order = ["wikipedia", "ia-local", "mapas", "ninos", "emergencias", "wiki-flight",
-             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos", "datos-dinero"]
+             "wikipedia-usb", "alternativas-chatgpt", "comparativa", "ia-cabe", "wikipedia-tamano", "google-datos", "datos-dinero", "rastreo-webs"]
     dirs = sorted((p for p in PAGES.iterdir() if p.is_dir()),
                   key=lambda p: (order.index(p.name) if p.name in order else len(order), p.name))
     for d in dirs:
