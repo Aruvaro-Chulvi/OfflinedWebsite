@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang='it'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<title>Guide su privacy, famiglia e vita senza internet · Offlined</title>
+<meta name='description' content='Tutte le guide di Offlined: privacy su internet, famiglia e schermi, intelligenza artificiale sul tuo PC, Wikipedia offline e mappe. Gratis e senza cookie.'/>
+<link rel='canonical' href='https://www.offlined.org/it/guide/'/>
+<link rel='alternate' hreflang='es' href='https://www.offlined.org/es/guias/'/>
+<link rel='alternate' hreflang='en' href='https://www.offlined.org/en/guides/'/>
+<link rel='alternate' hreflang='fr' href='https://www.offlined.org/fr/guides/'/>
+<link rel='alternate' hreflang='pt' href='https://www.offlined.org/pt/guias/'/>
+<link rel='alternate' hreflang='de' href='https://www.offlined.org/de/anleitungen/'/>
+<link rel='alternate' hreflang='it' href='https://www.offlined.org/it/guide/'/>
+<link rel='alternate' hreflang='zh' href='https://www.offlined.org/zh/guides/'/>
+<link rel='alternate' hreflang='hi' href='https://www.offlined.org/hi/guides/'/>
+<link rel='alternate' hreflang='ar' href='https://www.offlined.org/ar/guides/'/>
+<link rel='alternate' hreflang='ru' href='https://www.offlined.org/ru/guides/'/>
+<link rel='alternate' hreflang='x-default' href='https://www.offlined.org/en/guides/'/>
+<link rel='alternate' type='application/atom+xml' title='Offlined' href='https://www.offlined.org/feed.xml'/>
+<meta property='og:type' content='website'/>
+<meta property='og:site_name' content='offlined.org'/>
+<meta property='og:url' content='https://www.offlined.org/it/guide/'/>
+<meta property='og:title' content='Guide su privacy, famiglia e vita senza internet · Offlined'/>
+<meta property='og:description' content='Tutte le guide di Offlined: privacy su internet, famiglia e schermi, intelligenza artificiale sul tuo PC, Wikipedia offline e mappe. Gratis e senza cookie.'/>
+<meta property='og:image' content='https://www.offlined.org/img/offlined_og_v4.jpg'/>
+<meta property='og:image:width' content='1200'/><meta property='og:image:height' content='630'/>
+<meta name='twitter:card' content='summary_large_image'/>
+<meta name='theme-color' content='#05070d'/>
+<link rel='icon' href='/img/offlined_favicon_01.png'/>
+<link rel='stylesheet' href='/fonts/base.css'/>
+<style>
+:root{--bg:#05070d;--surface:#0a0f1c;--surface-2:#0d1424;--ink:#e8eef9;--text:#b4c0d4;--muted:#7a879f;--accent:#4ade80;
+--line:rgba(148,163,184,.14);--font-body:'Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-head:'Space Grotesk','Inter','Noto Sans SC','Noto Sans Devanagari','Noto Sans Arabic',system-ui,sans-serif;
+--font-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font:1.06rem/1.7 var(--font-body)}
+a{color:var(--accent)}img{max-width:100%;height:auto}
+.top{position:sticky;top:0;z-index:5;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;color:var(--ink);text-decoration:none;font:700 1.15rem var(--font-mono);letter-spacing:.06em}
+.brand img{width:28px;height:28px}
+.top .sp{flex:1}
+.btn{display:inline-block;background:var(--accent);color:#04140a;text-decoration:none;font:700 .9rem var(--font-mono);padding:10px 18px;border-radius:10px}
+.langs{position:relative}
+.langs summary{list-style:none;cursor:pointer;color:var(--ink);font:600 .85rem var(--font-mono);padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.langs summary::-webkit-details-marker{display:none}
+.langs ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:150px}
+.langs li a{display:block;padding:6px 10px;color:var(--text);text-decoration:none;border-radius:6px}.langs li a:hover{background:var(--surface-2);color:var(--ink)}
+main{max-width:780px;margin:0 auto;padding:28px 20px 60px}
+.crumbs{font:.8rem var(--font-mono);color:var(--muted);margin-bottom:18px}.crumbs a{color:var(--muted)}
+h1{font:700 clamp(2rem,5vw,2.9rem)/1.15 var(--font-head);color:var(--ink);margin:.2em 0 .4em}
+h2{font:700 1.6rem/1.25 var(--font-head);color:var(--ink);margin:2.2em 0 .6em}
+h3{font:600 1.15rem/1.3 var(--font-head);color:var(--ink);margin:1.6em 0 .4em}
+.lead{font-size:1.2rem;color:var(--ink);opacity:.9}
+.hero{margin:24px 0;border-radius:14px;border:1px solid var(--line)}
+.vid{margin:24px 0}.vid-play,.vid iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.vid-play{position:relative;padding:0;cursor:pointer}.vid-play img{display:block;width:100%;height:100%;object-fit:cover;opacity:.92}
+.vid-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:78px;height:78px;border-radius:50%;background:rgba(5,7,13,.78);color:#fff;font-size:30px;line-height:78px;text-align:center;border:2px solid rgba(255,255,255,.85)}
+.vid-play:hover .vid-btn,.vid-play:focus-visible .vid-btn{background:var(--accent);color:#05070d}
+.vid figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.side{float:right;width:190px;margin:4px 0 14px 22px;border-radius:12px}[dir=rtl] .side{float:left;margin:4px 22px 14px 0}
+@media (max-width:560px){.side{float:none;display:block;margin:12px auto}}
+h2{clear:both}
+ol.steps{counter-reset:s;list-style:none;padding:0}ol.steps li{counter-increment:s;position:relative;padding:0 0 14px 46px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#04140a;display:grid;place-items:center;font:700 .9rem var(--font-mono)}
+[dir=rtl] ol.steps li{padding:0 46px 14px 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}td.n{font-family:var(--font-mono);white-space:nowrap}tr.me td{color:var(--ink);background:rgba(74,222,128,.07)}
+code{font:.9em var(--font-mono);overflow-wrap:anywhere;color:var(--ink)}
+.note{font-size:.88rem;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;color:var(--ink);font-weight:600}details p{margin:.6em 0 0}
+.cta{text-align:center;margin:44px 0 10px}.cta .note{margin-top:8px}
+.more ul{padding-inline-start:1.1em}
+@media (max-width:560px){.top .in{gap:8px;padding:8px 12px}.brand{font-size:.95rem;gap:6px}.brand img{width:24px;height:24px}
+.top .btn{padding:8px 10px;font-size:.74rem;white-space:nowrap}.langs summary{white-space:nowrap;padding:7px 8px}}
+@media (max-width:420px){.top .in{gap:6px;padding:8px 10px}.brand{font-size:.8rem;gap:5px}.brand img{width:22px;height:22px}.top .btn{padding:8px;font-size:.66rem}}
+.notes h3{font-size:1.25rem}.notes h4{font-size:1.05rem;color:var(--ink);margin:1.3em 0 .3em}.notes li{margin:.25em 0}
+blockquote{margin:12px 0;padding:10px 14px;border-inline-start:3px solid var(--accent);background:var(--surface);border-radius:8px}
+details.rel{border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}details.rel[open]{background:var(--surface)}
+footer{border-top:1px solid var(--line);text-align:center;font-size:.82rem;color:var(--muted);padding:26px 20px}
+footer a{color:var(--muted)}
+button.btn{border:0;cursor:pointer}.plan p{margin:.9em 0 0!important}.plan .pbtn{text-align:center}
+.plan td:first-child{white-space:nowrap}.plan th:last-child,.plan td:last-child{text-align:center}.plan td:last-child{font-size:1.3rem;line-height:1}
+@media screen and (max-width:560px){.cards thead{display:none}.cards,.cards tbody,.cards tr,.cards td{display:block}.cards tr{border-bottom:1px solid var(--line);padding:12px 0}.cards td{border:0;padding:3px 0}.cards td[data-h]::before{content:attr(data-h);display:block;font-size:.82rem;color:var(--muted)}}
+@media screen and (max-width:560px){.plan thead{display:none}.plan table,.plan tbody{display:block}.plan tr{display:grid;grid-template-columns:1fr auto;border-bottom:1px solid var(--line);padding:10px 0}.plan td{border:0;padding:2px 4px}.plan td:first-child{grid-column:1/-1}.plan p{overflow-wrap:anywhere}}
+/* Al imprimir: fondo blanco; si la guía tiene una hoja .plan, sale solo la hoja */
+@media print{:root{--bg:#fff;--surface:#fff;--ink:#000;--text:#111;--muted:#444;--accent:#000;--line:#999}
+.top,.crumbs,.cta,.more,.pbtn,footer{display:none!important}main{max-width:none;padding:0}.box{border:0;padding:0}
+main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font-size:2rem}.plan td{padding:14px 10px}.plan p{margin-top:2em!important}
+.plan::after{content:'offlined.org';display:block;margin-top:3em;font:.8rem var(--font-mono);color:#444}}
+
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.tool-in{display:flex;flex-wrap:wrap;gap:14px}.tool-in label{flex:1 1 240px;font-size:.9rem;color:var(--muted)}
+.tool select,.tool input{display:block;width:100%;margin-top:6px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:1rem}
+.tool .reco{margin:16px 0 4px;color:var(--ink);font-size:1.1rem}.tool .reco strong{color:var(--accent)}
+.tool .hint{font-size:.86rem;color:var(--muted);margin:10px 0 0}
+.tbl-wrap{overflow-x:auto}.tool table{margin-top:14px}
+.st{white-space:nowrap;font-size:.88rem}.st::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;background:var(--muted)}
+.st.fast::before{background:#4ade80}.st.mixed::before{background:#a3e635}.st.cpu::before{background:#facc15}.st.tight::before{background:#fb923c}.st.no::before{background:#f87171}
+.st.no{color:var(--muted)}tr.best td{background:rgba(74,222,128,.07);color:var(--ink)}
+.tags{font-size:.8rem;color:var(--muted)}
+th.sort{cursor:pointer;user-select:none}th.sort::after{content:' ↕';opacity:.4}
+td small{color:var(--muted)}
+.bi-top{text-align:center;padding:6px 0 18px;border-bottom:1px solid var(--line)}.bi-top span,.bi-top small{display:block;color:var(--muted);font-size:.9rem}
+.bi-code{display:block;font:700 1.55rem/1.5 var(--font-mono);color:var(--accent);letter-spacing:.04em}
+.bi-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.bi-row:last-child{border-bottom:0}
+.bi-row strong{color:var(--ink)}.bi-row i{color:var(--accent);font-style:normal}.bi-row small{display:block;color:var(--muted);font-size:.84rem}
+.bi-v{font:.95rem var(--font-mono);color:var(--ink);text-align:end;overflow-wrap:anywhere}.bi-v.na{color:var(--muted)}
+html:not([dir=rtl]) .bi-v{text-align:right}html[dir=rtl] .bi-v{text-align:left}
+@media (max-width:560px){.bi-row{grid-template-columns:1fr}html:not([dir=rtl]) .bi-v{text-align:left}html[dir=rtl] .bi-v{text-align:right}.bi-code{font-size:1.25rem}}
+@media (max-width:560px){#af-tbl th:nth-child(3),#af-tbl td:nth-child(3),#af-tbl th:nth-child(4),#af-tbl td:nth-child(4),#af-tbl th:nth-child(5),#af-tbl td:nth-child(5){display:none}.st{white-space:normal}#wa-tbl th:nth-child(5),#wa-tbl td:nth-child(5){display:none}}
+
+.facts th{width:34%;color:var(--muted);font-weight:600}.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin:16px 0}
+.gallery figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.gallery img{border-radius:8px;max-width:100%;height:auto}.gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+.gd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gd a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:15px 17px;text-decoration:none;color:var(--text);font-size:.92rem;line-height:1.55}
+.gd a:hover,.gd a:focus-visible{border-color:var(--accent)}.gd strong{display:block;color:var(--ink);font:600 1.08rem/1.35 var(--font-head);margin-bottom:5px}
+@media (max-width:620px){.gd{grid-template-columns:1fr}}
+</style>
+<script type='application/ld+json'>{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": "Guide su privacy, famiglia e vita senza internet · Offlined", "description": "Tutte le guide di Offlined: privacy su internet, famiglia e schermi, intelligenza artificiale sul tuo PC, Wikipedia offline e mappe. Gratis e senza cookie.", "inLanguage": "it", "url": "https://www.offlined.org/it/guide/", "publisher": {"@id": "https://www.offlined.org/#org"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cosa sa Google di te", "url": "https://www.offlined.org/it/cosa-sa-google-di-me/"}, {"@type": "ListItem", "position": 2, "name": "Cosa rivela il tuo browser", "url": "https://www.offlined.org/it/cosa-rivela-il-tuo-browser/"}, {"@type": "ListItem", "position": 3, "name": "Come i siti web ti tracciano", "url": "https://www.offlined.org/it/come-i-siti-web-ti-tracciano/"}, {"@type": "ListItem", "position": 4, "name": "Cosa fanno le IA con le tue chat", "url": "https://www.offlined.org/it/cosa-fanno-le-ia-con-le-tue-conversazioni/"}, {"@type": "ListItem", "position": 5, "name": "Quanto guadagnano con i tuoi dati", "url": "https://www.offlined.org/it/quanto-guadagnano-le-aziende-con-i-tuoi-dati/"}, {"@type": "ListItem", "position": 6, "name": "Come eliminare i vecchi account", "url": "https://www.offlined.org/it/eliminare-vecchi-account/"}, {"@type": "ListItem", "position": 7, "name": "Foto dei figli su internet", "url": "https://www.offlined.org/it/foto-dei-figli-su-internet/"}, {"@type": "ListItem", "position": 8, "name": "Disconnessione digitale in 7 giorni", "url": "https://www.offlined.org/it/guida-disconnessione-digitale/"}, {"@type": "ListItem", "position": 9, "name": "Computer sicuro per bambini", "url": "https://www.offlined.org/it/computer-sicuro-per-bambini/"}, {"@type": "ListItem", "position": 10, "name": "IA locale senza internet", "url": "https://www.offlined.org/it/ia-locale-senza-internet/"}, {"@type": "ListItem", "position": 11, "name": "Quale IA per il mio PC?", "url": "https://www.offlined.org/it/quale-ia-per-il-mio-pc/"}, {"@type": "ListItem", "position": 12, "name": "Alternative a ChatGPT senza internet", "url": "https://www.offlined.org/it/alternative-a-chatgpt-senza-internet/"}, {"@type": "ListItem", "position": 13, "name": "Wikipedia offline", "url": "https://www.offlined.org/it/wikipedia-offline/"}, {"@type": "ListItem", "position": 14, "name": "Wikipedia su una chiavetta USB", "url": "https://www.offlined.org/it/wikipedia-su-una-chiavetta-usb/"}, {"@type": "ListItem", "position": 15, "name": "Quanto pesa Wikipedia?", "url": "https://www.offlined.org/it/dimensione-di-wikipedia-per-lingua/"}, {"@type": "ListItem", "position": 16, "name": "Kiwix, Internet-in-a-Box o Offlined", "url": "https://www.offlined.org/it/kiwix-internet-in-a-box-o-offlined/"}, {"@type": "ListItem", "position": 17, "name": "Mappe offline", "url": "https://www.offlined.org/it/mappe-offline/"}, {"@type": "ListItem", "position": 18, "name": "Sorvola il mondo in 3D", "url": "https://www.offlined.org/it/sorvola-il-mondo-in-3d/"}, {"@type": "ListItem", "position": 19, "name": "Kit digitale di emergenza", "url": "https://www.offlined.org/it/kit-digitale-emergenza/"}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Offlined", "item": "https://www.offlined.org/it/"}, {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://www.offlined.org/it/guide/"}]}]}</script>
+<script>try{localStorage.setItem('offlined_lang','it')}catch(e){}</script>
+</head>
+<body>
+<header class='top'><div class='in'>
+  <a class='brand' href='/it/'><img src='/img/offlined_favicon_01.png' alt='' width='28' height='28'/>OFFLINED</a>
+  <span class='sp'></span>
+  <a class='btn' href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>Scarica Offlined</a>
+  <details class='langs'><summary>IT ▾</summary><ul><li><a href='/es/guias/' hreflang='es' lang='es'>Español</a></li><li><a href='/en/guides/' hreflang='en' lang='en'>English</a></li><li><a href='/fr/guides/' hreflang='fr' lang='fr'>Français</a></li><li><a href='/pt/guias/' hreflang='pt' lang='pt'>Português</a></li><li><a href='/de/anleitungen/' hreflang='de' lang='de'>Deutsch</a></li><li><a href='/it/guide/' hreflang='it' lang='it'>Italiano</a></li><li><a href='/zh/guides/' hreflang='zh' lang='zh'>中文</a></li><li><a href='/hi/guides/' hreflang='hi' lang='hi'>हिन्दी</a></li><li><a href='/ar/guides/' hreflang='ar' lang='ar'>العربية</a></li><li><a href='/ru/guides/' hreflang='ru' lang='ru'>Русский</a></li></ul></details>
+</div></header>
+<main>
+<nav class='crumbs'><a href='/it/'>Offlined</a> / Guide</nav>
+<h1>Guide</h1>
+<p class='lead'>Guide gratuite e semplici per proteggere i tuoi dati e fare più cose senza internet. Senza cookie, senza pubblicità e senza registrazione.</p>
+<h2 id='privacy'>La tua privacy su internet</h2>
+<div class='gd'>
+<a href='/it/cosa-sa-google-di-me/'><strong>Cosa sa Google di te</strong>Quali dati conserva Google su di te, per cosa li usa e come vederli, scaricarli, limitarli o cancellarli passo dopo passo. Con link diretti e fonti ufficiali.</a>
+<a href='/it/cosa-rivela-il-tuo-browser/'><strong>Cosa rivela il tuo browser</strong>Guarda dal vivo che cosa dice il tuo browser a qualsiasi sito: sistema, schermo, lingua, scheda grafica, caratteri… Tutto si calcola sul tuo dispositivo.</a>
+<a href='/it/come-i-siti-web-ti-tracciano/'><strong>Come i siti web ti tracciano</strong>Tre pagine su quattro contengono un tracciatore. Che cosa sono i cookie, i pixel e l&#x27;impronta del browser, casi reali e come evitare il tracciamento in dieci minuti.</a>
+<a href='/it/cosa-fanno-le-ia-con-le-tue-conversazioni/'><strong>Cosa fanno le IA con le tue chat</strong>ChatGPT, Claude, Gemini, Copilot, Meta AI e DeepSeek: quali imparano dalle tue chat, per quanto le conservano, chi può leggerle e quale impostazione cambiare.</a>
+<a href='/it/quanto-guadagnano-le-aziende-con-i-tuoi-dati/'><strong>Quanto guadagnano con i tuoi dati</strong>Google, Meta e Amazon hanno incassato circa 560 miliardi di dollari in pubblicità nel 2025. Quanto fa a persona, come i tuoi dati diventano denaro e che cosa puoi fare.</a>
+<a href='/it/eliminare-vecchi-account/'><strong>Come eliminare i vecchi account</strong>Trova gli account che non usi più ed eliminali in ordine, senza perdere nulla. Con link diretti, tempi per ripensarci e una lettera pronta da copiare.</a>
+</div>
+<h2 id='family'>Famiglia e schermi</h2>
+<div class='gd'>
+<a href='/it/foto-dei-figli-su-internet/'><strong>Foto dei figli su internet</strong>Guida serena per famiglie: quali foto è meglio non pubblicare, come condividerle con i nonni senza social, come togliere le vecchie e un accordo da stampare.</a>
+<a href='/it/guida-disconnessione-digitale/'><strong>Disconnessione digitale in 7 giorni</strong>Un piano semplice di 7 giorni per usare meno il telefono, con un foglio da stampare. Che cosa dicono gli studi, quali impostazioni cambiare e come continuare dopo.</a>
+<a href='/it/computer-sicuro-per-bambini/'><strong>Computer sicuro per bambini</strong>Come dare ai tuoi figli Wikipedia, mappe, corsi e un&#x27;IA adatta alla loro età su un computer senza internet né social network, protetto da un PIN che scegli tu.</a>
+</div>
+<h2 id='ai'>Intelligenza artificiale sul tuo PC</h2>
+<div class='gd'>
+<a href='/it/ia-locale-senza-internet/'><strong>IA locale senza internet</strong>Come usare un&#x27;IA conversazionale sul tuo PC senza connessione e senza account: che computer serve, quali modelli scegliere e perché le tue domande non escono mai dal PC.</a>
+<a href='/it/quale-ia-per-il-mio-pc/'><strong>Quale IA per il mio PC?</strong>Scegli la RAM e la memoria della tua scheda grafica e scopri quali modelli di IA locale puoi usare senza internet: Qwen, Gemma, Phi-4 o GPT-OSS. Veloce, lento o non ci sta, a colpo d&#x27;occhio.</a>
+<a href='/it/alternative-a-chatgpt-senza-internet/'><strong>Alternative a ChatGPT senza internet</strong>Le opzioni per avere una chat IA sul PC senza connessione: Offlined, Ollama, LM Studio, Jan e GPT4All. A cosa serve ciascuna e che computer ti serve.</a>
+</div>
+<h2 id='wiki'>Wikipedia offline</h2>
+<div class='gd'>
+<a href='/it/wikipedia-offline/'><strong>Wikipedia offline</strong>Come tenere tutta Wikipedia sul PC o su una chiavetta USB e leggerla senza internet: quanto occupa in ogni lingua, i passaggi da seguire e cos&#x27;altro puoi farci.</a>
+<a href='/it/wikipedia-su-una-chiavetta-usb/'><strong>Wikipedia su una chiavetta USB</strong>Come copiare tutta Wikipedia su una chiavetta USB o un disco esterno e leggerla offline su qualsiasi PC Windows: capienza, formato e passaggi.</a>
+<a href='/it/dimensione-di-wikipedia-per-lingua/'><strong>Quanto pesa Wikipedia?</strong>Tabella aggiornata con la dimensione del download di Wikipedia in più di 300 lingue: completa con immagini, senza immagini e mini. Con ricerca e data di ogni copia.</a>
+<a href='/it/kiwix-internet-in-a-box-o-offlined/'><strong>Kiwix, Internet-in-a-Box o Offlined</strong>Un confronto onesto fra tre modi di avere Wikipedia e altro senza internet: Kiwix, Internet-in-a-Box e Offlined. A chi è adatto ciascuno.</a>
+</div>
+<h2 id='maps'>Mappe ed emergenze</h2>
+<div class='gd'>
+<a href='/it/mappe-offline/'><strong>Mappe offline</strong>Scarica la mappa del mondo intero, di un paese o di una zona che disegni tu e usala senza internet su Windows. Quanto occupa, come fare e quali livelli include.</a>
+<a href='/it/sorvola-il-mondo-in-3d/'><strong>Sorvola il mondo in 3D</strong>Sorvola la tua città o qualsiasi luogo del mondo in 3D, con rilievo, edifici e aeroporti reali, offline, e scopri l&#x27;articolo di Wikipedia di ogni posto. Ecco come funziona.</a>
+<a href='/it/kit-digitale-emergenza/'><strong>Kit digitale di emergenza</strong>Cosa tenere sul computer o su una chiavetta USB per quando cade internet: Wikipedia e medicina offline, mappe, i tuoi documenti e contatti e un&#x27;IA locale. Come prepararlo.</a>
+</div>
+
+
+</main>
+<footer>
+  <p><a href='/it/'>Torna a Offlined</a> · <a href='/it/guide/'>Guide</a> · <a href='/it/novita/'>Novità</a> · <a href='/feed.xml'>RSS</a> · <a href='/it/stampa/'>Stampa</a> · <a href='/it/ecosistema/'>Ecosistema</a> · <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>GitHub</a> · <a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a></p>
+  <p>Offlined non è affiliato alla Wikimedia Foundation né a Kiwix.</p>
+</footer>
+</body>
+</html>

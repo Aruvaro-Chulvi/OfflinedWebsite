@@ -33,6 +33,7 @@ import topics as topics_mod  # noqa: E402
 import news as news_mod  # noqa: E402
 import press as press_mod  # noqa: E402
 import ecosystem as eco_mod  # noqa: E402
+import guides as guides_mod  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "index.blogger.html"
@@ -562,6 +563,8 @@ def main():
     if pg:
         groups.append(pg)
         print(f"  Kit de prensa en {len(pg)} idiomas")
+    groups.append(guides_mod.build_guides(DIST, tctx, topics_mod))
+    print("  Página «Guías» en 10 idiomas")
     eg = eco_mod.build_ecosystem(DIST, tctx, topics_mod)
     if eg:
         groups.append(eg)

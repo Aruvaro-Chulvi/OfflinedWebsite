@@ -23,6 +23,7 @@ import json
 import re
 from pathlib import Path
 
+import guides
 import webtools
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -283,7 +284,7 @@ def render(topic, lang, meta, body, ctx):
     if others:
         more = (f"<nav class='more box'><h2 style='margin-top:0'>{u['other']}</h2><ul>"
                 + "".join(f"<li><a href='/{lang}/{m['slug']}/'>{html.escape(m['nav'])}</a></li>" for t, m in others)
-                + "</ul></nav>")
+                + f"</ul><p style='margin-bottom:0'><a href='/{lang}/{guides.SLUGS[lang]}/'><strong>{html.escape(guides.T[lang]['nav'])}</strong></a></p></nav>")
 
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": h1_text, "description": meta["description"], "inLanguage": lang,
@@ -292,7 +293,8 @@ def render(topic, lang, meta, body, ctx):
          "publisher": {"@id": f"{site}/#org"}, "about": {"@id": f"{site}/#app"}},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Offlined", "item": f"{site}/{lang}/"},
-            {"@type": "ListItem", "position": 2, "name": h1_text, "item": url}]},
+            {"@type": "ListItem", "position": 2, "name": u["guides"], "item": f"{site}/{lang}/{guides.SLUGS[lang]}/"},
+            {"@type": "ListItem", "position": 3, "name": h1_text, "item": url}]},
     ]}
     if faq:
         ld["@graph"].append({"@type": "FAQPage", "mainEntity": faq})
@@ -306,7 +308,7 @@ def render(topic, lang, meta, body, ctx):
 
     slugs = {l: versions[l][0]["slug"] for l in langs if l in versions}
     return page_shell(lang, meta["title"], meta["description"], url, slugs, body, ld, ctx,
-                      crumb=u["guides"], more=more)
+                      crumb=u["guides"], more=more, crumb_url=f"/{lang}/{guides.SLUGS[lang]}/")
 
 
 def script_font(lang):
@@ -314,7 +316,7 @@ def script_font(lang):
     return f"<link rel='stylesheet' href='/fonts/{lang}.css'/>" if lang in ("zh", "hi", "ar") else ""
 
 
-def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", more="", og_type="article"):
+def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", more="", og_type="article", crumb_url=""):
     """Common HTML around a guide or the News page. slugs = {lang: slug} of the
     same page in every language that has it (for hreflang and the language menu)."""
     u = UI[lang]
@@ -326,9 +328,9 @@ def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", mo
                          for l in langs if l in slugs)
     news = ctx.get("news_slugs") or {}
     feed = f"<link rel='alternate' type='application/atom+xml' title='Offlined' href='{site}/feed.xml'/>"
-    extra = ""
+    extra = f" · <a href='/{lang}/{guides.SLUGS[lang]}/'>{html.escape(u['guides'])}</a>"
     if lang in news:
-        extra = (f" · <a href='/{lang}/{news[lang]}/'>{u['news']}</a>"
+        extra += (f" · <a href='/{lang}/{news[lang]}/'>{u['news']}</a>"
                  f" · <a href='/feed.xml'>RSS</a>")
     press = ctx.get("press_slugs") or {}
     if lang in press:
@@ -370,7 +372,7 @@ def page_shell(lang, title, description, url, slugs, body, ld, ctx, crumb="", mo
   <details class='langs'><summary>{lang.upper()} ▾</summary><ul>{lang_links}</ul></details>
 </div></header>
 <main>
-<nav class='crumbs'><a href='/{lang}/'>Offlined</a> / {html.escape(crumb)}</nav>
+<nav class='crumbs'><a href='/{lang}/'>Offlined</a> / {f"<a href='{crumb_url}'>{html.escape(crumb)}</a>" if crumb_url else html.escape(crumb)}</nav>
 {body}
 {more}
 </main>
@@ -390,7 +392,7 @@ def footer_links(lang, topics, news_slug=None, press_slug=None, eco_slug=None):
     out = ""
     if items:
         links = " · ".join(f"<a href='/{lang}/{m['slug']}/'>{html.escape(m['nav'])}</a>" for m in items)
-        out += f"<nav class='ofl-guides' style='{st}'><strong style='color:#b4c0d4'>{UI[lang]['guides']}:</strong> {links}</nav>"
+        out += f"<nav class='ofl-guides' style='{st}'><a href='/{lang}/{guides.SLUGS[lang]}/'><strong>{html.escape(guides.T[lang]['nav'])}</strong></a>: {links}</nav>"
     if news_slug:
         out += (f"<nav class='ofl-news' style='{st};padding-top:6px'><a href='/{lang}/{news_slug}/'>{html.escape(UI[lang]['news'])}</a>"
                 f" · <a href='/feed.xml'>RSS</a>"
