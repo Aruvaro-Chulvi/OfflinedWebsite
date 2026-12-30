@@ -1160,14 +1160,14 @@
 "ee": {
 "flavours": {
 "maxi": {
-"articles": 1904,
-"bytes": 13016389,
-"date": "2026-10"
+"articles": 2312,
+"bytes": 14985080,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 1904,
-"bytes": 3615070,
-"date": "2026-10"
+"articles": 2312,
+"bytes": 4862349,
+"date": "2026-12"
 }
 },
 "lang3": "ewe",
@@ -1213,9 +1213,9 @@
 "en": {
 "flavours": {
 "maxi": {
-"articles": 21673012,
-"bytes": 127418087648,
-"date": "2026-08"
+"articles": 21854368,
+"bytes": 129997918840,
+"date": "2026-12"
 },
 "mini": {
 "articles": 18095848,
@@ -2412,14 +2412,14 @@
 "kg": {
 "flavours": {
 "maxi": {
-"articles": 2501,
-"bytes": 15280717,
-"date": "2026-09"
+"articles": 3181,
+"bytes": 17823005,
+"date": "2026-12"
 },
 "nopic": {
-"articles": 2501,
-"bytes": 2851464,
-"date": "2026-09"
+"articles": 3181,
+"bytes": 4277300,
+"date": "2026-12"
 }
 },
 "lang3": "kon",

@@ -382,12 +382,12 @@ ALT_FROM_KEY = {"Privacy": "who_1_title", "Safe home": "who_2_title", "Travelers
                 "Rural schools": "who_4_title", "Rural zones": "who_5_title",
                 "Digital content": "who_6_title", "Emergency": "who_7_title"}
 ALT_TEXT = {
-    "Offlined: Wiki Flight sobre Madrid": {
-        "es": "Offlined: Wiki Flight sobre Madrid", "en": "Offlined: Wiki Flight over Madrid",
-        "fr": "Offlined : Wiki Flight au-dessus de Madrid", "pt": "Offlined: Wiki Flight sobre Madrid",
-        "de": "Offlined: Wiki Flight über Madrid", "it": "Offlined: Wiki Flight sopra Madrid",
-        "zh": "Offlined：Wiki Flight 飞越马德里", "hi": "Offlined: मैड्रिड के ऊपर Wiki Flight",
-        "ar": "Offlined: Wiki Flight فوق مدريد", "ru": "Offlined: Wiki Flight над Мадридом"},
+    "Offlined: Mapas 3D en vuelo sobre Madrid": {
+        "es": "Offlined: Mapas 3D en vuelo sobre Madrid", "en": "Offlined: 3D Map Flight over Madrid",
+        "fr": "Offlined : Cartes 3D en vol au-dessus de Madrid", "pt": "Offlined: Mapas 3D em voo sobre Madrid",
+        "de": "Offlined: 3D-Kartenflug über Madrid", "it": "Offlined: Mappe 3D in volo sopra Madrid",
+        "zh": "Offlined：3D 地图飞行 飞越马德里", "hi": "Offlined: मैड्रिड के ऊपर 3D मानचित्र उड़ान",
+        "ar": "Offlined: خرائط ثلاثية الأبعاد من الجو فوق مدريد", "ru": "Offlined: Полёт по 3D-картам над Мадридом"},
     "Offlined Apps": {
         "es": "Apps portables dentro de Offlined", "en": "Portable apps inside Offlined",
         "fr": "Applications portables dans Offlined", "pt": "Apps portáteis dentro do Offlined",
