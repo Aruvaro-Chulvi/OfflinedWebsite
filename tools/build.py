@@ -287,6 +287,9 @@ def build_page(lang, head_top, head_block, rest, guides="", topics=None, eco_slu
     if topics:
         page = topics_mod.inject_section_links(page, lang, topics)
     page = page.replace(f"{SITE}/?lang={lang}", page_url(lang))
+    # Vídeo de la portada: en español para /es/, en inglés para los demás idiomas
+    if lang != "es":
+        page = must_sub(r"(class='fin-play m-rv' href='https://www\.youtube\.com/watch\?v=)[\w-]{11}", r"\g<1>zLaBIJ1OePs", page, "el vídeo de la portada", count=1)
     # RSS: los lectores de noticias lo encuentran solos desde cualquier página
     page = must_sub(r"(<link href='[^']*' hreflang='x-default' rel='alternate'/>)",
                     "\\1\n<link rel='alternate' type='application/atom+xml' title='Offlined' href='" + SITE + "/feed.xml'/>",

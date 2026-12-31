@@ -39,7 +39,7 @@ Offlined v5.0.0 is planned for 2 January 2027; the items marked (v5) below arriv
 - [Permanent copy of v4.0.0 on the Internet Archive](https://archive.org/details/offlined-v4.0.0)
 - [Source and issues on GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED)
 - [Add-ons and SDK](https://github.com/Aruvaro-Chulvi/OfflinedAddons)
-- [Video: Offlined v4 in under three minutes](https://www.youtube.com/watch?v=pcQRRpMRHMI)
+- [Video: Offlined v5, "Leave the cloud" (3 minutes)](https://www.youtube.com/watch?v=zLaBIJ1OePs) ([Spanish version](https://www.youtube.com/watch?v=LV6NvYJM1iY))
 - [Community on Reddit](https://www.reddit.com/r/Offlined/)
 
 ## Other languages

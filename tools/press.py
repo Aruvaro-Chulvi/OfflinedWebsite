@@ -40,7 +40,8 @@ L = {
                     "maps-photos": "Your photos on the map"}},
 }
 SHOTS = ["wiki-flight", "home", "ai-citations", "wikipedia", "wikitrees", "sky", "wikialbum", "parental-control", "office", "maps-photos"]
-VIDEO = "https://www.youtube.com/watch?v=pcQRRpMRHMI"
+VIDEO = "https://www.youtube.com/watch?v=pcQRRpMRHMI"  # el de la v4, mientras la nota sea la de la 4.0
+VIDEO_V5 = {"es": "https://www.youtube.com/watch?v=LV6NvYJM1iY", "en": "https://www.youtube.com/watch?v=zLaBIJ1OePs"}
 
 
 def load(langs, parse):
@@ -81,6 +82,9 @@ def facts_table(lang, latest, release_date):
 
 def assets_html(lang):
     t = _t(lang)
+    video, vtext = VIDEO, t["video"]
+    if version_mod.is_v5():
+        video, vtext = VIDEO_V5.get(lang, VIDEO_V5["en"]), vtext.replace("2:47", "3:09")
     c = t["caps"]
     cards = [
         f"<figure><a href='/press/offlined-logo-300.png'><img src='/press/offlined-logo-300.png' alt='{c['logo']}' width='150' height='150' loading='lazy' style='background:#fff;border-radius:12px;padding:10px'/></a><figcaption>{c['logo']}</figcaption></figure>",
@@ -92,7 +96,7 @@ def assets_html(lang):
                      f"width='240' height='135' loading='lazy'/></a><figcaption>{html.escape(c[s])}</figcaption></figure>")
     return (f"<p><a class='btn' href='/press/offlined-press-kit.zip'>{t['zip']}</a></p>"
             f"<div class='gallery'>{''.join(cards)}</div>"
-            f"<p>🎬 <a href='{VIDEO}'>{t['video']}</a></p>")
+            f"<p>🎬 <a href='{video}'>{vtext}</a></p>")
 
 
 CSS_EXTRA = """
