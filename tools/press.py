@@ -13,6 +13,8 @@ import re
 import zipfile
 from pathlib import Path
 
+import version as version_mod
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "press"
 ASSETS = ROOT / "src" / "static" / "press"
@@ -60,15 +62,15 @@ def _t(lang):
     return L.get(lang, L["en"])
 
 
-IA_MIRROR = "https://archive.org/details/offlined-v4.0.0"  # permanent copy of the current release
+IA_MIRROR = "https://archive.org/details/offlined-v4.0.0"  # copia permanente; cambiarla cuando la v5 esté subida allí
 
 
 def facts_table(lang, latest, release_date):
     t = _t(lang)
-    rows = [("Offlined", ""), (f"{latest} ({release_date})", ""), (t["portable"], ""), ("1,1 GB" if lang in ("es", "fr", "pt", "de", "it", "ru") else "1.1 GB", ""), (t["price"], ""),
+    rows = [("Offlined", ""), (f"{latest} ({release_date})", ""), (t["portable"], ""), (version_mod.size(lang), ""), (t["price"], ""),
             (t["langs"], ""), ("Álvaro C. Chulvi, Eric Uguet", ""),
             ("<a href='https://www.offlined.org/'>www.offlined.org</a>", "raw"),
-            ("<a href='https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest'>GitHub Releases</a> · "
+            (f"<a href='{version_mod.url()}'>GitHub Releases</a> · "
              "<a href='https://sourceforge.net/projects/offlined/'>SourceForge</a> · "
              f"<a href='{IA_MIRROR}'>Internet Archive</a>", "raw"),
             ("<a href='mailto:offlined_os@proton.me'>offlined_os@proton.me</a>", "raw")]
@@ -100,10 +102,35 @@ CSS_EXTRA = """
 """
 
 
+def press_v5(lang, meta, body):
+    """Con la v5 publicada, la nota de prensa (escrita para la 4.0) pasa a ser la de la 5.0."""
+    if not version_mod.is_v5():
+        return meta, body
+    x = version_mod.TEXTS[lang]
+    meta = {k: v.replace("4.0", "5.0") for k, v in meta.items()}
+    body = body.replace("4.0", "5.0")
+
+    def once(pattern, repl, text, flags=re.S):
+        new, n = re.subn(pattern, lambda m: m.group(1) + repl + m.group(2), text, count=1, flags=flags)
+        if not n:
+            raise SystemExit(f"ERROR: la nota de prensa en {lang} no tiene la forma esperada")
+        return new
+    body = once(r"(<h2>[^<]*</h2>\s*<p class='note'>[^<]*?[·|]\s*)[^<·|]*(</p>\s*<h3>)", DATE_V5[lang], body)
+    body = once(r"(</h3>\s*<p><strong>).*?(</strong></p>)", x["press_sub"], body)
+    items = "\n".join(f"<li><strong>{x[f'c{n}t']}.</strong> {x[f'c{n}d']}</li>" for n in range(1, 8))
+    return meta, once(r"(<p><strong>[^<]*5\.0[^<]*</strong></p>\s*<ul>\n).*?(\n</ul>)", items, body)
+
+
+DATE_V5 = {"es": "2 de enero de 2027", "en": "January 2, 2027", "fr": "2 janvier 2027", "pt": "2 de janeiro de 2027",
+           "de": "2. Januar 2027", "it": "2 gennaio 2027", "zh": "2027年1月2日", "hi": "2 जनवरी 2027",
+           "ar": "2 يناير 2027", "ru": "2 января 2027 года"}
+
+
 def build_press(dist, ctx, topics_mod, releases):
     pages = load(ctx["langs"], topics_mod.parse)
     if not pages:
         return {}
+    pages = {l: press_v5(l, m, b) for l, (m, b) in pages.items()}
     latest = releases[0]["tag"] if releases else "v4.0.0"
     rdate = releases[0]["date"] if releases else "2026-12-11"
     site, group = ctx["site"], {}

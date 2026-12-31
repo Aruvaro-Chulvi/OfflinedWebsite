@@ -18,6 +18,7 @@ Usage:  python tools/build.py            (full build)
 import base64
 import html
 import json
+import os
 import re
 import shutil
 import sys
@@ -29,6 +30,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import version as version_mod  # noqa: E402
 import topics as topics_mod  # noqa: E402
 import news as news_mod  # noqa: E402
 import press as press_mod  # noqa: E402
@@ -39,14 +41,13 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src" / "index.blogger.html"
 IMG_CACHE = ROOT / "src" / "img"
 STATIC = ROOT / "src" / "static"          # files copied as-is to dist/ (llms.txt...)
-DIST = ROOT / "dist"
+DIST = Path(os.environ.get("OFL_DIST") or ROOT / "dist")   # OFL_DIST: para probar sin tocar dist/
 
 SITE = "https://www.offlined.org"
 LANGS = ["es", "en", "fr", "pt", "de", "it", "zh", "hi", "ar", "ru"]
 LANG_NAMES = {"es": "Español", "en": "English", "fr": "Français", "pt": "Português",
               "de": "Deutsch", "it": "Italiano", "zh": "中文", "hi": "हिन्दी",
               "ar": "العربية", "ru": "Русский"}
-DOWNLOAD_URL = "https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest"
 
 # ---------------------------------------------------------------- structured data (schema.org)
 # Official profiles of Offlined: Google and AI assistants join them into one entity.
@@ -203,7 +204,7 @@ def common_patches(body):
                     body, "selectSplashLang", count=1)
     # Real download link for crawlers (the click still opens the notice)
     body = must_sub(r"href='#' onclick='showDlNotice\(\);return false;'",
-                    f"href='{DOWNLOAD_URL}' onclick='showDlNotice();return false;'",
+                    f"href='{version_mod.url()}' onclick='showDlNotice();return false;'",
                     body, "los botones de descarga")
     # The SDK docs (65 KB in base64) are only needed when someone opens them: load them from /assets/
     body = must_sub(r"var _SDK_HTML=b64ToStr\('[^']*'\);", "var _SDK_HTML=null;", body, "el SDK incrustado", count=1)
@@ -491,6 +492,12 @@ def main():
         fail(f"no existe {SRC}")
     src = SRC.read_text(encoding="utf-8")
 
+    print("0/5 Leyendo las releases de GitHub (descarga, Novedades, RSS, version.json)...")
+    releases = version_mod.choose(news_mod.fetch_releases())
+    print(f"  la descarga de la web es la {releases[0]['tag']}"
+          + ("" if version_mod.is_v5() else " (con el aviso de que la v5 llega después)"))
+    src = version_mod.addon_versions(version_mod.render(src))
+
     print("1/5 Convirtiendo la plantilla de Blogger...")
     head_top, blocks, rest = split_head_blocks(src)
     # Zoom allowed on mobile (accessibility)
@@ -515,13 +522,10 @@ def main():
     zm = re.search(r"var Z = (\{\"wiki\".*?\});", rest)
     if not zm:
         fail("no encuentro los tamaños de la calculadora (var Z)")
-    tctx = {"site": SITE, "langs": LANGS, "names": LANG_NAMES, "download": DOWNLOAD_URL,
+    tctx = {"site": SITE, "langs": LANGS, "names": LANG_NAMES, "download": version_mod.url(),
             "today": date.today().isoformat(), "wiki_sizes": json.loads(zm.group(1))["wiki"],
             "topics": topics_mod.load_topics(LANGS)}
-    print("   Leyendo las releases de GitHub (Novedades, RSS, version.json)...")
-    releases = news_mod.fetch_releases()
-    if releases:
-        tctx["news_slugs"] = dict(news_mod.SLUG)
+    tctx["news_slugs"] = dict(news_mod.SLUG)
     for l in LANGS:
         topics_mod.UI[l]["news"] = news_mod.T[l]["nav"]
     tctx["press_slugs"] = {l: m["slug"] for l, (m, b) in press_mod.load(LANGS, topics_mod.parse).items()}
@@ -582,6 +586,12 @@ def main():
                 dest = DIST / f.relative_to(STATIC)
                 dest.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(f, dest)
+    llms = DIST / "llms.txt"
+    llms.write_text(version_mod.render(llms.read_text(encoding="utf-8")), encoding="utf-8")
+    left = [str(f.relative_to(DIST)) for f in DIST.rglob("*") if f.suffix in (".html", ".txt", ".xml", ".json")
+            and re.search(r"\{\{[#/a-z]", f.read_text(encoding="utf-8"))]
+    if left:
+        fail(f"quedan marcas {{{{...}}}} sin rellenar en {left[:5]}")
 
     if "--no-prerender" in sys.argv:
         print("5/5 (sin prerender)")

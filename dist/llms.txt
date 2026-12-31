@@ -4,15 +4,20 @@
 
 Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Download size: about 1.1 GB; the app needs about 5 GB, plus whatever content packs you choose.
 
+Offlined v5.0.0 is planned for 2 January 2027; the items marked (v5) below arrive with it, and the download stays on v4.0.0 until then.
+
 ## What it includes
 
 - Wikipedia and other Wikimedia projects offline, read from Kiwix ZIM files (from 2 to 116 GB depending on the language, with images).
 - A local conversational AI ("Michael Knowledge") that runs on your own PC: it cites Wikipedia articles, has a "Think" mode, understands images and can use your documents. AI models take 2.5–15 GB. At least 8 GB of RAM for small models, 16 GB or more for large ones; no graphics card needed (NVIDIA or Vulkan makes it faster).
 - World maps offline (whole world about 131 GB, a single country 0.3–7 GB), sky and universe, seas and oceans.
-- 3D Map Flight (fly over the real world in 3D) and Wiki Submarine (dive to real shipwrecks).
-- WikiAula (courses for learning as a family) and WikiTrees (26 knowledge trees, more than 35,000 topics linked to Wikipedia).
-- Parental controls with one profile per child and an age-adapted AI.
-- Media library (gallery with AI tagging and photo editor, video, music, books), office suite (documents, spreadsheets, presentations), email, contacts and calendar.
+- Offline directions on foot, by bike or by car, worked out with the downloaded maps, plus saved and imported routes (v5). For guidance only: no turn restrictions or speed limits.
+- 3D Map Flight (fly over the real world in 3D) and Wiki Submarine (125 wrecks and underwater sites in 3D in v5).
+- Transparent Browser: a web browser that grades each website from A+ to F, shows who is behind it and what was blocked, and saves pages to read offline (v5).
+- WikiAula (courses for learning as a family, in 7 languages) and WikiTrees (26 knowledge trees, more than 35,000 topics linked to Wikipedia).
+- Parental controls with one profile per child and an age-adapted AI. The internet is closed by default; in v5 parents can allow chosen websites or filtered internet.
+- Media library (gallery with AI tagging and photo editor, video, music, books), office suite (documents, spreadsheets, presentations; databases, a Data Visualizer and Quick Notes in v5), email, contacts and calendar.
+- AI photo retouch on your own computer, linked folders (NAS and other drives, without copying), reminders and alarms, and isolated add-ons that ask for permission (v5).
 - An encrypted safe for private files, portable Windows apps, add-ons (games and tools) and a "digital recovery plan" for moving your data out of 16 cloud services.
 - A 100% offline mode and a privacy report that logs every connection.
 
@@ -29,7 +34,7 @@ Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Do
 - [All guides (privacy, family, local AI, offline Wikipedia, maps)](https://www.offlined.org/en/guides/)
 - [Which AI model fits my PC? (RAM and VRAM calculator)](https://www.offlined.org/en/which-ai-model-fits-my-pc/)
 - [How big is Wikipedia? Download size in 300+ languages, from the Kiwix catalog](https://www.offlined.org/en/wikipedia-size-by-language/)
-- [Download (latest release on GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/latest)
+- [Download v4.0.0 (GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v4.0.0)
 - [Mirror: SourceForge](https://sourceforge.net/projects/offlined/)
 - [Permanent copy of v4.0.0 on the Internet Archive](https://archive.org/details/offlined-v4.0.0)
 - [Source and issues on GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED)

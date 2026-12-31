@@ -16,6 +16,8 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
+import version as version_mod
+
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "src" / "releases.json"
 REPO = "Aruvaro-Chulvi/OFFLINED"
@@ -31,7 +33,7 @@ T = {
            "how": "Cómo enterarte de las versiones nuevas", "how_note": "Sin redes sociales ni listas de correo: elige la que prefieras.",
            "rss_t": "RSS", "rss_d": "Añade <code>https://www.offlined.org/feed.xml</code> a tu lector de noticias (Feedly, Thunderbird, Inoreader…) y te llegará cada versión nueva.",
            "gh_t": "GitHub", "gh_d": "Si tienes cuenta de GitHub, entra en <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>el repositorio de Offlined</a> y pulsa <strong>Watch → Custom → Releases → Apply</strong>. GitHub te enviará un correo con cada versión nueva.",
-           "app_t": "En la propia app", "app_d": "Desde la v4.0.1, en <strong>Ayuda → Buscar versión nueva</strong>. También puedes dejar que lo compruebe una vez por semana. Viene desactivado y no envía nada: solo lee un archivo de esta web.",
+           "app_t": "En la propia app", "app_d": "Desde la v5, en <strong>Ayuda → Buscar versión nueva</strong>. También puedes dejar que lo compruebe una vez por semana. Viene desactivado y no envía nada: solo lee un archivo de esta web.",
            "latest": "Última versión", "published": "Publicada el", "notes_en": "Las notas de cada versión están en inglés.",
            "gh_link": "Ver en GitHub y descargar", "older": "Versiones anteriores"},
     "en": {"nav": "News", "title": "Offlined news: releases and changes",
@@ -40,7 +42,7 @@ T = {
            "how": "How to hear about new releases", "how_note": "No social media and no mailing lists: pick whichever you like.",
            "rss_t": "RSS", "rss_d": "Add <code>https://www.offlined.org/feed.xml</code> to your feed reader (Feedly, Thunderbird, Inoreader…) and every new release will reach you.",
            "gh_t": "GitHub", "gh_d": "If you have a GitHub account, open <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>the Offlined repository</a> and click <strong>Watch → Custom → Releases → Apply</strong>. GitHub will email you about every new release.",
-           "app_t": "In the app itself", "app_d": "From v4.0.1, in <strong>Help → Check for a new version</strong>. You can also let it check once a week. It's off by default and sends nothing: it only reads a file from this website.",
+           "app_t": "In the app itself", "app_d": "From v5, in <strong>Help → Check for a new version</strong>. You can also let it check once a week. It's off by default and sends nothing: it only reads a file from this website.",
            "latest": "Latest release", "published": "Released on", "notes_en": "",
            "gh_link": "See it on GitHub and download", "older": "Earlier releases"},
     "fr": {"nav": "Nouveautés", "title": "Nouveautés d'Offlined : versions et changements",
@@ -49,7 +51,7 @@ T = {
            "how": "Comment être averti des nouvelles versions", "how_note": "Sans réseaux sociaux ni liste de diffusion : choisis ce que tu préfères.",
            "rss_t": "RSS", "rss_d": "Ajoute <code>https://www.offlined.org/feed.xml</code> à ton lecteur de flux (Feedly, Thunderbird, Inoreader…) et chaque nouvelle version t'arrivera.",
            "gh_t": "GitHub", "gh_d": "Si tu as un compte GitHub, ouvre <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>le dépôt d'Offlined</a> et clique sur <strong>Watch → Custom → Releases → Apply</strong>. GitHub t'enverra un e-mail à chaque nouvelle version.",
-           "app_t": "Dans l'application", "app_d": "À partir de la v4.0.1, dans <strong>Aide → Rechercher une nouvelle version</strong>. Tu peux aussi la laisser vérifier une fois par semaine. C'est désactivé par défaut et rien n'est envoyé : elle lit seulement un fichier de ce site.",
+           "app_t": "Dans l'application", "app_d": "À partir de la v5, dans <strong>Aide → Rechercher une nouvelle version</strong>. Tu peux aussi la laisser vérifier une fois par semaine. C'est désactivé par défaut et rien n'est envoyé : elle lit seulement un fichier de ce site.",
            "latest": "Dernière version", "published": "Publiée le", "notes_en": "Les notes de chaque version sont en anglais.",
            "gh_link": "Voir sur GitHub et télécharger", "older": "Versions précédentes"},
     "pt": {"nav": "Novidades", "title": "Novidades do Offlined: versões e alterações",
@@ -58,7 +60,7 @@ T = {
            "how": "Como saber das versões novas", "how_note": "Sem redes sociais nem listas de correio: escolhe a que preferires.",
            "rss_t": "RSS", "rss_d": "Adiciona <code>https://www.offlined.org/feed.xml</code> ao teu leitor de notícias (Feedly, Thunderbird, Inoreader…) e cada versão nova chega-te sozinha.",
            "gh_t": "GitHub", "gh_d": "Se tens conta no GitHub, abre <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>o repositório do Offlined</a> e carrega em <strong>Watch → Custom → Releases → Apply</strong>. O GitHub envia-te um e-mail com cada versão nova.",
-           "app_t": "Na própria app", "app_d": "A partir da v4.0.1, em <strong>Ajuda → Procurar versão nova</strong>. Também podes deixá-la verificar uma vez por semana. Vem desativado e não envia nada: só lê um ficheiro deste site.",
+           "app_t": "Na própria app", "app_d": "A partir da v5, em <strong>Ajuda → Procurar versão nova</strong>. Também podes deixá-la verificar uma vez por semana. Vem desativado e não envia nada: só lê um ficheiro deste site.",
            "latest": "Última versão", "published": "Publicada a", "notes_en": "As notas de cada versão estão em inglês.",
            "gh_link": "Ver no GitHub e descarregar", "older": "Versões anteriores"},
     "de": {"nav": "Neuigkeiten", "title": "Offlined-Neuigkeiten: Versionen und Änderungen",
@@ -67,7 +69,7 @@ T = {
            "how": "So erfährst du von neuen Versionen", "how_note": "Ohne soziale Netzwerke und ohne Newsletter: such dir aus, was dir lieber ist.",
            "rss_t": "RSS", "rss_d": "Füge <code>https://www.offlined.org/feed.xml</code> zu deinem Feedreader hinzu (Feedly, Thunderbird, Inoreader …), dann kommt jede neue Version automatisch bei dir an.",
            "gh_t": "GitHub", "gh_d": "Wenn du ein GitHub-Konto hast, öffne <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>das Offlined-Repository</a> und klicke auf <strong>Watch → Custom → Releases → Apply</strong>. GitHub schickt dir bei jeder neuen Version eine E-Mail.",
-           "app_t": "In der App selbst", "app_d": "Ab v4.0.1 unter <strong>Hilfe → Nach neuer Version suchen</strong>. Du kannst sie auch einmal pro Woche prüfen lassen. Das ist standardmäßig aus und sendet nichts: Die App liest nur eine Datei von dieser Website.",
+           "app_t": "In der App selbst", "app_d": "Ab v5 unter <strong>Hilfe → Nach neuer Version suchen</strong>. Du kannst sie auch einmal pro Woche prüfen lassen. Das ist standardmäßig aus und sendet nichts: Die App liest nur eine Datei von dieser Website.",
            "latest": "Neueste Version", "published": "Veröffentlicht am", "notes_en": "Die Versionshinweise sind auf Englisch.",
            "gh_link": "Auf GitHub ansehen und herunterladen", "older": "Frühere Versionen"},
     "it": {"nav": "Novità", "title": "Novità di Offlined: versioni e modifiche",
@@ -76,7 +78,7 @@ T = {
            "how": "Come sapere delle nuove versioni", "how_note": "Senza social né mailing list: scegli quella che preferisci.",
            "rss_t": "RSS", "rss_d": "Aggiungi <code>https://www.offlined.org/feed.xml</code> al tuo lettore di feed (Feedly, Thunderbird, Inoreader…) e ogni nuova versione ti arriverà da sola.",
            "gh_t": "GitHub", "gh_d": "Se hai un account GitHub, apri <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>il repository di Offlined</a> e clicca su <strong>Watch → Custom → Releases → Apply</strong>. GitHub ti manderà un'e-mail a ogni nuova versione.",
-           "app_t": "Nell'app stessa", "app_d": "Dalla v4.0.1, in <strong>Aiuto → Cerca una nuova versione</strong>. Puoi anche lasciarle controllare una volta alla settimana. È disattivato di serie e non invia nulla: legge solo un file di questo sito.",
+           "app_t": "Nell'app stessa", "app_d": "Dalla v5, in <strong>Aiuto → Cerca una nuova versione</strong>. Puoi anche lasciarle controllare una volta alla settimana. È disattivato di serie e non invia nulla: legge solo un file di questo sito.",
            "latest": "Ultima versione", "published": "Pubblicata il", "notes_en": "Le note di ogni versione sono in inglese.",
            "gh_link": "Vedi su GitHub e scarica", "older": "Versioni precedenti"},
     "zh": {"nav": "更新动态", "title": "Offlined 更新动态：版本与改动",
@@ -85,7 +87,7 @@ T = {
            "how": "如何得知新版本", "how_note": "不用社交网络，也没有邮件列表：选你喜欢的方式。",
            "rss_t": "RSS", "rss_d": "把 <code>https://www.offlined.org/feed.xml</code> 添加到你的 RSS 阅读器（Feedly、Thunderbird、Inoreader 等），每个新版本都会自动推送给你。",
            "gh_t": "GitHub", "gh_d": "如果你有 GitHub 账号，打开 <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>Offlined 的仓库</a>，点击 <strong>Watch → Custom → Releases → Apply</strong>。每有新版本，GitHub 都会给你发邮件。",
-           "app_t": "在应用内", "app_d": "从 v4.0.1 起，在 <strong>帮助 → 检查新版本</strong> 中查看。你也可以让它每周检查一次。此功能默认关闭，且不会发送任何信息：它只读取本网站上的一个文件。",
+           "app_t": "在应用内", "app_d": "从 v5 起，在 <strong>帮助 → 检查新版本</strong> 中查看。你也可以让它每周检查一次。此功能默认关闭，且不会发送任何信息：它只读取本网站上的一个文件。",
            "latest": "最新版本", "published": "发布于", "notes_en": "各版本的说明为英文。",
            "gh_link": "在 GitHub 上查看并下载", "older": "早期版本"},
     "hi": {"nav": "नया क्या है", "title": "Offlined में नया क्या है: संस्करण और बदलाव",
@@ -94,7 +96,7 @@ T = {
            "how": "नए संस्करणों के बारे में कैसे जानें", "how_note": "न सोशल मीडिया, न मेलिंग लिस्ट: जो तरीका आपको पसंद हो, चुनें।",
            "rss_t": "RSS", "rss_d": "<code>https://www.offlined.org/feed.xml</code> को अपने फ़ीड रीडर (Feedly, Thunderbird, Inoreader…) में जोड़ें, हर नया संस्करण अपने आप आप तक पहुँचेगा।",
            "gh_t": "GitHub", "gh_d": "अगर आपका GitHub खाता है, तो <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>Offlined की रिपॉज़िटरी</a> खोलें और <strong>Watch → Custom → Releases → Apply</strong> पर क्लिक करें। हर नए संस्करण पर GitHub आपको ईमेल भेजेगा।",
-           "app_t": "ऐप के अंदर", "app_d": "v4.0.1 से, <strong>मदद → नया संस्करण खोजें</strong> में। आप इसे हफ़्ते में एक बार अपने आप जाँचने भी दे सकते हैं। यह शुरू में बंद रहता है और कुछ नहीं भेजता: यह बस इस वेबसाइट की एक फ़ाइल पढ़ता है।",
+           "app_t": "ऐप के अंदर", "app_d": "v5 से, <strong>मदद → नया संस्करण खोजें</strong> में। आप इसे हफ़्ते में एक बार अपने आप जाँचने भी दे सकते हैं। यह शुरू में बंद रहता है और कुछ नहीं भेजता: यह बस इस वेबसाइट की एक फ़ाइल पढ़ता है।",
            "latest": "नवीनतम संस्करण", "published": "प्रकाशित", "notes_en": "हर संस्करण के नोट्स अंग्रेज़ी में हैं।",
            "gh_link": "GitHub पर देखें और डाउनलोड करें", "older": "पिछले संस्करण"},
     "ar": {"nav": "المستجدات", "title": "مستجدات Offlined: الإصدارات والتغييرات",
@@ -103,7 +105,7 @@ T = {
            "how": "كيف تعرف بالإصدارات الجديدة", "how_note": "دون شبكات اجتماعية ولا قوائم بريدية: اختر ما يناسبك.",
            "rss_t": "RSS", "rss_d": "أضف <code>https://www.offlined.org/feed.xml</code> إلى قارئ الأخبار لديك (Feedly أو Thunderbird أو Inoreader…) وسيصلك كل إصدار جديد تلقائيًا.",
            "gh_t": "GitHub", "gh_d": "إذا كان لديك حساب على GitHub، فافتح <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>مستودع Offlined</a> واضغط على <strong>Watch → Custom → Releases → Apply</strong>. سيرسل لك GitHub رسالة بريد إلكتروني مع كل إصدار جديد.",
-           "app_t": "داخل التطبيق", "app_d": "بدءًا من الإصدار v4.0.1، من <strong>مساعدة ← البحث عن إصدار جديد</strong>. ويمكنك أيضًا أن تتركه يتحقق مرة في الأسبوع. الميزة معطّلة افتراضيًا ولا ترسل شيئًا: فهي تقرأ ملفًا واحدًا من هذا الموقع فقط.",
+           "app_t": "داخل التطبيق", "app_d": "بدءًا من الإصدار v5، من <strong>مساعدة ← البحث عن إصدار جديد</strong>. ويمكنك أيضًا أن تتركه يتحقق مرة في الأسبوع. الميزة معطّلة افتراضيًا ولا ترسل شيئًا: فهي تقرأ ملفًا واحدًا من هذا الموقع فقط.",
            "latest": "أحدث إصدار", "published": "صدر في", "notes_en": "ملاحظات كل إصدار باللغة الإنجليزية.",
            "gh_link": "عرض على GitHub والتنزيل", "older": "الإصدارات السابقة"},
     "ru": {"nav": "Новости", "title": "Новости Offlined: версии и изменения",
@@ -112,7 +114,7 @@ T = {
            "how": "Как узнавать о новых версиях", "how_note": "Без соцсетей и без рассылок: выберите удобный способ.",
            "rss_t": "RSS", "rss_d": "Добавьте <code>https://www.offlined.org/feed.xml</code> в свою RSS-читалку (Feedly, Thunderbird, Inoreader…), и каждая новая версия будет приходить к вам сама.",
            "gh_t": "GitHub", "gh_d": "Если у вас есть аккаунт GitHub, откройте <a href='https://github.com/Aruvaro-Chulvi/OFFLINED'>репозиторий Offlined</a> и нажмите <strong>Watch → Custom → Releases → Apply</strong>. GitHub будет присылать вам письмо о каждой новой версии.",
-           "app_t": "В самом приложении", "app_d": "Начиная с v4.0.1 — в меню <strong>Помощь → Проверить новую версию</strong>. Можно также разрешить проверку раз в неделю. По умолчанию это выключено и ничего не отправляет: приложение лишь читает один файл с этого сайта.",
+           "app_t": "В самом приложении", "app_d": "Начиная с v5 — в меню <strong>Помощь → Проверить новую версию</strong>. Можно также разрешить проверку раз в неделю. По умолчанию это выключено и ничего не отправляет: приложение лишь читает один файл с этого сайта.",
            "latest": "Последняя версия", "published": "Выпущена", "notes_en": "Описания версий — на английском языке.",
            "gh_link": "Открыть на GitHub и скачать", "older": "Предыдущие версии"},
 }
@@ -125,7 +127,9 @@ def _ver(tag):
 
 def fetch_releases():
     """Releases from GitHub (cached in src/releases.json). Newest first."""
-    data = None
+    data = version_mod.simulated()
+    if data is not None:
+        return sorted(data, key=lambda r: _ver(r["tag"]), reverse=True)
     try:
         req = urllib.request.Request(API, headers={"Accept": "application/vnd.github+json", "User-Agent": "offlined-web-build"})
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -139,6 +143,7 @@ def fetch_releases():
                          "date": (rel.get("published_at") or "")[:10], "published_at": rel.get("published_at"),
                          "url": rel["html_url"], "body": rel.get("body") or "",
                          "zip": zip_asset["browser_download_url"] if zip_asset else None,
+                         "size": zip_asset.get("size") if zip_asset else None,
                          "sha256": (zip_asset.get("digest") or "").replace("sha256:", "") if zip_asset else None})
         CACHE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"  {len(data)} releases leídas de GitHub")

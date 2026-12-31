@@ -23,6 +23,8 @@ import json
 import re
 from pathlib import Path
 
+import version as version_mod
+
 import guides
 import webtools
 
@@ -137,7 +139,7 @@ main:has(.plan)>*:not(.plan){display:none!important}.plan{margin:0}.plan h2{font
 
 
 def parse(path):
-    text = path.read_text(encoding="utf-8")
+    text = version_mod.render(path.read_text(encoding="utf-8"), path.stem)
     m = re.match(r"﻿?---\s*\n(.*?)\n---\s*\n(.*)", text, re.S)
     if not m:
         raise SystemExit(f"ERROR: {path} no empieza con la cabecera ---")
