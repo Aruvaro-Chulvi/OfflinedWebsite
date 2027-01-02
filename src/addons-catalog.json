@@ -2,13 +2,14 @@
  "calcudoku": "1.3.0",
  "chess": "1.3.0",
  "circuit": "1.4.0",
- "file-converter": "1.3.2",
- "lan-share": "1.3.0",
+ "file-converter": "1.3.3",
  "learn-astronomy": "1.2.0",
  "learn-geography": "1.2.0",
  "minesweeper": "1.3.0",
+ "offlined-karts": "0.7.0",
  "qr-generator": "1.4.2",
- "sky-guardians": "1.5.0",
+ "sky-guardians": "3.0.0",
  "sudoku": "1.4.0",
- "wiki-links": "1.2.0"
+ "wiki-links": "1.2.0",
+ "wikiparty": "0.24.0"
 }
