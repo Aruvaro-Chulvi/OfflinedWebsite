@@ -2,7 +2,7 @@
 
 > Offlined is a portable Windows 10/11 app that brings Wikipedia, world maps, a local AI assistant, an office suite and a 3D world to your PC, all working without internet. No accounts, no telemetry. Free for personal use. Available in 10 languages (English, Spanish, French, Portuguese, German, Italian, Chinese, Hindi, Arabic, Russian).
 
-Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: {{num}}. Download size: about {{gbd}} GB; the app needs about 5 GB, plus whatever content packs you choose.
+Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: {{num}}. Download size: about {{gbd}} GB; the app needs about 2.5 GB, plus whatever content packs you choose.
 
 {{#pre5}}Offlined v5.0.0 is planned for 2 January 2027; the items marked (v5) below arrive with it, and the download stays on {{ver}} until then.
 
