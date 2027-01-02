@@ -2,9 +2,7 @@
 
 > Offlined is a portable Windows 10/11 app that brings Wikipedia, world maps, a local AI assistant, an office suite and a 3D world to your PC, all working without internet. No accounts, no telemetry. Free for personal use. Available in 10 languages (English, Spanish, French, Portuguese, German, Italian, Chinese, Hindi, Arabic, Russian).
 
-Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 4.0.0. Download size: about 1.1 GB; the app needs about 5 GB, plus whatever content packs you choose.
-
-Offlined v5.0.0 is planned for 2 January 2027; the items marked (v5) below arrive with it, and the download stays on v4.0.0 until then.
+Offlined is made by Álvaro C. Chulvi and Eric Uguet. Current version: 5.0.0. Download size: about 1.1 GB; the app needs about 5 GB, plus whatever content packs you choose.
 
 ## What it includes
 
@@ -34,7 +32,7 @@ Offlined v5.0.0 is planned for 2 January 2027; the items marked (v5) below arriv
 - [All guides (privacy, family, local AI, offline Wikipedia, maps)](https://www.offlined.org/en/guides/)
 - [Which AI model fits my PC? (RAM and VRAM calculator)](https://www.offlined.org/en/which-ai-model-fits-my-pc/)
 - [How big is Wikipedia? Download size in 300+ languages, from the Kiwix catalog](https://www.offlined.org/en/wikipedia-size-by-language/)
-- [Download v4.0.0 (GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v4.0.0)
+- [Download v5.0.0 (GitHub)](https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v5.0.0)
 - [Mirror: SourceForge](https://sourceforge.net/projects/offlined/)
 - [Permanent copy of v4.0.0 on the Internet Archive](https://archive.org/details/offlined-v4.0.0)
 - [Source and issues on GitHub](https://github.com/Aruvaro-Chulvi/OFFLINED)

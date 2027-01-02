@@ -5,9 +5,184 @@
   <link rel="self" href="https://www.offlined.org/feed.xml"/>
   <link rel="alternate" href="https://www.offlined.org/en/news/"/>
   <id>https://www.offlined.org/feed.xml</id>
-  <updated>2026-12-11T08:50:25Z</updated>
+  <updated>2027-01-02T02:39:26Z</updated>
   <author><name>Offlined</name><uri>https://www.offlined.org/</uri></author>
   <icon>https://www.offlined.org/img/offlined_favicon_01.png</icon>
+  <entry>
+    <title>Offlined v5.0.0</title>
+    <link rel="alternate" href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v5.0.0"/>
+    <id>https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v5.0.0</id>
+    <updated>2027-01-02T02:39:26Z</updated>
+    <summary>Offlined learns to find your way, look after your data and open the web on your terms. v5 adds Directions and My routes to the offline maps; the Transparent Browser, which tells you who is behind each website and lets you save pages to read offline; three new Office apps, Databases, Data Visualizer and Quick Notes; AI photo retouch that runs on your computer; reminders and alarms; a place in the Safe for your papers; and linked folders, so you can see the files on your NAS or other drives without copying them. 3D Map Flight (until now Wiki Flight) has its own start screen, Wiki Submarine has b</summary>
+    <content type="html">&lt;h2&gt;💾 Offlined v5.0.0&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Offlined learns to find your way, look after your data and open the web on your terms.&lt;/strong&gt; v5 adds &lt;strong&gt;Directions&lt;/strong&gt; and &lt;strong&gt;My routes&lt;/strong&gt; to the offline maps; the &lt;strong&gt;Transparent Browser&lt;/strong&gt;, which tells you who is behind each website and lets you save pages to read offline; three new Office apps, &lt;strong&gt;Databases&lt;/strong&gt;, &lt;strong&gt;Data Visualizer&lt;/strong&gt; and &lt;strong&gt;Quick Notes&lt;/strong&gt;; &lt;strong&gt;AI photo retouch&lt;/strong&gt; that runs on your computer; &lt;strong&gt;reminders and alarms&lt;/strong&gt;; a place in the Safe for &lt;strong&gt;your papers&lt;/strong&gt;; and &lt;strong&gt;linked folders&lt;/strong&gt;, so you can see the files on your NAS or other drives without copying them. &lt;strong&gt;3D Map Flight&lt;/strong&gt; (until now Wiki Flight) has its own start screen, &lt;strong&gt;Wiki Submarine&lt;/strong&gt; has been redone, add-ons now run apart from your data, and Offlined starts faster and copes better with thousands of files.&lt;/p&gt;
+&lt;blockquote&gt;&lt;strong&gt;Upgrading from v4 (or v3):&lt;/strong&gt; close your old Offlined and copy (or move) your &lt;code&gt;Offlined Data\&lt;/code&gt; folder next to the new &lt;code&gt;Offlined.exe&lt;/code&gt; &lt;strong&gt;before you open v5 for the first time&lt;/strong&gt;. Your profiles, documents, progress, chats and downloads carry over. If you already opened v5, close it, delete the new &lt;code&gt;Offlined Data\&lt;/code&gt; folder it created (it only holds the sample content), and then put yours in its place. Don&#x27;t mix the two folders. If it&#x27;s data you can&#x27;t afford to lose, keep a copy of the old folder until you&#x27;ve checked that everything is there.&lt;/blockquote&gt;
+&lt;h4&gt;🚀 Quick start (Windows 10/11)&lt;/h4&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Download&lt;/strong&gt; &lt;code&gt;Offlined.v5.0.0.Windows.x64.zip&lt;/code&gt; from the &lt;em&gt;Assets&lt;/em&gt; at the bottom of this page and &lt;strong&gt;extract it&lt;/strong&gt; anywhere: a folder, an external drive or a USB stick.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Open &lt;code&gt;Offlined.exe&lt;/code&gt;.&lt;/strong&gt; Windows will warn you because the app isn&#x27;t code-signed yet: click &lt;em&gt;More info → Run anyway&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Click «Set up your Offlined»&lt;/strong&gt; on Home: in three steps it builds a download plan for your computer. Sample photos, music, mail and documents are already there to try from the first minute.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;✨ What&#x27;s new&lt;/h3&gt;
+&lt;h4&gt;🗺️ Maps: directions and routes&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Directions.&lt;/strong&gt; Offlined works out routes on foot, by bike, by car or in a straight line, with no connection, using the maps you have already downloaded. Type the places, click on the map or right-click &lt;em&gt;Route from here / to here&lt;/em&gt;, and drag the markers or the line to change the way. You get time, distance, step-by-step directions and, where there is detailed relief, the climb.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Other ways to go:&lt;/strong&gt; shorter, less climbing or less traffic; round trips by distance; and areas to avoid.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My routes.&lt;/strong&gt; Save routes with a name, colour and notes in the same folders as your favourites. Import GPX, KML, KMZ, TCX and FIT files, and export GPX. Trim, split, join or reverse them, see what&#x27;s nearby (water, shelters, hospitals, Wikipedia articles), print them, add them to your calendar or &lt;strong&gt;travel along them in 3D&lt;/strong&gt;. Routes from the old GPX section are brought in automatically.&lt;/li&gt;
+&lt;li&gt;Good to know: driving routes are for guidance only, because the map doesn&#x27;t know turn restrictions or speed limits. Walking and cycling need a map with full detail (zoom 14 or 15).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;📖 Wikis: faster downloads&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Much faster wiki downloads.&lt;/strong&gt; Kiwix keeps every wiki on several servers and sometimes sends you to a very slow one. Offlined now measures them, uses the fastest and switches to another if it fails or slows down, without losing what was already downloaded. The finished file is always checked.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Download the wikis by torrent.&lt;/strong&gt; If you already use a torrent program, each version of Wikipedia, WikiMed, Wiktionary, Wikivoyage and Wikiquote has a &lt;em&gt;Download by torrent&lt;/em&gt; link. When it finishes, choose the file and Offlined copies it or links it where it is.&lt;/li&gt;
+&lt;li&gt;Offlined now tells you if a ZIM file you choose is incomplete, for example a torrent that hasn&#x27;t finished.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🌐 Internet &lt;em&gt;(new menu)&lt;/em&gt;&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Transparent Browser.&lt;/strong&gt; A browser inside Offlined, with tabs, favourites, history, reading mode and a focus mode. Each website gets a protection grade from A+ to F, and a panel tells you in three sentences who can see you, what was blocked and what tricks the site uses. It blocks ads and trackers. Websites can&#x27;t reach Offlined or anything on your computer, and each person has their own history and sessions.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Offline saved web pages.&lt;/strong&gt; Save the page you&#x27;re on as it looks, with its styles and pictures, plus a clean version for reading, and open it later with no connection. You can also turn it into a PDF. Videos are not saved.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Saved favourites.&lt;/strong&gt; All your favourites as cards, with folders and search. Bring them in from Chrome, Edge or Firefox.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Downloads.&lt;/strong&gt; What you download with the Transparent Browser stays inside Offlined, separately for each user. Move it to Images, Video, Music, the Library, Office &amp;amp; more, the Safe or any folder on your PC.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Internet for children.&lt;/strong&gt; In parental control you choose for each profile: no internet (the default), only the websites you pick, or filtered internet. A child can ask for a website, and an adult allows it with the PIN. The filtered option checks website names with Cloudflare&#x27;s family DNS service. No filter is perfect, so it doesn&#x27;t replace an adult nearby.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🏢 Office&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Databases&lt;/strong&gt; &lt;em&gt;(new app)&lt;/em&gt;. Keep customers, collections, stock or anything else in related tables. Forms, queries with the mouse or in SQL, reports, labels, calculated fields, and the same table as a board, a calendar or a photo gallery. It imports Access, Excel, CSV and SQLite files as a copy, and exports to Excel, CSV and SQLite. Five templates to start from.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Data Visualizer&lt;/strong&gt; &lt;em&gt;(new app)&lt;/em&gt;. Bring together tables from databases, spreadsheets, files, whole folders or your own Offlined data; prepare them step by step without touching the original; and build panels with charts, cards, cross tables, maps and filters. Click a bar and everything else follows. Nothing leaves your computer, and the Safe is never used.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quick Notes&lt;/strong&gt; &lt;em&gt;(new app)&lt;/em&gt;. Sticky notes on a board, in a mosaic, in columns or in rows: text, tasks, links, quotes, code and pictures, with colours, labels and dates. Google Keep notes from a Takeout now arrive here.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A ribbon of tabs and a File menu&lt;/strong&gt; in Text document, Spreadsheet, Presentations, PDF editor and Whiteboards, a colour for each app, and a distraction-free mode.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Text document:&lt;/strong&gt; separate pages on screen that match the printed ones, footnotes, endnotes and comments (kept in Word and LibreOffice files), and &lt;strong&gt;mail merge&lt;/strong&gt; with your contacts, a database, a spreadsheet or a file.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Spreadsheet:&lt;/strong&gt; charts, &lt;strong&gt;pivot tables&lt;/strong&gt; that stay real pivot tables in Excel, formulas in your language, and numbers and dates written the way your language does (1.870,90 €, 3/4/2026). Pictures and conditional formatting in Excel files are kept.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Charts in documents and presentations.&lt;/strong&gt; Bring them in from Spreadsheet or the Data Visualizer. If the data changes, Offlined tells you and one click redraws them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ask the AI about your databases.&lt;/strong&gt; Offlined works out the figures on your tables; the model doesn&#x27;t guess them. You can see what was looked up and save it as a query.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New demos in 10 languages.&lt;/strong&gt; They tell the same story, a small stationery shop, across the apps, so you can see how they work together.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🖼️ Photos&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AI retouch.&lt;/strong&gt; Paint over something to erase it, remove the background, upscale small photos ×2 or ×4, or colourize black and white ones. It works offline after downloading the models you use (upscaling needs no download) and always saves a copy: your original is never touched. It only uses the processor, so it can take from a few seconds to a few minutes. On low-powered computers it&#x27;s blocked, and you can allow it in Settings → AI.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;✈️ 3D Map Flight &lt;em&gt;(until now Wiki Flight)&lt;/em&gt;&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Its own place in the World menu, and a new start screen with a big map.&lt;/strong&gt; Click to choose where you start, search, or use &lt;em&gt;Surprise me&lt;/em&gt;, and turn the arrow to set your heading. You&#x27;ll see the nearest 3D landmarks, the tours with a photo and the map each one needs, and all the aircraft side by side. From Maps you can still right-click → &lt;em&gt;Fly from here&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Continue the flight.&lt;/strong&gt; If you leave halfway, even in the middle of a tour, you can pick it up later in the same place.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;171 landmarks rebuilt&lt;/strong&gt; from photographs, maps and height data, with real windows, roofs and stone: the Aqueduct and Alcázar of Segovia, Madrid&#x27;s Plaza Mayor and Royal Palace, the Sagrada Família, Notre-Dame de Paris, Florence and Siena cathedrals, the Taj Mahal, Hagia Sophia, Tower Bridge, the Statue of Liberty and many more. If you already had them, update them from the 3D landmarks downloads.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Better ground around landmarks.&lt;/strong&gt; The sea is flat right up to the shore, landmarks that stand close together no longer raise or lower each other&#x27;s ground, and stone, tiles and joints have relief.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;No more freeze&lt;/strong&gt; when a landmark appears for the first time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Surroundings closer to the real ones:&lt;/strong&gt; paved squares around stadiums and cathedrals, churches that look like churches, low ruins instead of houses, and reservoirs that reach the face of their dams.&lt;/li&gt;
+&lt;li&gt;The flight buttons are now a vertical bar on the right edge, with an autopilot button. On the straights the autopilot flies at full throttle.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🌊 Wiki Submarine&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Straight to the wreck.&lt;/strong&gt; Choose one in Seas &amp;amp; Oceans, press &lt;em&gt;Explore wreck&lt;/em&gt; and you&#x27;re there, with a clean screen and a guided visit of its corners.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;125 wrecks and underwater sites in 3D&lt;/strong&gt;, 12 of them new and the rest rebuilt in more detail. &lt;strong&gt;You can go inside many of them.&lt;/strong&gt; If a position or a condition isn&#x27;t exact, the card says so.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;More lifelike:&lt;/strong&gt; sunlight and shadows, rust, silt, sand, and fish, corals and plants from each sea.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Collection:&lt;/strong&gt; every site on a card, in colour if you&#x27;ve explored it, with your photo, your visits and the corners you&#x27;ve seen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🔐 Your data&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Linked folders.&lt;/strong&gt; See a Windows folder, another drive or a folder on your NAS in Images, Video, Music, Library and Office &amp;amp; more, &lt;strong&gt;without copying anything&lt;/strong&gt;. They&#x27;re read-only unless you allow changes, and folders on a NAS are always read-only. Removing the link never touches your files.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;My papers&lt;/strong&gt;, in the Safe: ID, insurance, warranties, vehicle, home and health papers, encrypted, with a notice before they expire.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Restore a backup.&lt;/strong&gt; The .zip made by &lt;em&gt;Back up my data&lt;/em&gt; can now be put back from Offlined. Before replacing anything, it saves a backup of what you have.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Delete all the example files at once&lt;/strong&gt; from &lt;em&gt;Maintenance → Free up space&lt;/em&gt;. The ones you have changed are left alone unless you tick them, and everything goes to the Trash.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The Trash has a new tab, Calendar and maps&lt;/strong&gt;, to restore deleted events, tasks and favourite places.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Share on the local network is part of Offlined again&lt;/strong&gt;, in the Files menu. If you had the add-on, it&#x27;s replaced automatically and your settings stay.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A reminder to write your PINs, passwords and recovery codes down on paper&lt;/strong&gt;, because nobody can recover them for you.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🔔 Reminders and alarms&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;A bell in the top bar gathers reminders for events, tasks, birthdays, papers about to expire and finished downloads, plus alarms, a timer and a stopwatch. &lt;em&gt;Do not disturb&lt;/em&gt; turns itself on in games and full screen. It works while Offlined is in the Windows tray, but not when it&#x27;s completely closed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A more useful menu on the Windows tray icon&lt;/strong&gt;: search, start a chat with the AI, write a note, set a timer, mute Offlined or go straight to a section.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🧩 Add-ons&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Kept apart from your data.&lt;/strong&gt; Each add-on runs in its own isolated space. None of them can reach your Safe, mail, chats or settings. If one needs your contacts, your files or a room for phones, Offlined asks you the first time: &lt;em&gt;Just this once&lt;/em&gt;, &lt;em&gt;Always&lt;/em&gt; or &lt;em&gt;No&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Add-ons that need a newer Offlined&lt;/strong&gt; are marked and no longer installed by hand, with a clear message. Their data is kept.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Help → Permissions&lt;/strong&gt; shows in one place what each add-on and each website may use.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;13 addons included.&lt;/strong&gt; New installations come with the official games and tools already installed: sudoku, chess, a QR generator, a file converter and more. You can uninstall any of them. If you are updating, Offlined keeps the addons you had and you choose which ones to add.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New family games:&lt;/strong&gt; &lt;strong&gt;Edu Games Wiki Party&lt;/strong&gt;, a family quiz with up to 8 phones as buttons; &lt;strong&gt;Arcade Flow Offlined Karts&lt;/strong&gt;, kart races where everyone drives with their phone; and &lt;strong&gt;Arcade Flow Sky Defender 3&lt;/strong&gt;, for up to 4 people. If you are updating, they appear in Addons → Manage Addons → Available as they are published. The phones connect over your home network, with no internet, and parental control can block these rooms for children.&lt;/li&gt;
+&lt;li&gt;Classic Games, Learn Geography, Learn Astronomy and Wiki Links have new start screens.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your TV can be the screen without an HDMI cable&lt;/strong&gt; in Wiki Party, Offlined Karts and Sky Defender: open the address shown in the room in the TV&#x27;s browser and type the code.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;🧭 Finding your way&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;User → Content.&lt;/strong&gt; Everything you can download, in one window with tabs, with a list of available updates.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pin sections to Home&lt;/strong&gt;, and a short description under each menu button (you can turn it off).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Search understands what you mean:&lt;/strong&gt; type «passwords», «backup» or «dark mode» and it takes you to the right place, in all 10 languages.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Search now finds Office files by type:&lt;/strong&gt; Word, PowerPoint and spreadsheets have their own filter.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings → Appearance and language&lt;/strong&gt;, with language, theme and interface size together.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The bell, the sound button and the language selector now sit together&lt;/strong&gt; in the top bar. With the sound off, the speaker is crossed out and red.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Help → Check for a new version.&lt;/strong&gt; Offlined can also check once a week. It&#x27;s off by default and sends nothing about you: it only reads a small file from offlined.org.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Right-click in more places&lt;/strong&gt;, and guided tours for more sections.&lt;/li&gt;
+&lt;li&gt;Buttons, windows, menus, lists and empty screens now look and work the same in every section.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;A new Home background:&lt;/strong&gt; the same pixel-art street, now on a snowy night, with more life in it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;🛠️ Fixes&lt;/h3&gt;
+&lt;h4&gt;Starting up and speed&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Offlined no longer gets stuck on the loading screen on slow or very busy PCs.&lt;/strong&gt; If the window took more than 20 seconds to appear, it never opened. Now it waits as long as it needs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;It starts faster&lt;/strong&gt;, and Mail, Images, Calendar, Contacts, the chat sidebar, Trash and the player are quicker with thousands of items.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Searching Wikipedia is 2 to 4 times faster&lt;/strong&gt;, thanks to a newer version of Kiwix.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The AI now also starts on PCs without the Visual C++ runtime.&lt;/strong&gt; A file it needs had been missing from the package since v3.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;The download no longer includes the example film&lt;/strong&gt;, about 97 MB. If you already have it, it stays until you delete it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Wikis and maps&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Offlined now works from any folder name, in any alphabet.&lt;/strong&gt; With letters such as &lt;code&gt;оффлайн&lt;/code&gt;, &lt;code&gt;José&lt;/code&gt; or &lt;code&gt;Größe&lt;/code&gt; in the path, the wikis didn&#x27;t open and Offlined wrongly said the file was damaged. Thanks to the user who reported it!&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Missing pictures in wiki articles.&lt;/strong&gt; Pictures with a comma in their file name didn&#x27;t show. They do now, in every wiki.&lt;/li&gt;
+&lt;li&gt;Eleven country cards showed the biggest city or an old capital instead of the current one. Countries with more than one capital now say so.&lt;/li&gt;
+&lt;li&gt;The size shown for the whole-world map is now 131 GB, that of the current maps.&lt;/li&gt;
+&lt;li&gt;You no longer see the sky through the ground under trees, arches and porches inside the landmarks, and fountains from the map no longer appear on top of a landmark&#x27;s own.&lt;/li&gt;
+&lt;li&gt;Universe: the glow at the centre of galaxies seen edge-on is no longer cut off in two straight lines.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Files and media&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Folders with more than 80 videos&lt;/strong&gt; (&lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OFFLINED/issues/34&#x27;&gt;#34&lt;/a&gt;): opening one near the end played the first one, and the playlist was incomplete. It affected music and pictures too. Thanks for the report!&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Calendar, tasks and contacts are protected if their file can&#x27;t be read:&lt;/strong&gt; it&#x27;s set aside instead of being treated as empty.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Moving folders:&lt;/strong&gt; if a file couldn&#x27;t be moved (a full disk, for example), it was deleted from the original folder anyway. Now it stays where it was. Books, music and videos keep their details and progress when you move them.&lt;/li&gt;
+&lt;li&gt;The .zip of a selection and &lt;em&gt;Properties&lt;/em&gt; now use everything you selected, not just the first 200 or 500 items.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sky logbook:&lt;/strong&gt; changes made after the first save were lost when Offlined restarted. Fixed, and Offlined brings back what it can.&lt;/li&gt;
+&lt;li&gt;Deleted sky observations were erased for good. Now they go to the Trash, with their photos, like events, tasks and favourite places.&lt;/li&gt;
+&lt;li&gt;Sync showed the free space of each drive in Spanish in every language.&lt;/li&gt;
+&lt;li&gt;The title bar showed the wrong name, or an internal one, in some sections.&lt;/li&gt;
+&lt;li&gt;Undoing the deletion of a single date of a repeating event didn&#x27;t bring it back.&lt;/li&gt;
+&lt;li&gt;In Images, Video and Music with nothing in them, &lt;em&gt;Add files&lt;/em&gt; opened &lt;em&gt;New folder&lt;/em&gt;.&lt;/li&gt;
+&lt;li&gt;Sync said «0 items copied» when it wasn&#x27;t allowed to write to the folder. Now it explains why.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Office&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Whiteboards: opening a drawing left selected what was selected when it was saved, and pressing Delete could erase it all.&lt;/li&gt;
+&lt;li&gt;Notes whose names had accents were renamed every time you signed in.&lt;/li&gt;
+&lt;li&gt;Presentations keep theme colours and transparency in PowerPoint files, and Word files saved by LibreOffice no longer bring empty bullets.&lt;/li&gt;
+&lt;li&gt;In Arabic, list bullets and numbers now appear on the right side.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Sound and interface&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Closing the window now silences Offlined.&lt;/strong&gt; It stays in the Windows tray, and the sound of a game, a song or a video kept going. Minimizing still keeps your music playing.&lt;/li&gt;
+&lt;li&gt;Information notices in Trash, Sync, Maps, Seas and Portable apps came back after you closed them. Now they stay closed.&lt;/li&gt;
+&lt;li&gt;Learn Geography and Learn Astronomy could fail to open, and switching quickly between add-ons could leave the screen blank.&lt;/li&gt;
+&lt;li&gt;The CPU and RAM meters had no icon, and the &lt;em&gt;Dark&lt;/em&gt; button was almost invisible in light mode.&lt;/li&gt;
+&lt;li&gt;Pressing Esc no longer takes you to Home the first time after closing the welcome window.&lt;/li&gt;
+&lt;li&gt;3D Map Flight reads from right to left in Arabic, and numbers with units are no longer shown backwards.&lt;/li&gt;
+&lt;li&gt;The guided tour button (?) is now in the bottom bar, so it no longer covers anything.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;Under the hood&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Newer versions of the AI engine (llama.cpp), FFmpeg, Kiwix, the map engine and the libraries that open photos, PDFs and web pages.&lt;/li&gt;
+&lt;li&gt;The complete licence texts of everything included are in the &lt;code&gt;licenses&lt;/code&gt; folder, and the legal notice and licence agreement (5.0) now cover routes and the browser.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;🌐 Sister projects on GitHub&lt;/h3&gt;
+&lt;p&gt;| Project | What it is | Licence | |---|---|---| | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedAddons&#x27;&gt;&lt;strong&gt;OfflinedAddons&lt;/strong&gt;&lt;/a&gt; | Addon SDK, template and the signed catalogue of official addons | MIT (each addon has its own open licence) | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedSea3DModels&#x27;&gt;&lt;strong&gt;OfflinedSea3DModels&lt;/strong&gt;&lt;/a&gt; | 3D models of shipwrecks and underwater sites for Wiki Submarine | Models CC BY 4.0 / CC0 · code MIT | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedLandmarks3D&#x27;&gt;&lt;strong&gt;OfflinedLandmarks3D&lt;/strong&gt;&lt;/a&gt; | 3D models of monuments and landmarks for 3D Map Flight | Models CC BY 4.0 / CC0 · code MIT | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedTours&#x27;&gt;&lt;strong&gt;OfflinedTours&lt;/strong&gt;&lt;/a&gt; | Guided tours for 3D Map Flight, made by the community | CC BY 4.0 / CC0 · code MIT | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedWikiTrees&#x27;&gt;&lt;strong&gt;WikiTrees&lt;/strong&gt;&lt;/a&gt; | The WikiTrees study diagrams, web viewer and community trees | CC BY-NC-SA 4.0 | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedWikiClassroom&#x27;&gt;&lt;strong&gt;WikiClassroom&lt;/strong&gt;&lt;/a&gt; | The WikiAula courses as ZIM files, now in 7 languages: Spanish, English, French, German, Hindi, Italian and Russian | CC BY-SA 4.0 | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedSeafloor&#x27;&gt;&lt;strong&gt;OfflinedSeafloor&lt;/strong&gt;&lt;/a&gt; | Seafloor and relief packs built from GEBCO 2026 | CC BY-NC-SA 4.0 | | &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OfflinedSeaCharts&#x27;&gt;&lt;strong&gt;OfflinedSeaCharts&lt;/strong&gt;&lt;/a&gt; | Nautical sea marks by country, from OpenStreetMap | ODbL 1.0 |&lt;/p&gt;
+&lt;h3&gt;📝 Good to know&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;This is a big release and we are a very small team, so some bugs will have slipped through. Please &lt;a href=&#x27;https://github.com/Aruvaro-Chulvi/OFFLINED/issues&#x27;&gt;report them&lt;/a&gt;: many of the fixes above started with one of your messages.&lt;/li&gt;
+&lt;li&gt;Wiki Flight is now called &lt;strong&gt;3D Map Flight&lt;/strong&gt; in the whole app. Your flights and progress are kept.&lt;/li&gt;
+&lt;li&gt;3D Map Flight prepares again, once, the cities you had saved.&lt;/li&gt;
+&lt;li&gt;Add-ons that use your contacts, files or phones will ask for permission the first time.&lt;/li&gt;
+&lt;li&gt;Offlined is designed, directed and tested by Álvaro C. Chulvi, and its code is &lt;strong&gt;written with AI tools&lt;/strong&gt; (Claude and ChatGPT).&lt;/li&gt;
+&lt;li&gt;No AI models or Wikipedia are bundled: download what you need from inside the app.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Offlined v5.0.0&lt;/strong&gt; · &lt;a href=&#x27;https://www.offlined.org/&#x27;&gt;offlined.org&lt;/a&gt; · Made by Álvaro C. Chulvi&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Offlined v4.0.0</title>
     <link rel="alternate" href="https://github.com/Aruvaro-Chulvi/OFFLINED/releases/tag/v4.0.0"/>
